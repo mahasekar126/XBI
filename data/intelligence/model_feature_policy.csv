@@ -1,0 +1,84 @@
+feature_name,source,allowed_for_model,reason,leakage_risk,usage
+application_id,application_verification,EXCLUDE,High-cardinality entity identifier. Risk of spurious memorization and data leakage.,High (ID memorization),Join Key & Record Tracking Only
+applicant_id,application_verification,EXCLUDE,High-cardinality entity identifier. Risk of spurious memorization and data leakage.,High (ID memorization),Join Key & Record Tracking Only
+scheme_id,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+scheme_name,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+state,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+district,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+age,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+gender,application_verification,EXCLUDE,Protected demographic attribute. Excluded from automated decisioning to prevent statutory bias.,Zero Risk,Fairness & Equity Monitoring Only
+employment_status,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+application_date,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+income_difference,application_verification,EXCLUDE,Requires post-submission tax/bank registry verification data. Not present at citizen application intake.,High,Verification Scrutiny Triage Only
+income_difference_abs,application_verification,EXCLUDE,Requires post-submission tax/bank registry verification data. Not present at citizen application intake.,High,Verification Scrutiny Triage Only
+income_difference_pct,application_verification,EXCLUDE,Requires post-submission tax/bank registry verification data. Not present at citizen application intake.,High,Verification Scrutiny Triage Only
+income_verification_gap_flag,application_verification,EXCLUDE,Requires post-submission tax/bank registry verification data. Not present at citizen application intake.,High,Verification Scrutiny Triage Only
+income_understatement_flag,application_verification,EXCLUDE,Requires post-submission tax/bank registry verification data. Not present at citizen application intake.,High,Verification Scrutiny Triage Only
+age_group,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+senior_citizen_flag,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+working_age_flag,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+has_previous_application,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+has_previous_benefit,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+previous_application_flag,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+previous_benefit_flag,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+repeat_application_flag,application_verification,CAUTION,Calculated by matching against ingested application database. Usable in deduplication pipeline.,Moderate,Deduplication & Velocity Rules
+multi_scheme_applicant_flag,application_verification,CAUTION,Calculated by matching against ingested application database. Usable in deduplication pipeline.,Moderate,Deduplication & Velocity Rules
+same_scheme_reapplication_flag,application_verification,CAUTION,Calculated by matching against ingested application database. Usable in deduplication pipeline.,Moderate,Deduplication & Velocity Rules
+verification_pass_count,application_verification,EXCLUDE,"Post-verification operational outcome; generated after field scrutiny, not available at pre-intake.",High,Post-Intake Audit & Monitoring Only
+verification_fail_count,application_verification,EXCLUDE,"Post-verification operational outcome; generated after field scrutiny, not available at pre-intake.",High,Post-Intake Audit & Monitoring Only
+all_verifications_passed,application_verification,EXCLUDE,"Post-verification operational outcome; generated after field scrutiny, not available at pre-intake.",High,Post-Intake Audit & Monitoring Only
+any_verification_issue,application_verification,EXCLUDE,"Post-verification operational outcome; generated after field scrutiny, not available at pre-intake.",High,Post-Intake Audit & Monitoring Only
+verification_issue_count,application_verification,EXCLUDE,"Post-verification operational outcome; generated after field scrutiny, not available at pre-intake.",High,Post-Intake Audit & Monitoring Only
+anomaly_indicator_count,application_verification,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+fraud_risk_score,application_verification,EXCLUDE,Derived from verification failures and anomaly indicators (R2=0.934). Circular target leakage.,High,External Audit Benchmark Only
+risk_score_band,application_verification,EXCLUDE,Discretized fraud_risk_score; subject to same circular leakage.,High,Excluded
+fraud_label,application_verification,EXCLUDE,Target outcome variable; administrative review label.,High (Target),Outcome / Ground Truth Reference Only
+benefit_amount,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+benefit_amount_log,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+benefit_band,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+application_year,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+application_month,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+application_quarter,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+application_month_name,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+future_simulated_record_flag,application_verification,SAFE,Pre-intake citizen self-declared input or administrative scheme parameter available at filing.,Zero Risk,Pre-Intake Profiling & Baseline Modeling
+bank_account_id,application_verification,CAUTION,High prevalence in joint rural families. Risk of false positives; must be evaluated as cluster signal.,Low,Entity Resolution & Cluster Review
+address_id,application_verification,CAUTION,High prevalence in joint rural families. Risk of false positives; must be evaluated as cluster signal.,Low,Entity Resolution & Cluster Review
+female_application_share,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+male_application_share,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+average_applicant_age,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+average_declared_income,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+average_verified_income,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+income_gap_rate,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+high_risk_review_rate,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+income_criterion_present,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+age_criterion_present,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+state_residency_present,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+social_category_criterion_present,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+occupation_criterion_present,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+gender_criterion_present,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+landholding_criterion_present,scheme_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+application_count,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+unique_applicants,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+repeat_application_count,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+duplicate_application_count,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+verification_issue_count,regional_features,EXCLUDE,"Post-verification operational outcome; generated after field scrutiny, not available at pre-intake.",High,Post-Intake Audit & Monitoring Only
+verification_issue_rate,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+anomaly_indicator_rate,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+average_benefit,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+median_benefit,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+average_declared_income,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+average_verified_income,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+average_income_gap,regional_features,SAFE,Aggregated descriptive context indicator.,Zero Risk,Analytical Context
+population_2011,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+applications_per_10000_population,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+literacy_rate,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+workforce_indicator,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+agriculture_workforce_indicator,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+potential_low_reach_flag,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+mgnrega_data_available,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+mgnrega_person_days,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+mgnrega_expenditure,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+mgnrega_workers,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+mgnrega_women_participation,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+mgnrega_completed_works,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling
+mgnrega_average_daily_wage,regional_features,SAFE,External structural demographic/economic baseline from Census 2011 or MGNREGA. Free of target leakage.,Zero Risk,Contextual Regional Modeling

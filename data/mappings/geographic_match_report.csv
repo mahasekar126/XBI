@@ -1,0 +1,4 @@
+dataset_a,dataset_b,matching_keys,matched_records,unmatched_records,match_percentage,notes
+census,mgnrega,state_name + district_name,499,"Census: 141, MGNREGA: 241",77.97% (Census coverage),499 districts match directly. Unmatched due to 141 Census spelling/historical names and 241 MGNREGA post-2011 newly created districts.
+census,application_verification,state + district,9881,4551,68.47%,"9,881 of 14,432 applications match directly on 34 districts. Remaining 16 districts (4,551 apps) require district_mapping.csv (e.g. Belgaum, Bangalore, Haora)."
+mgnrega,application_verification,state + district,10464,3968,72.51%,"10,464 of 14,432 applications match directly on 36 districts. Remaining 14 districts (3,968 apps) include 3 urban exceptions (Mumbai, Kolkata, Chennai) and 11 district mappings."

@@ -1,0 +1,20 @@
+demographic_dimension,cohort,sample_size,mean_anomaly_score,normal_pct,watch_pct,high_anomaly_pct,parity_ratio_vs_female
+Gender,Female,6864,0.3331,89.71,5.1,5.19,2.103
+Gender,Male,7287,0.3329,90.13,4.93,4.94,2.003
+Gender,Other,281,0.3066,93.24,4.27,2.49,1.01
+Age Group,18-25,1992,0.3311,93.27,3.31,3.41,0.683
+Age Group,26-35,2488,0.2797,95.26,2.61,2.13,0.426
+Age Group,36-45,2426,0.2795,95.38,2.64,1.98,0.396
+Age Group,46-55,2492,0.2738,96.31,1.97,1.73,0.345
+Age Group,56-65,2467,0.3781,85.0,7.34,7.66,1.532
+Age Group,66+,2567,0.4478,75.93,11.53,12.54,2.509
+State,Andhra Pradesh,1416,0.3379,90.68,5.01,4.31,0.862
+State,Bihar,1388,0.442,73.34,11.96,14.7,2.939
+State,Karnataka,1407,0.3413,89.55,5.33,5.12,1.023
+State,Madhya Pradesh,1402,0.2853,94.94,2.71,2.35,0.471
+State,Maharashtra,1503,0.3183,91.82,3.73,4.46,0.892
+State,Odisha,1476,0.3437,87.33,6.03,6.64,1.328
+State,Rajasthan,1485,0.3268,91.45,4.31,4.24,0.848
+State,Tamil Nadu,1428,0.3074,92.65,4.41,2.94,0.588
+State,Uttar Pradesh,1445,0.3054,94.95,2.56,2.49,0.498
+State,West Bengal,1482,0.3205,92.65,4.18,3.17,0.634

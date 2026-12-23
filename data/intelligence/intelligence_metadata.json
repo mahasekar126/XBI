@@ -1,0 +1,99 @@
+{
+  "project": "XBI-Gov",
+  "module_name": "Analytical Intelligence Engine",
+  "step": "Step 6",
+  "version": "1.0.0",
+  "generated_at": "2026-09-06T22:50:17.448096",
+  "author_role": "Member 2 \u2014 Data Science / Government Intelligence / Explainable Analytics",
+  "inputs": {
+    "processed_datasets": [
+      "d:/BI/data/processed/application_verification_clean.csv",
+      "d:/BI/data/processed/government_schemes_clean.csv",
+      "d:/BI/data/processed/census_clean.csv",
+      "d:/BI/data/processed/mgnrega_clean.csv"
+    ],
+    "feature_datasets": [
+      "d:/BI/data/features/application_features.csv",
+      "d:/BI/data/features/verification_features.csv",
+      "d:/BI/data/features/scheme_features.csv",
+      "d:/BI/data/features/regional_features.csv",
+      "d:/BI/data/features/feature_dictionary.csv"
+    ],
+    "mapping_datasets": [
+      "d:/BI/data/mappings/district_mapping.csv",
+      "d:/BI/data/mappings/scheme_mapping.csv"
+    ]
+  },
+  "outputs": {
+    "review_signals": {
+      "file": "review_signals.csv",
+      "rows": 14432,
+      "columns": 13,
+      "high_review_count": 816,
+      "medium_review_count": 4137,
+      "low_review_count": 9479
+    },
+    "model_feature_policy": {
+      "file": "model_feature_policy.csv",
+      "total_features": 83,
+      "safe_features": 61,
+      "caution_features": 5,
+      "exclude_features": 17
+    },
+    "regional_intelligence": {
+      "file": "regional_intelligence.csv",
+      "districts": 50,
+      "columns": 19,
+      "potential_low_reach_districts": 7,
+      "highest_intensity_district": "Sambalpur",
+      "lowest_intensity_district": "Bengaluru",
+      "highest_verification_issue_district": "Gwalior"
+    },
+    "scheme_intelligence": {
+      "file": "scheme_intelligence.csv",
+      "schemes": 10,
+      "columns": 15
+    },
+    "explainable_insights": {
+      "file": "explainable_insights.csv",
+      "total_insights": 20,
+      "demand_insights": 2,
+      "regional_insights": 2,
+      "verification_insights": 2,
+      "duplicate_insights": 2,
+      "financial_insights": 2,
+      "demographic_insights": 2,
+      "employment_insights": 1,
+      "low_reach_insights": 7
+    },
+    "statistical_validation": {
+      "file": "statistical_validation.csv",
+      "relationships_tested": 8,
+      "statistically_significant": 8
+    }
+  },
+  "scoring_parameters": {
+    "score_range": "0 - 100",
+    "weights": {
+      "income_understatement_flag": 25,
+      "document_mismatch": 20,
+      "identity_mismatch": 15,
+      "eligibility_mismatch": 20,
+      "duplicate_application": 20,
+      "transaction_anomaly": 15,
+      "bank_account_shared": 10,
+      "address_shared": 10
+    },
+    "bands": {
+      "LOW": "0 pts (Straight-through processing)",
+      "MEDIUM": "10 - 25 pts (Secondary documentation check)",
+      "HIGH": ">= 30 pts (Field verification & priority audit)"
+    }
+  },
+  "ethical_commitments": {
+    "fraud_terminology_prohibited": true,
+    "protected_attributes_excluded_from_decisions": true,
+    "monolithic_merge_prevented": true,
+    "data_leakage_mitigated": true
+  }
+}

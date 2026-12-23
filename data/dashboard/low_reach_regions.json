@@ -1,0 +1,119 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "baseline_data_status": "historical_public_baseline (Census 2011)",
+  "total_low_reach_regions": 7,
+  "regions": [
+    {
+      "state": "Bihar",
+      "district": "Patna",
+      "population_2011": 5838465,
+      "applications": 269,
+      "applications_per_10000_population": 0.46,
+      "threshold_used": "population_2011 >= 5,000,000 and applications_per_10000_population < 0.50",
+      "low_reach_flag": true,
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_investigation": "Requires localized administrative audit of CSC kiosk accessibility and digital outreach channels before drawing conclusions regarding unmet welfare demand."
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru",
+      "population_2011": 9621551,
+      "applications": 272,
+      "applications_per_10000_population": 0.28,
+      "threshold_used": "population_2011 >= 5,000,000 and applications_per_10000_population < 0.50",
+      "low_reach_flag": true,
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_investigation": "Requires localized administrative audit of CSC kiosk accessibility and digital outreach channels before drawing conclusions regarding unmet welfare demand."
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nashik",
+      "population_2011": 6107187,
+      "applications": 294,
+      "applications_per_10000_population": 0.48,
+      "threshold_used": "population_2011 >= 5,000,000 and applications_per_10000_population < 0.50",
+      "low_reach_flag": true,
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_investigation": "Requires localized administrative audit of CSC kiosk accessibility and digital outreach channels before drawing conclusions regarding unmet welfare demand."
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "population_2011": 9429408,
+      "applications": 275,
+      "applications_per_10000_population": 0.29,
+      "threshold_used": "population_2011 >= 5,000,000 and applications_per_10000_population < 0.50",
+      "low_reach_flag": true,
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_investigation": "Requires localized administrative audit of CSC kiosk accessibility and digital outreach channels before drawing conclusions regarding unmet welfare demand."
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jaipur",
+      "population_2011": 6626178,
+      "applications": 306,
+      "applications_per_10000_population": 0.46,
+      "threshold_used": "population_2011 >= 5,000,000 and applications_per_10000_population < 0.50",
+      "low_reach_flag": true,
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_investigation": "Requires localized administrative audit of CSC kiosk accessibility and digital outreach channels before drawing conclusions regarding unmet welfare demand."
+    },
+    {
+      "state": "West Bengal",
+      "district": "Asansol",
+      "population_2011": 7717563,
+      "applications": 288,
+      "applications_per_10000_population": 0.37,
+      "threshold_used": "population_2011 >= 5,000,000 and applications_per_10000_population < 0.50",
+      "low_reach_flag": true,
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_investigation": "Requires localized administrative audit of CSC kiosk accessibility and digital outreach channels before drawing conclusions regarding unmet welfare demand."
+    },
+    {
+      "state": "West Bengal",
+      "district": "Durgapur",
+      "population_2011": 7717563,
+      "applications": 279,
+      "applications_per_10000_population": 0.36,
+      "threshold_used": "population_2011 >= 5,000,000 and applications_per_10000_population < 0.50",
+      "low_reach_flag": true,
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_investigation": "Requires localized administrative audit of CSC kiosk accessibility and digital outreach channels before drawing conclusions regarding unmet welfare demand."
+    }
+  ]
+}

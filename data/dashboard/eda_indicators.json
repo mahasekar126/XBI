@@ -1,0 +1,506 @@
+{
+  "data_status": "VERIFIED_EMPIRICAL_EDA_ASSETS",
+  "verification_indicator_rates": [
+    {
+      "key": "duplicate_application",
+      "label": "Duplicate Applications",
+      "count": 2183,
+      "rate_pct": 15.13
+    },
+    {
+      "key": "bank_account_shared",
+      "label": "Bank Account Shared",
+      "count": 1042,
+      "rate_pct": 7.22
+    },
+    {
+      "key": "document_mismatch",
+      "label": "Document Mismatch",
+      "count": 816,
+      "rate_pct": 5.65
+    },
+    {
+      "key": "identity_mismatch",
+      "label": "Identity Mismatch",
+      "count": 686,
+      "rate_pct": 4.75
+    },
+    {
+      "key": "address_shared",
+      "label": "Address Shared",
+      "count": 574,
+      "rate_pct": 3.98
+    },
+    {
+      "key": "transaction_anomaly",
+      "label": "Transaction Anomaly",
+      "count": 260,
+      "rate_pct": 1.8
+    },
+    {
+      "key": "eligibility_mismatch",
+      "label": "Eligibility Mismatch",
+      "count": 195,
+      "rate_pct": 1.35
+    }
+  ],
+  "age_distribution": {
+    "mean": 46.7,
+    "median": 47.0,
+    "min": 18,
+    "max": 75,
+    "std": 16.9,
+    "cohorts": [
+      {
+        "cohort": "18-25 (Youth)",
+        "count": 1992,
+        "share_pct": 13.8
+      },
+      {
+        "cohort": "26-35 (Young Adults)",
+        "count": 2488,
+        "share_pct": 17.24
+      },
+      {
+        "cohort": "36-50 (Core Workforce)",
+        "count": 3643,
+        "share_pct": 25.24
+      },
+      {
+        "cohort": "51-65 (Mature Adults)",
+        "count": 3742,
+        "share_pct": 25.93
+      },
+      {
+        "cohort": "65+ (Senior Citizens)",
+        "count": 2567,
+        "share_pct": 17.79
+      }
+    ]
+  },
+  "income_by_employment": [
+    {
+      "employment_status": "Farmer",
+      "count": 3162,
+      "mean_declared": 218619.23,
+      "mean_verified": 247881.68,
+      "median_declared": 220205.5,
+      "median_verified": 226873.0,
+      "mean_gap": 29262.45
+    },
+    {
+      "employment_status": "Daily Wage Labourer",
+      "count": 2933,
+      "mean_declared": 213137.6,
+      "mean_verified": 245141.9,
+      "median_declared": 214737.0,
+      "median_verified": 226436.0,
+      "mean_gap": 32004.3
+    },
+    {
+      "employment_status": "Unemployed",
+      "count": 2143,
+      "mean_declared": 217537.77,
+      "mean_verified": 245419.67,
+      "median_declared": 220957.0,
+      "median_verified": 227615.0,
+      "mean_gap": 27881.9
+    },
+    {
+      "employment_status": "Self-Employed",
+      "count": 2117,
+      "mean_declared": 213851.37,
+      "mean_verified": 245166.37,
+      "median_declared": 211815.0,
+      "median_verified": 222897.0,
+      "mean_gap": 31315.0
+    },
+    {
+      "employment_status": "Salaried",
+      "count": 1938,
+      "mean_declared": 211417.08,
+      "mean_verified": 240158.34,
+      "median_declared": 208875.0,
+      "median_verified": 219143.0,
+      "mean_gap": 28741.26
+    },
+    {
+      "employment_status": "Student",
+      "count": 1129,
+      "mean_declared": 219077.77,
+      "mean_verified": 251457.71,
+      "median_declared": 220488.0,
+      "median_verified": 233345.0,
+      "mean_gap": 32379.94
+    },
+    {
+      "employment_status": "Homemaker",
+      "count": 1010,
+      "mean_declared": 212439.19,
+      "mean_verified": 244176.6,
+      "median_declared": 214614.5,
+      "median_verified": 222154.0,
+      "mean_gap": 31737.41
+    }
+  ],
+  "state_mgnrega_performance": [
+    {
+      "state": "Maharashtra",
+      "applications": 1503,
+      "total_benefit": 158476483,
+      "mean_benefit": 105440.10844976713,
+      "state_name": "Maharashtra",
+      "mgnrega_expenditure_lakhs": 162867.28,
+      "mgnrega_persondays": 42728822,
+      "mgnrega_workers": 27966671
+    },
+    {
+      "state": "Rajasthan",
+      "applications": 1485,
+      "total_benefit": 154309655,
+      "mean_benefit": 103912.22558922559,
+      "state_name": "Rajasthan",
+      "mgnrega_expenditure_lakhs": 399278.19,
+      "mgnrega_persondays": 175916463,
+      "mgnrega_workers": 23255282
+    },
+    {
+      "state": "West Bengal",
+      "applications": 1482,
+      "total_benefit": 154184706,
+      "mean_benefit": 104038.26315789473,
+      "state_name": "West Bengal",
+      "mgnrega_expenditure_lakhs": 6693.75,
+      "mgnrega_persondays": 164814,
+      "mgnrega_workers": 25769923
+    },
+    {
+      "state": "Odisha",
+      "applications": 1476,
+      "total_benefit": 153425707,
+      "mean_benefit": 103946.95596205963,
+      "state_name": "Odisha",
+      "mgnrega_expenditure_lakhs": 265367.08,
+      "mgnrega_persondays": 91714698,
+      "mgnrega_workers": 10140458
+    },
+    {
+      "state": "Uttar Pradesh",
+      "applications": 1445,
+      "total_benefit": 137359100,
+      "mean_benefit": 95058.20069204153,
+      "state_name": "Uttar Pradesh",
+      "mgnrega_expenditure_lakhs": 667834.82,
+      "mgnrega_persondays": 186499226,
+      "mgnrega_workers": 23571406
+    },
+    {
+      "state": "Tamil Nadu",
+      "applications": 1428,
+      "total_benefit": 138373225,
+      "mean_benefit": 96900.0175070028,
+      "state_name": "Tamil Nadu",
+      "mgnrega_expenditure_lakhs": 727295.35,
+      "mgnrega_persondays": 240453337,
+      "mgnrega_workers": 13318413
+    },
+    {
+      "state": "Andhra Pradesh",
+      "applications": 1416,
+      "total_benefit": 140718197,
+      "mean_benefit": 99377.25776836158,
+      "state_name": "Andhra Pradesh",
+      "mgnrega_expenditure_lakhs": 680813.69,
+      "mgnrega_persondays": 198467910,
+      "mgnrega_workers": 12380375
+    },
+    {
+      "state": "Karnataka",
+      "applications": 1407,
+      "total_benefit": 139195578,
+      "mean_benefit": 98930.75906183368,
+      "state_name": "Karnataka",
+      "mgnrega_expenditure_lakhs": 306634.91,
+      "mgnrega_persondays": 80284774,
+      "mgnrega_workers": 18006305
+    },
+    {
+      "state": "Madhya Pradesh",
+      "applications": 1402,
+      "total_benefit": 141266428,
+      "mean_benefit": 100760.64764621969,
+      "state_name": "Madhya Pradesh",
+      "mgnrega_expenditure_lakhs": 331964.69,
+      "mgnrega_persondays": 91655371,
+      "mgnrega_workers": 18152451
+    },
+    {
+      "state": "Bihar",
+      "applications": 1388,
+      "total_benefit": 147752409,
+      "mean_benefit": 106449.86239193083,
+      "state_name": "Bihar",
+      "mgnrega_expenditure_lakhs": 428911.89,
+      "mgnrega_persondays": 118687259,
+      "mgnrega_workers": 22743075
+    }
+  ],
+  "correlation_heatmap": {
+    "variables": [
+      "Age",
+      "Declared Income",
+      "Verified Income",
+      "Benefit Amount",
+      "Prev Applications",
+      "Prev Benefits",
+      "Risk Score"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1.0
+      ],
+      [
+        1,
+        0,
+        0.009
+      ],
+      [
+        2,
+        0,
+        -0.003
+      ],
+      [
+        3,
+        0,
+        0.001
+      ],
+      [
+        4,
+        0,
+        -0.003
+      ],
+      [
+        5,
+        0,
+        -0.007
+      ],
+      [
+        6,
+        0,
+        -0.003
+      ],
+      [
+        0,
+        1,
+        0.009
+      ],
+      [
+        1,
+        1,
+        1.0
+      ],
+      [
+        2,
+        1,
+        0.645
+      ],
+      [
+        3,
+        1,
+        -0.003
+      ],
+      [
+        4,
+        1,
+        0.019
+      ],
+      [
+        5,
+        1,
+        0.008
+      ],
+      [
+        6,
+        1,
+        0.025
+      ],
+      [
+        0,
+        2,
+        -0.003
+      ],
+      [
+        1,
+        2,
+        0.645
+      ],
+      [
+        2,
+        2,
+        1.0
+      ],
+      [
+        3,
+        2,
+        0.003
+      ],
+      [
+        4,
+        2,
+        -0.075
+      ],
+      [
+        5,
+        2,
+        -0.095
+      ],
+      [
+        6,
+        2,
+        0.488
+      ],
+      [
+        0,
+        3,
+        0.001
+      ],
+      [
+        1,
+        3,
+        -0.003
+      ],
+      [
+        2,
+        3,
+        0.003
+      ],
+      [
+        3,
+        3,
+        1.0
+      ],
+      [
+        4,
+        3,
+        -0.029
+      ],
+      [
+        5,
+        3,
+        -0.026
+      ],
+      [
+        6,
+        3,
+        0.04
+      ],
+      [
+        0,
+        4,
+        -0.003
+      ],
+      [
+        1,
+        4,
+        0.019
+      ],
+      [
+        2,
+        4,
+        -0.075
+      ],
+      [
+        3,
+        4,
+        -0.029
+      ],
+      [
+        4,
+        4,
+        1.0
+      ],
+      [
+        5,
+        4,
+        0.652
+      ],
+      [
+        6,
+        4,
+        -0.119
+      ],
+      [
+        0,
+        5,
+        -0.007
+      ],
+      [
+        1,
+        5,
+        0.008
+      ],
+      [
+        2,
+        5,
+        -0.095
+      ],
+      [
+        3,
+        5,
+        -0.026
+      ],
+      [
+        4,
+        5,
+        0.652
+      ],
+      [
+        5,
+        5,
+        1.0
+      ],
+      [
+        6,
+        5,
+        -0.166
+      ],
+      [
+        0,
+        6,
+        -0.003
+      ],
+      [
+        1,
+        6,
+        0.025
+      ],
+      [
+        2,
+        6,
+        0.488
+      ],
+      [
+        3,
+        6,
+        0.04
+      ],
+      [
+        4,
+        6,
+        -0.119
+      ],
+      [
+        5,
+        6,
+        -0.166
+      ],
+      [
+        6,
+        6,
+        1.0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+metric,value,notes
+total_application_records,14432,Total citizen applications in dataset
+unique_application_scheme_ids,10,Count of unique scheme IDs (SCH001 to SCH010)
+unique_catalog_scheme_ids,3397,Count of unique slugs in government_schemes_clean.csv
+direct_scheme_id_matches,0,Applications matching catalog on scheme_id == slug
+unmatched_scheme_id_applications,14432,Applications failing direct key join against catalog slug
+missing_scheme_ids,0,Null/missing scheme_id values in applications
+scheme_id_match_rate_pct,0.0%,Direct primary-foreign key match rate is 0.00% due to SCH00x vs slug formatting
+direct_scheme_name_matches,1495,Applications matching catalog on exact scheme_name
+scheme_name_match_rate_pct,10.36%,"Only 'Kisan Credit Card' (SCH009, 1495 apps) matches exact string"
+semantic_catalog_coverage_pct,100.00%,All 10 application schemes exist in catalog under formal titles; bridged via crosswalk

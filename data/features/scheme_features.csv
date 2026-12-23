@@ -1,0 +1,11 @@
+scheme_id,scheme_name,applications,unique_applicants,repeat_applications,average_benefit,median_benefit,verification_issue_rate,duplicate_rate,eligibility_mismatch_rate,transaction_anomaly_rate,female_application_share,male_application_share,average_applicant_age,average_declared_income,average_verified_income,income_gap_rate,high_risk_review_rate,income_criterion_present,age_criterion_present,state_residency_present,social_category_criterion_present,occupation_criterion_present,gender_criterion_present,landholding_criterion_present
+SCH001,PM-KISAN,1390,1282,108,6614.54,6056.5,19.71,12.09,1.58,1.8,48.49,49.42,46.4,213658.7,248016.46,12.52,28.49,False,False,False,False,False,False,True
+SCH002,MGNREGA Wage Support,1439,1286,153,16428.32,15129.0,21.54,16.47,1.11,1.6,48.37,49.9,46.6,220403.44,258309.39,12.65,32.11,False,True,True,False,False,False,False
+SCH003,PMAY-Gramin,1414,1262,152,129815.21,120786.0,19.59,16.34,1.13,1.49,46.32,51.63,46.4,221903.61,250001.19,11.17,29.56,True,False,True,True,False,True,False
+SCH004,Ujjwala Yojana,1473,1323,150,1766.2,1612.0,19.14,15.41,1.56,2.1,49.83,48.34,46.7,216672.04,238110.05,10.59,29.53,False,False,False,True,False,True,False
+SCH005,PM-JAY (Ayushman Bharat),1526,1354,172,555845.24,504835.0,21.04,16.58,1.31,2.03,45.48,52.75,46.3,213562.35,239963.79,12.06,32.37,False,False,False,False,False,False,False
+SCH006,National Old Age Pension,1453,1324,129,13207.16,12032.0,19.55,13.56,1.38,1.72,49.97,47.76,46.2,217403.03,253590.09,12.66,29.04,False,False,False,False,False,False,False
+SCH007,Sukanya Samriddhi,1428,1273,155,27983.27,25043.0,19.96,16.74,1.47,2.17,48.04,50.28,47.6,211554.56,240073.03,11.62,30.74,False,False,False,False,False,False,False
+SCH008,PM Awas Urban,1379,1266,113,164017.27,151102.0,18.27,12.55,1.45,1.67,47.5,50.25,47.5,213807.11,247211.37,10.59,27.12,True,False,False,False,False,False,False
+SCH009,Kisan Credit Card,1495,1323,172,54155.42,50614.0,20.8,17.39,0.8,1.61,46.35,51.64,46.9,208314.92,234580.97,11.37,30.9,False,False,False,False,False,False,False
+SCH010,National Scholarship,1435,1307,128,21989.18,20120.0,18.47,13.8,1.74,1.81,45.37,52.82,45.9,215827.71,246640.6,11.78,27.18,False,False,False,False,False,False,False

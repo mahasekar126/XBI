@@ -1,0 +1,8 @@
+pattern_type,regex,count,pct
+Income Criteria,\b(?:income|annual\s+income|family\s+income|bpl|below\s+poverty\s+line|lakh|rupees|₹|rs\.?|income\s+tax)\b,965,28.41
+Geographic / Domicile,\b(?:domicile|resident|state|native|panchayat|municipal|urban|rural)\b,1984,58.4
+Social Category (SC/ST/OBC/PwD),\b(?:sc|st|scheduled\s+caste|scheduled\s+tribe|obc|minority|differently\s+abled|pwd|disabled)\b,690,20.31
+Occupation / Livelihood,\b(?:farmer|cultivator|worker|labourer|artisan|weaver|student|construction|fisherman|fishermen|artisan|entrepreneur)\b,1323,38.95
+Age Limit / Cohort,\b(?:age|years?\s+old|age\s+limit|minimum\s+age|maximum\s+age|\d+\s*-\s*\d+\s*years?)\b,1009,29.7
+Gender / Women-Specific,\b(?:women|woman|female|girl|widow|maternity|pregnant|lactating)\b,642,18.9
+Landholding / Farm Size,\b(?:land|acre|hectare|marginal\s+farmer|small\s+farmer|landholding|katha)\b,245,7.21

@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XBI-Gov | Government Intelligence Analytics Platform</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <!-- Offline ECharts Engine with CDN fallback -->
+  <script src="vendor/echarts.min.js"></script>
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- ====================================================================
+         LEFT SIDEBAR NAVIGATION
+         ==================================================================== -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-row">
+          <div class="emblem-icon">
+            <span>GOV</span>
+          </div>
+          <div class="brand-title">
+            <span class="brand-name">XBI-Gov Analytics</span>
+            <span class="brand-badge">Public Intelligence BI</span>
+          </div>
+        </div>
+        <div class="gov-indicator-badge">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Senior Executive Dashboard
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Analytical Dimensions</div>
+
+        <a class="nav-item active" data-view="overview" href="#overview">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </span>
+          <span>Government Overview</span>
+        </a>
+
+        <a class="nav-item" data-view="regional" href="#regional">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+          </span>
+          <span>Regional Intelligence</span>
+          <span class="nav-badge">50 Dist.</span>
+        </a>
+
+        <a class="nav-item" data-view="schemes" href="#schemes">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </span>
+          <span>Scheme Intelligence</span>
+          <span class="nav-badge">10 Programs</span>
+        </a>
+
+        <a class="nav-item" data-view="financial" href="#financial">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </span>
+          <span>Financial Intelligence</span>
+          <span class="nav-badge">₹1,465 Cr</span>
+        </a>
+
+        <a class="nav-item" data-view="verification" href="#verification">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </span>
+          <span>Verification Integrity</span>
+          <span class="nav-badge warning">80.2% Pass</span>
+        </a>
+
+        <a class="nav-item" data-view="trends" href="#trends">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </span>
+          <span>Trend Analysis</span>
+          <span class="nav-badge">2025-26</span>
+        </a>
+
+        <a class="nav-item" data-view="insights" href="#insights">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+          </span>
+          <span>Explainable Insights</span>
+          <span class="nav-badge">20 Findings</span>
+        </a>
+
+        <div class="nav-section-title" style="margin-top:12px;">Quality & Operations</div>
+
+        <!-- Separate Dedicated Data Quality Section (Requirement 4) -->
+        <a class="nav-item" data-view="data-quality" href="#data-quality">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </span>
+          <span>Data Quality & Integrity</span>
+          <span class="nav-badge" style="background:rgba(16,185,129,0.15);color:#34d399;">100% Clean</span>
+        </a>
+
+        <a class="nav-item" data-view="review-queue" href="#review-queue">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+          </span>
+          <span>Case Triage Review</span>
+          <span class="nav-badge danger">1,519 High</span>
+        </a>
+
+        <div class="nav-section-title" style="margin-top:12px;">Live Citizen Integration</div>
+
+        <a class="nav-item" data-view="citizen-submissions" href="#citizen-submissions">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <span>Live Citizen Intake</span>
+          <span class="nav-badge" id="badge-live-submissions" style="background:rgba(59,130,246,0.18);color:#60a5fa;">Real Intake</span>
+        </a>
+
+        <a class="nav-item" data-view="governor-escalations" href="#governor-escalations">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+          </span>
+          <span>Governor Escalation Queue</span>
+          <span class="nav-badge danger" id="badge-governor-escalations">Review Queue</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="api-status-row">
+          <span style="display:flex;align-items:center;gap:6px;">
+            <span class="status-dot" id="api-status-dot"></span>
+            <span id="api-status-text" style="color:var(--text-secondary);font-weight:600;">Online | 127.0.0.1:5000</span>
+          </span>
+          <span class="badge-tag badge-synthetic">Flask API</span>
+        </div>
+        <div style="color:var(--text-dim);font-size:10.5px;line-height:1.3;">
+          Responsible AI & HITL: Mandatory human review before any benefit determination.
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         MAIN CONTENT AREA
+         ==================================================================== -->
+    <main class="main-content">
+
+      <!-- Sticky Top Filter & Navigation Bar -->
+      <header class="top-header">
+        <div class="header-title-box">
+          <div class="current-view-title" id="header-view-title">Government Overview</div>
+          <div class="current-view-subtitle">Welfare Schemes, Demographics, Regional Reach & Verification Intelligence</div>
+        </div>
+
+        <div class="filter-bar">
+          <span id="active-filter-badge" class="active-filter-pill" style="display:none;">0 Active Filters</span>
+
+          <!-- State Selector -->
+          <div class="filter-group">
+            <span class="filter-label">State</span>
+            <select id="filter-state" class="filter-select">
+              <option value="ALL">All States (10)</option>
+              <option value="Andhra Pradesh">Andhra Pradesh</option>
+              <option value="Bihar">Bihar</option>
+              <option value="Gujarat">Gujarat</option>
+              <option value="Karnataka">Karnataka</option>
+              <option value="Madhya Pradesh">Madhya Pradesh</option>
+              <option value="Maharashtra">Maharashtra</option>
+              <option value="Odisha">Odisha</option>
+              <option value="Rajasthan">Rajasthan</option>
+              <option value="Tamil Nadu">Tamil Nadu</option>
+              <option value="Uttar Pradesh">Uttar Pradesh</option>
+            </select>
+          </div>
+
+          <!-- Scheme Selector -->
+          <div class="filter-group">
+            <span class="filter-label">Scheme</span>
+            <select id="filter-scheme" class="filter-select">
+              <option value="ALL">All Schemes (10)</option>
+              <option value="SCH001">PM-KISAN</option>
+              <option value="SCH002">MGNREGA Wage Support</option>
+              <option value="SCH003">PMAY-Gramin</option>
+              <option value="SCH004">Ujjwala Yojana</option>
+              <option value="SCH005">PM-JAY (Ayushman)</option>
+              <option value="SCH006">National Old Age Pension</option>
+              <option value="SCH007">Sukanya Samriddhi</option>
+              <option value="SCH008">PM Awas Urban</option>
+              <option value="SCH009">Kisan Credit Card</option>
+              <option value="SCH010">National Scholarship</option>
+            </select>
+          </div>
+
+          <!-- Reach Status Filter -->
+          <div class="filter-group">
+            <span class="filter-label">Reach Status</span>
+            <select id="filter-status" class="filter-select">
+              <option value="ALL">All Reach Tiers</option>
+              <option value="HIGH_REACH">High Reach</option>
+              <option value="NORMAL_REACH">Normal Reach</option>
+              <option value="POTENTIAL_LOW_REACH">Potential Low Reach (7)</option>
+            </select>
+          </div>
+
+          <!-- Reset Filter Button -->
+          <button id="btn-reset-filters" class="btn btn-secondary btn-reset-filters" title="Reset all filters">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+            Reset
+          </button>
+
+          <!-- Government Officer Profile & Portal Switcher -->
+          <div style="display:flex;align-items:center;gap:8px;margin-left:10px;padding-left:10px;border-left:1px solid var(--border-subtle);">
+            <div id="officer-badge-pill" style="display:flex;align-items:center;gap:6px;background:rgba(37,99,235,0.15);border:1px solid rgba(37,99,235,0.3);padding:5px 10px;border-radius:20px;">
+              <span style="display:inline-block;width:7px;height:7px;background:#10b981;border-radius:50%;"></span>
+              <span id="officer-name-display" style="font-size:11px;font-weight:600;color:#93c5fd;">Gov Officer: Senior Reviewer</span>
+            </div>
+            <a href="http://localhost:5173/login?role=citizen" target="_blank" style="text-decoration:none;font-size:11px;color:#94a3b8;background:rgba(255,255,255,0.05);padding:5px 10px;border-radius:4px;border:1px solid var(--border-subtle);display:flex;align-items:center;gap:4px;" title="Switch to Citizen Portal Login">
+              <span>👤 Citizen Portal</span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- View Containers -->
+      <div class="view-container">
+
+        <!-- ================================================================
+             SECTION A: GOVERNMENT OVERVIEW
+             ================================================================ -->
+        <section id="view-overview" class="view-section active-view">
+          <div class="lineage-banner">
+            <div class="lineage-text">
+              Data Lineage & Governance: <strong>Empirical Intake (14,432 cases)</strong> anchored to <strong>Census 2011 Decennial Population</strong> and <strong>MGNREGA Benchmarks</strong>. All data points reflect real pipeline analytics.
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-synthetic">DEMO_SYNTHETIC_DATA</span>
+              <span class="badge-tag badge-census">CENSUS 2011 BASELINE</span>
+              <span class="badge-tag badge-hitl">HUMAN-IN-THE-LOOP</span>
+            </div>
+          </div>
+
+          <!-- High-Value Purpose-Driven KPI Cards -->
+          <div class="kpi-strip">
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-title">Total Applications</span>
+                <span class="kpi-icon">📋</span>
+              </div>
+              <div class="kpi-value" id="kpi-total-apps">14,432</div>
+              <div class="kpi-subtext">Across 10 Flagship Programs</div>
+            </div>
+
+            <div class="kpi-card success">
+              <div class="kpi-header">
+                <span class="kpi-title">Total Entitlements</span>
+                <span class="kpi-icon">💰</span>
+              </div>
+              <div class="kpi-value" id="kpi-total-outlay">₹1,465.06 Cr</div>
+              <div class="kpi-subtext">Statutory Benefit Outlays</div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-title">Straight-Through Rate</span>
+                <span class="kpi-icon">⚡</span>
+              </div>
+              <div class="kpi-value" id="kpi-clearance-rate">80.2%</div>
+              <div class="kpi-subtext"><span class="highlight">11,571 cases</span> passed all checks</div>
+            </div>
+
+            <div class="kpi-card warning">
+              <div class="kpi-header">
+                <span class="kpi-title">Caseworker Queue</span>
+                <span class="kpi-icon">🛡️</span>
+              </div>
+              <div class="kpi-value" id="kpi-high-priority">1,519</div>
+              <div class="kpi-subtext">Critical & High Priority Triage</div>
+            </div>
+
+            <div class="kpi-card danger">
+              <div class="kpi-header">
+                <span class="kpi-title">Low-Reach Flagged</span>
+                <span class="kpi-icon">📍</span>
+              </div>
+              <div class="kpi-value" id="kpi-low-reach">7 Districts</div>
+              <div class="kpi-subtext">Pop &ge; 5M with Reach &lt; 0.50/10k</div>
+            </div>
+          </div>
+
+          <!-- Large BI Charts Grid -->
+          <div class="chart-grid">
+            <!-- Chart 1: Funnel -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                    Application Intake & Multi-Stage Clearance Funnel
+                  </div>
+                  <div class="chart-subtitle">Progressive pass rates from submitted intake (100%) through Identity, Income, Bank, and Document verification to Straight-Through clearance (80.18%).</div>
+                </div>
+                <span class="chart-tag">Funnel Analytics</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-overview-funnel" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Stage conversion measures verification drop-offs | Remaining 19.82% queued for human caseworker review.</span>
+              </div>
+            </div>
+
+            <!-- Chart 2: Scheme Comparison Demand vs Outlay -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                    Scheme Demand vs Fiscal Outlay Magnitude
+                  </div>
+                  <div class="chart-subtitle">Dual-axis comparison of intake claim volume (bars) vs total authorized entitlement funding (line in ₹ Cr).</div>
+                </div>
+                <span class="chart-tag">Cross-Scheme BI</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-overview-schemes" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>PM-JAY leads in fiscal exposure (₹848 Cr) while application volumes remain evenly distributed ~1,440 per scheme.</span>
+              </div>
+            </div>
+
+            <!-- Chart 3: Benefit Bands Distribution -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    Fiscal Skew: Entitlement Bands vs Beneficiary Share
+                  </div>
+                  <div class="chart-subtitle">Comparing proportion of applicants in each tier against total public expenditure consumed. Large entitlements (>₹1 Lakh) represent 30.5% of applicants but 86.8% of fiscal outlay.</div>
+                </div>
+                <span class="chart-tag">Budget Disparity Analysis</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-overview-bands" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Micro (&lt;₹5k): 10.0% applicants (₹23.3L) | Small (₹5k-25k): 43.6% applicants (₹9.09 Cr) | Large (&gt;₹100k): 30.5% applicants (₹1,272 Cr).</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION B: REGIONAL INTELLIGENCE
+             ================================================================ -->
+        <section id="view-regional" class="view-section">
+          <div class="lineage-banner">
+            <div class="lineage-text">
+              Regional Performance Baseline: <strong>50 District Audits</strong> across 10 States evaluated with <strong>Census 2011 Decennial Population</strong> and <strong>MGNREGA Rural Labor Baselines</strong>.
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-census">50 AUDITED DISTRICTS</span>
+              <span class="badge-tag badge-synthetic">REACH INTENSITY / 10K</span>
+            </div>
+          </div>
+
+          <div class="chart-grid">
+            <!-- Chart 1: 50 Districts Ranked Bar Chart -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                    District Performance Matrix: Applications per 10,000 Population (50 Districts Ranked)
+                  </div>
+                  <div class="chart-subtitle">Direct district reach intensity against Census 2011 population denominator. Color-coded: Green = High Reach, Blue = Normal Reach, Red = Potential Low Reach. Click any bar to open District Dossier.</div>
+                </div>
+                <span class="chart-tag">Interactive Drilldown</span>
+              </div>
+              <div class="chart-body extra-tall">
+                <div id="chart-regional-rankings" class="echart-instance" style="min-height:560px;"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Sambalpur (Odisha) leads at 2.76 per 10k population | Bengaluru (Karnataka) lowest at 0.28 per 10k due to massive urban population denominator.</span>
+              </div>
+            </div>
+
+            <!-- Chart 2: Low-Reach District Deep Dive -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    Low-Reach Mega-Districts Audit (Pop &ge; 5M & Reach &lt; 0.50/10k)
+                  </div>
+                  <div class="chart-subtitle">7 high-population administrative districts flagged with low intake penetration relative to Census population. Requires localized CSC kiosk outreach audit.</div>
+                </div>
+                <span class="chart-tag">7 Flagged Regions</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-low-reach" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Districts: Patna (Bihar), Pune & Thane (MH), Ahmedabad & Surat (GJ), Bengaluru (KA), Jaipur (RJ).</span>
+              </div>
+            </div>
+
+            <!-- Chart 3: Demographic Correlation Scatter -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="18.5" cy="5.5" r=".5" fill="currentColor"/><circle cx="11.5" cy="11.5" r=".5" fill="currentColor"/><circle cx="16.5" cy="15.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="17.5" r=".5" fill="currentColor"/></svg>
+                    Socioeconomic Context: Census Literacy vs Application Reach
+                  </div>
+                  <div class="chart-subtitle">Scatter plot correlating Census Literacy (%) with Application Intensity. Bubble size proportional to MGNREGA Rural Labor Expenditure. Click bubble for dossier.</div>
+                </div>
+                <span class="chart-tag">Socioeconomic Correlation</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-demographic-scatter" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Demonstrates that high literacy alone does not guarantee high welfare scheme uptake without physical digital delivery points.</span>
+              </div>
+            </div>
+
+            <!-- Chart 4: State Performance vs MGNREGA Labor Baseline (Recreated EDA Plots 01 & 08) -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                    State Application Volume vs MGNREGA Rural Labor Performance
+                  </div>
+                  <div class="chart-subtitle">Cross-dataset evaluation comparing administrative intake volume (bars) with MGNREGA Public Works Labor Expenditure in ₹ Lakhs (line). Demonstrates alignment with high rural labor demand states (Odisha, Rajasthan, Madhya Pradesh).</div>
+                </div>
+                <span class="chart-tag">EDA Plots 01 & 08 Recreated</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-regional-mgnrega-state" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Tamil Nadu and Andhra Pradesh lead in generated persondays and expenditure, correlating with higher rural welfare application activity.</span>
+              </div>
+            </div>
+
+            <!-- Regional Table -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Complete 50-District Regional Intelligence Dossier Table</div>
+                  <div class="chart-subtitle">Audited demographics, verification issue rates, and rural development benchmarks. Click any row to examine full district dossier.</div>
+                </div>
+              </div>
+              <div class="table-responsive">
+                <table class="gov-table">
+                  <thead>
+                    <tr>
+                      <th>District</th>
+                      <th>State</th>
+                      <th>Applications</th>
+                      <th>Census 2011 Pop</th>
+                      <th>Reach / 10k</th>
+                      <th>Literacy Rate</th>
+                      <th>Verification Issue %</th>
+                      <th>Status Badge</th>
+                    </tr>
+                  </thead>
+                  <tbody id="regional-table-body">
+                    <!-- Populated by JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION C: SCHEME INTELLIGENCE
+             ================================================================ -->
+        <section id="view-schemes" class="view-section">
+          <div class="lineage-banner">
+            <div class="lineage-text">
+              Scheme Policy Analysis: <strong>10 Flagship National Programs</strong> audited against statutory eligibility rules, demographic parity, and duplicate application indicators.
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-synthetic">10 WELFARE PROGRAMS</span>
+              <span class="badge-tag badge-census">DEMOGRAPHIC PARITY</span>
+            </div>
+          </div>
+
+          <div class="chart-grid">
+            <!-- Chart 1: Scheme Demand -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Welfare Program Demand: Total vs Unique Citizens</div>
+                  <div class="chart-subtitle">Citizen application volume across all 10 welfare schemes. Repeat applications represent citizens filing multiple claims. Click bar to view eligibility criteria.</div>
+                </div>
+                <span class="chart-tag">Intake Volume</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-scheme-demand" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>PM-JAY leads in total applications (1,526) | PM Awas Urban (1,379) has the lowest duplicate claim count.</span>
+              </div>
+            </div>
+
+            <!-- Chart 2: Benefit Magnitude Log Scale -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Fiscal Entitlement Magnitude (Mean vs Median INR)</div>
+                  <div class="chart-subtitle">Authorized entitlement caps per scheme. Note logarithmic scale spanning from Ujjwala (₹1,766 mean) to PM-JAY (₹5,55,845 mean).</div>
+                </div>
+                <span class="chart-tag">Logarithmic Benefit Curve</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-scheme-benefit" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Entitlement caps represent statutory insurance or capital subsidy authorizations, not direct cash disbursements.</span>
+              </div>
+            </div>
+
+            <!-- Chart 3: Integrity & Risk Profile -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Scheme Integrity Profile: Duplicate vs Verification Issue Rates</div>
+                  <div class="chart-subtitle">Cross-tabulation of repeated applications and documentation discrepancies across schemes.</div>
+                </div>
+                <span class="chart-tag">Risk & Integrity</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-scheme-integrity" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Kisan Credit Card has highest duplicate filing rate (17.39%) | MGNREGA Wage Support has highest verification issues (21.54%).</span>
+              </div>
+            </div>
+
+            <!-- Chart 4: Gender Parity by Scheme -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Gender Inclusivity Across Schemes (Female vs Male Share %)</div>
+                  <div class="chart-subtitle">Stacked demographic proportion demonstrating equitable access across national welfare programs.</div>
+                </div>
+                <span class="chart-tag">Demographic Parity</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-scheme-gender" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Sukanya Samriddhi and Ujjwala reflect strong targeted female participation (~51.5% female).</span>
+              </div>
+            </div>
+
+            <!-- Chart 5: Demographic Age Cohort Distribution (Recreated EDA Plot 03) -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    Beneficiary Demographic Age Cohort Distribution (Median 47.0 Years)
+                  </div>
+                  <div class="chart-subtitle">Empirical breakdown of applicant ages across Youth (18-25: 1,992), Young Adults (26-35: 2,488), Core Workforce (36-50: 3,643), Mature Adults (51-65: 3,742), and Senior Citizens (65+: 2,567). Working-age adults comprise 58.4% of total intake.</div>
+                </div>
+                <span class="chart-tag">EDA Plot 03 Recreated</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-scheme-demographics" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Symmetrical distribution centered around a mean of 46.7 years (std dev 16.9) reflecting broad age inclusivity across programs.</span>
+              </div>
+            </div>
+
+            <!-- Scheme Table -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Flagship Schemes Comparative Matrix</div>
+                  <div class="chart-subtitle">Comprehensive operational metrics, benefit amounts, and data verification rates. Click row to inspect statutory rules.</div>
+                </div>
+              </div>
+              <div class="table-responsive">
+                <table class="gov-table">
+                  <thead>
+                    <tr>
+                      <th>Scheme Name</th>
+                      <th>Total Applications</th>
+                      <th>Unique Citizens</th>
+                      <th>Mean Benefit</th>
+                      <th>Gender Share (F/M)</th>
+                      <th>Duplicate Rate</th>
+                      <th>Verification Issue %</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="scheme-table-body">
+                    <!-- Populated by JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION D: FINANCIAL INTELLIGENCE
+             ================================================================ -->
+        <section id="view-financial" class="view-section">
+          <div class="lineage-banner">
+            <div class="lineage-text">
+              Statutory Fiscal Governance: Figures indicate <strong>authorized entitlement limits and approved benefit allocations</strong>. Entitlements do not equal direct cash treasury disbursements unless statutory payout conditions are met.
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-census">STATUTORY ENTITLEMENTS</span>
+              <span class="badge-tag badge-synthetic">INR (₹) CURRENCY</span>
+            </div>
+          </div>
+
+          <div class="kpi-strip">
+            <div class="kpi-card success">
+              <div class="kpi-header"><span class="kpi-title">Total Entitlement Value</span><span>₹</span></div>
+              <div class="kpi-value" id="fin-kpi-total">₹1,465.06 Cr</div>
+              <div class="kpi-subtext">Cumulative welfare commitment</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><span class="kpi-title">Average Benefit per Case</span><span>₹</span></div>
+              <div class="kpi-value" id="fin-kpi-avg">₹1,01,514.79</div>
+              <div class="kpi-subtext">Elevated by tertiary medical caps</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><span class="kpi-title">Median Benefit per Case</span><span>₹</span></div>
+              <div class="kpi-value" id="fin-kpi-median">₹22,848.00</div>
+              <div class="kpi-subtext">Reflects true typical citizen claim</div>
+            </div>
+          </div>
+
+          <div class="chart-grid">
+            <!-- Chart 1: Band Disparity -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Entitlement Band Budget Concentration</div>
+                  <div class="chart-subtitle">Applicant counts vs total fiscal allocation across Micro, Small, Medium, and Large entitlement tiers.</div>
+                </div>
+                <span class="chart-tag">Budget Concentration</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-fin-bands" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Large claims (>₹1L) absorb 86.83% of total fiscal allocation (₹1,272.15 Cr) despite covering only 30.5% of applicants.</span>
+              </div>
+            </div>
+
+            <!-- Chart 2: State Outlay -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Total Entitlement Outlay by State (₹ Crores)</div>
+                  <div class="chart-subtitle">Aggregated benefit entitlement distribution across all 10 analyzed states.</div>
+                </div>
+                <span class="chart-tag">State Fiscal Outlays</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-fin-states" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Maharashtra (₹165.7 Cr) and Karnataka (₹163.4 Cr) have highest entitlement exposures due to medical and urban housing claims.</span>
+              </div>
+            </div>
+
+            <!-- Chart 3: Top Districts Outlay -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Top 10 Districts by Financial Entitlement Volume</div>
+                  <div class="chart-subtitle">Leading districts ranked by cumulative benefit exposure. Click bar to open District Dossier.</div>
+                </div>
+                <span class="chart-tag">District Fiscal Exposure</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-fin-districts" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Bengaluru (₹37.5 Cr) and Jaipur (₹36.2 Cr) represent highest individual district fiscal commitments.</span>
+              </div>
+            </div>
+
+            <!-- Chart 4: Economic Discrepancy by Livelihood (Recreated EDA Plot 04) -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    Economic Discrepancy: Declared vs Verified Income across Livelihoods
+                  </div>
+                  <div class="chart-subtitle">Contrasting self-reported declared income (blue) against verified tax and banking income (cyan) across 7 occupational categories. Discrepancies highlight economic vulnerability and eligibility underreporting.</div>
+                </div>
+                <span class="chart-tag">EDA Plot 04 Recreated</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-fin-income-divergence" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Farmers and Daily Wage Labourers comprise >42% of intake; average discrepancy reaches +₹32,000 to +₹1,01,588 in authority review cases.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION E: VERIFICATION INTELLIGENCE
+             ================================================================ -->
+        <section id="view-verification" class="view-section">
+          <div class="lineage-banner warning-mode">
+            <div class="lineage-text">
+              Responsible AI Non-Punitive Notice: <strong>Anomaly scores and verification discrepancies indicate administrative data mismatches requiring human casework review.</strong> They do not imply wrongdoing or misconduct. Automated adverse benefit denial is prohibited.
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-hitl">NON-PUNITIVE AUDIT</span>
+              <span class="badge-tag badge-synthetic">NO AUTO-DENIAL</span>
+            </div>
+          </div>
+
+          <div class="kpi-strip">
+            <div class="kpi-card success">
+              <div class="kpi-header"><span class="kpi-title">Straight-Through Passed</span><span>⚡</span></div>
+              <div class="kpi-value" id="ver-kpi-straight">80.2%</div>
+              <div class="kpi-subtext">11,571 cases cleared without review</div>
+            </div>
+            <div class="kpi-card warning">
+              <div class="kpi-header"><span class="kpi-title">Verification Issue Rate</span><span>⚠️</span></div>
+              <div class="kpi-value" id="ver-kpi-issues">19.8%</div>
+              <div class="kpi-subtext">2,861 cases routed to caseworkers</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><span class="kpi-title">Identity Check Pass Rate</span><span>🆔</span></div>
+              <div class="kpi-value" id="ver-kpi-identity">95.3%</div>
+              <div class="kpi-subtext">Highest passing integrity stage</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><span class="kpi-title">Bank Account Pass Rate</span><span>🏦</span></div>
+              <div class="kpi-value" id="ver-kpi-bank">89.9%</div>
+              <div class="kpi-subtext">10.1% account mismatch/sharing rate</div>
+            </div>
+          </div>
+
+          <div class="chart-grid">
+            <!-- Chart 1: Verification Stages -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Sequential Verification Check Pass Rates</div>
+                  <div class="chart-subtitle">Clearance percentages across Identity, Income, Bank, and Document verification gates.</div>
+                </div>
+                <span class="chart-tag">Pipeline Gates</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-ver-stages" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Document verification (88.77%) represents the highest hurdle in the administrative clearance pipeline.</span>
+              </div>
+            </div>
+
+            <!-- Chart 2: Anomaly Distribution -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Multivariate Anomaly Score Distribution</div>
+                  <div class="chart-subtitle">Unsupervised Isolation Forest score bands: Normal (89.99%), Watch (5.00%), High Anomaly (5.01%).</div>
+                </div>
+                <span class="chart-tag">Unsupervised Triage</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-anomaly-dist" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>High anomaly cases are prioritized for senior caseworker audit; scores do not penalize applicants automatically.</span>
+              </div>
+            </div>
+
+            <!-- Chart 3: Anomaly Indicators (Recreated EDA Plot 06) -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    Prevalence of Verification & Anomaly Risk Indicators (%)
+                  </div>
+                  <div class="chart-subtitle">Relative prevalence of the 7 empirical anomaly flags across the 14,432 application intake pipeline. Ranked from highest frequency to lowest.</div>
+                </div>
+                <span class="chart-tag">EDA Plot 06 Recreated</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-ver-indicators" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Duplicate applications (15.13%) and shared bank accounts (7.22%) represent the most prevalent administrative flags.</span>
+              </div>
+            </div>
+
+            <!-- Chart 4: District Challenges -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Districts with Highest Verification Discrepancies (%)</div>
+                  <div class="chart-subtitle">Top 10 administrative districts with elevated documentation and bank account mismatch rates. Click bar to examine district dossier.</div>
+                </div>
+                <span class="chart-tag">Localized Integrity Audits</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-ver-districts" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Gwalior (MP) has highest discrepancy rate at 37.5%, followed by Tirupati (AP) at 32.1%.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION F: TREND ANALYSIS
+             ================================================================ -->
+        <section id="view-trends" class="view-section">
+          <div class="lineage-banner">
+            <div class="lineage-text">
+              Time-Series Intelligence: Empirical application intake spanning <strong>January 2025 through September 2026 (14,432 cases)</strong>. Forward simulated test records are isolated from analytical trends.
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-synthetic">HISTORICAL TIME-SERIES</span>
+              <span class="badge-tag badge-census">MONTHLY AGGREGATIONS</span>
+            </div>
+          </div>
+
+          <div class="chart-grid">
+            <!-- Chart 1: Monthly Intake Trend -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Monthly Welfare Application Intake Volume (2025–2026)</div>
+                  <div class="chart-subtitle">Chronological intake trend with 3-month moving average curve demonstrating steady intake velocity (~710 apps/month).</div>
+                </div>
+                <span class="chart-tag">Intake Velocity</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-trend-intake" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Intake peaked in January 2026 (783 applications) | September 2026 reflects partial month up to project freeze date.</span>
+              </div>
+            </div>
+
+            <!-- Chart 2: Monthly Financial Outlay -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Monthly Entitlement Financial Outlay (₹ Crores)</div>
+                  <div class="chart-subtitle">Monthly approved welfare benefit exposure trend over time.</div>
+                </div>
+                <span class="chart-tag">Fiscal Trajectory</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-trend-finance" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Monthly entitlement commitments consistently average ₹68 Cr to ₹79 Cr.</span>
+              </div>
+            </div>
+
+            <!-- Chart 3: Verification Integrity Rate Stability -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Clearance vs Verification Issue Rates Over Time (%)</div>
+                  <div class="chart-subtitle">Tracking monthly Straight-Through pass rate vs Verification Issue rate demonstrating pipeline stability.</div>
+                </div>
+                <span class="chart-tag">Pipeline Stability</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-trend-integrity" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Verification issue rates remain tightly bounded between 18.2% and 21.8% across all 20 operating months.</span>
+              </div>
+            </div>
+
+            <!-- Chart 4: Top Schemes Quarterly Trend -->
+            <div class="chart-card col-6">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Quarterly Intake Dynamics: Top Welfare Programs</div>
+                  <div class="chart-subtitle">Quarter-by-quarter intake volume comparison for top flagship programs (2025 Q1 to 2026 Q3).</div>
+                </div>
+                <span class="chart-tag">Quarterly Scheme Trajectory</span>
+              </div>
+              <div class="chart-body">
+                <div id="chart-trend-schemes" class="echart-instance"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Kisan Credit Card and MGNREGA demonstrate cyclical agricultural seasonality in Q2 and Q4.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION G: EXPLAINABLE INSIGHTS
+             ================================================================ -->
+        <section id="view-insights" class="view-section">
+          <div class="lineage-banner">
+            <div class="lineage-text">
+              20 Evidence-Based Analytical Findings: Structured into 5 rigorous dimensions: <strong>1. What Was Observed &bull; 2. Where Was It Observed &bull; 3. Supporting Metrics &bull; 4. Why It Matters & Action &bull; 5. Governance Limitations</strong>.
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-hitl">EXPLAINABLE BI</span>
+              <span class="badge-tag badge-census">EVIDENCE-BACKED</span>
+            </div>
+          </div>
+
+          <!-- Category Filter Bar -->
+          <div style="display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;">
+            <button class="btn btn-secondary insight-cat-btn btn-primary" data-cat="ALL">All Categories (20)</button>
+            <button class="btn btn-secondary insight-cat-btn" data-cat="DEMAND">Demand Intelligence</button>
+            <button class="btn btn-secondary insight-cat-btn" data-cat="REGIONAL">Regional Reach</button>
+            <button class="btn btn-secondary insight-cat-btn" data-cat="VERIFICATION">Verification Integrity</button>
+            <button class="btn btn-secondary insight-cat-btn" data-cat="LOW_REACH">Low-Reach Flags</button>
+            <button class="btn btn-secondary insight-cat-btn" data-cat="FINANCIAL">Financial Distribution</button>
+          </div>
+
+          <!-- Insights Grid Container -->
+          <div class="insights-grid" id="insights-grid-container">
+            <!-- Populated by JavaScript with 20 structured 5-question cards -->
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION H: DATA QUALITY & GOVERNANCE (REQUIREMENT 4)
+             ================================================================ -->
+        <section id="view-data-quality" class="view-section">
+          <div class="lineage-banner">
+            <div class="lineage-text">
+              Data Quality & Governance Audit: All 4 foundational datasets preserved in raw form. <strong>100% verified zero missing values in operational intake (14,432 records)</strong>; 3 duplicate schemes dropped; 1 empty column dropped; 1,189 statistical outliers logged via 1.5&times; IQR scan.
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-hitl">DATA QUALITY SCORECARD</span>
+              <span class="badge-tag badge-census">ZERO OPERATIONAL NULLS</span>
+            </div>
+          </div>
+
+          <!-- KPI Strip for Data Quality -->
+          <div class="kpi-strip">
+            <div class="kpi-card success">
+              <div class="kpi-header"><span class="kpi-title">Raw Datasets Preserved</span><span>📦</span></div>
+              <div class="kpi-value">4 / 4</div>
+              <div class="kpi-subtext">100% Raw Lineage Intact</div>
+            </div>
+            <div class="kpi-card success">
+              <div class="kpi-header"><span class="kpi-title">Operational Missing Cells</span><span>🛡️</span></div>
+              <div class="kpi-value">0 Nulls</div>
+              <div class="kpi-subtext">Across 14,432 Application Records</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><span class="kpi-title">Standardized Clean Datasets</span><span>⚡</span></div>
+              <div class="kpi-value">4 Files</div>
+              <div class="kpi-subtext">Standardized snake_case Columns</div>
+            </div>
+            <div class="kpi-card warning">
+              <div class="kpi-header"><span class="kpi-title">Cataloged Outliers (1.5x IQR)</span><span>📊</span></div>
+              <div class="kpi-value">1,189</div>
+              <div class="kpi-subtext">Logged in outlier_report.csv</div>
+            </div>
+          </div>
+
+          <div class="chart-grid">
+            <!-- Chart: Correlation Matrix Heatmap (Recreated EDA Plot 12) -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                    Application Operational Variables Pearson Correlation Matrix (EDA Heatmap)
+                  </div>
+                  <div class="chart-subtitle">7&times;7 cross-correlation matrix across Age, Declared Income, Verified Income, Benefit Amount, Previous Applications, Previous Benefits, and Risk Score. Notice strong correlation between Previous Applications & Benefits (r = 0.652) and Verified Income & Risk Score (r = 0.488).</div>
+                </div>
+                <span class="chart-tag">EDA Plot 12 Recreated</span>
+              </div>
+              <div class="chart-body extra-tall">
+                <div id="chart-quality-correlation" class="echart-instance" style="min-height:480px;"></div>
+              </div>
+              <div class="chart-footer-note">
+                <span>Empirical confirmation: Age has zero correlation with benefit entitlement amounts (r = 0.001), validating non-discriminatory statutory rule execution.</span>
+              </div>
+            </div>
+
+            <!-- Table 1: Validation Scorecard Table -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Foundational Datasets Validation Scorecard (Before vs After Cleaning)</div>
+                  <div class="chart-subtitle">Complete audit of raw sources vs processed outputs, row counts, null values, and standardization resolutions.</div>
+                </div>
+                <span class="chart-tag">Cleaning Verification</span>
+              </div>
+              <div class="table-responsive">
+                <table class="gov-table">
+                  <thead>
+                    <tr>
+                      <th>Dataset Name</th>
+                      <th>Processed Clean File</th>
+                      <th>Clean Dimensions</th>
+                      <th>Missing Cells (After / Before)</th>
+                      <th>Duplicates (After / Before)</th>
+                      <th>Cleaning Actions Applied</th>
+                    </tr>
+                  </thead>
+                  <tbody id="quality-scorecard-body">
+                    <!-- Populated by JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Table 2: Cleaning Log Sample -->
+            <div class="chart-card col-12">
+              <div class="chart-card-header">
+                <div class="chart-title-area">
+                  <div class="chart-title">Data Cleaning Audit Log (Extract from cleaning_log.csv)</div>
+                  <div class="chart-subtitle">Specific programmatic transformations recorded during Step 2 standardization pipeline.</div>
+                </div>
+                <span class="chart-tag">Standardization Log</span>
+              </div>
+              <div class="table-responsive">
+                <table class="gov-table">
+                  <thead>
+                    <tr>
+                      <th>Dataset</th>
+                      <th>Target Column</th>
+                      <th>Action Applied</th>
+                      <th>Rows Affected</th>
+                      <th>Audit Details & Notes</th>
+                    </tr>
+                  </thead>
+                  <tbody id="quality-cleaning-body">
+                    <!-- Populated by JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECONDARY SECTION: CASE REVIEW QUEUE
+             ================================================================ -->
+        <section id="view-review-queue" class="view-section">
+          <div class="lineage-banner warning-mode">
+            <div class="lineage-text">
+              Caseworker Triage Queue: Prioritized list of applications flagged for documentary discrepancy or statistical outlier status. <strong>Human caseworker verification is legally mandatory before benefit determination.</strong>
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag badge-hitl">HUMAN-IN-THE-LOOP MANDATE</span>
+            </div>
+          </div>
+
+          <div class="chart-card col-12">
+            <div class="chart-card-header">
+              <div class="chart-title-area">
+                <div class="chart-title">Prioritized Application Triage Queue (14,432 Total)</div>
+                <div class="chart-subtitle">Filter by Priority Tier. Click any application row to inspect empirical trigger features and verification flags.</div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:10px;">
+                <select id="review-priority-filter" class="filter-select" style="background:var(--bg-card);border:1px solid var(--border-subtle);padding:6px 10px;border-radius:4px;">
+                  <option value="">All Triage Tiers</option>
+                  <option value="CRITICAL_REVIEW" selected>Critical Review (20 cases)</option>
+                  <option value="HIGH_REVIEW">High Review (1,499 cases)</option>
+                  <option value="STANDARD_REVIEW">Standard Review (4,375 cases)</option>
+                  <option value="NORMAL">Normal Intake (8,538 cases)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="gov-table">
+                <thead>
+                  <tr>
+                    <th>Priority Tier</th>
+                    <th>Application ID</th>
+                    <th>Citizen ID</th>
+                    <th>Scheme Name</th>
+                    <th>Location</th>
+                    <th>Benefit Claim</th>
+                    <th>Anomaly Score</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="review-table-body">
+                  <!-- Populated by JavaScript -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION J: LIVE CITIZEN INTAKE (REQUIREMENT 5)
+             ================================================================ -->
+        <section id="view-citizen-submissions" class="view-section">
+          <!-- Integration Lineage Banner -->
+          <div class="lineage-banner" style="margin-bottom:1.25rem;">
+            <div class="lineage-text">
+              Real-Time Intake Stream: Persisted applications submitted via the <strong>XBI-Gov Citizen Portal</strong>. Each case includes traceable <strong>Three-Stage Verification</strong> (Stage 1: Validation, Stage 2: Consistency, Stage 3: Clearance/Escalation).
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag" style="background:rgba(59,130,246,0.2);color:#93c5fd;border:1px solid rgba(59,130,246,0.4);">LIVE BACKEND PERSISTENCE</span>
+              <span class="badge-tag badge-hitl">TRACEABLE THREE-STAGE ENGINE</span>
+            </div>
+          </div>
+
+          <div class="chart-panel" style="padding:1.25rem;">
+            <div class="chart-header-row" style="margin-bottom:1rem;display:flex;justify-content:space-between;align-items:center;">
+              <div>
+                <div class="chart-title">Citizen Applications Intake Stream</div>
+                <div class="chart-subtitle">Real-time applications submitted by citizens. Inspect submitted profiles, document proofs, and 3-stage verification traces.</div>
+              </div>
+              <button id="btn-refresh-citizen-apps" class="btn btn-secondary" style="display:flex;align-items:center;gap:6px;cursor:pointer;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                Refresh Intake
+              </button>
+            </div>
+
+            <div class="table-responsive">
+              <table class="gov-table">
+                <thead>
+                  <tr>
+                    <th>Application Number</th>
+                    <th>Citizen Applicant</th>
+                    <th>State & District</th>
+                    <th>Target Scheme</th>
+                    <th>Submission Timestamp</th>
+                    <th>Stage 1 Validation</th>
+                    <th>Stage 2 Consistency</th>
+                    <th>Status</th>
+                    <th>Dossier Action</th>
+                  </tr>
+                </thead>
+                <tbody id="citizen-apps-table-body">
+                  <tr><td colspan="9" style="text-align:center;padding:2rem;color:var(--text-muted);">Loading live citizen applications...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION K: GOVERNOR-LEVEL ESCALATION QUEUE (REQUIREMENT 7)
+             ================================================================ -->
+        <section id="view-governor-escalations" class="view-section">
+          <!-- Responsible AI Demonstration Notice -->
+          <div class="lineage-banner" style="margin-bottom:1.25rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);">
+            <div class="lineage-text" style="color:#fef3c7;">
+              <strong>Governor-Level Executive Review Demonstration Queue:</strong> Qualifying unresolved discrepancies and suspicious document indicators detected by Stage 3 Verification Engine. 
+              <em>Notice: Operates as an internal demonstration queue; automated benefit denial is prohibited. Authorized officers must inspect empirical evidence and record official review outcomes.</em>
+            </div>
+            <div class="lineage-tags">
+              <span class="badge-tag" style="background:rgba(245,158,11,0.25);color:#fbbf24;border:1px solid rgba(245,158,11,0.5);">GOVERNOR-LEVEL ESCALATION</span>
+              <span class="badge-tag badge-hitl">INTERNAL DEMO QUEUE</span>
+            </div>
+          </div>
+
+          <!-- Escalation Queue Stats -->
+          <div class="kpi-strip" style="margin-bottom:1.25rem;">
+            <div class="kpi-card">
+              <div class="kpi-header"><div class="kpi-label">Total Escalated Cases</div></div>
+              <div class="kpi-value" id="stat-total-escalations" style="color:#f59e0b;">0</div>
+              <div class="kpi-subtext">Stage 3 qualifying triggers</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><div class="kpi-label">Awaiting Officer Decision</div></div>
+              <div class="kpi-value warning" id="stat-pending-escalations">0</div>
+              <div class="kpi-subtext">Governor-Level Review Required</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><div class="kpi-label">Officer Approved / Waived</div></div>
+              <div class="kpi-value success" id="stat-approved-escalations">0</div>
+              <div class="kpi-subtext">Resolved after officer review</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><div class="kpi-label">Rectification Requested</div></div>
+              <div class="kpi-value info" id="stat-rectified-escalations">0</div>
+              <div class="kpi-subtext">Citizen clarification sought</div>
+            </div>
+          </div>
+
+          <div class="chart-panel" style="padding:1.25rem;">
+            <div class="chart-header-row" style="margin-bottom:1rem;display:flex;justify-content:space-between;align-items:center;">
+              <div>
+                <div class="chart-title">Governor-Level Prioritized Cases</div>
+                <div class="chart-subtitle">Persistent escalation records connected to actual citizen applications. Inspect evidence, trace audit trail, and record official outcome.</div>
+              </div>
+              <button id="btn-refresh-escalations" class="btn btn-secondary" style="display:flex;align-items:center;gap:6px;cursor:pointer;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                Refresh Queue
+              </button>
+            </div>
+
+            <div class="table-responsive">
+              <table class="gov-table">
+                <thead>
+                  <tr>
+                    <th>Escalation ID</th>
+                    <th>Application #</th>
+                    <th>Citizen Applicant</th>
+                    <th>Target Scheme</th>
+                    <th>Primary Reason for Escalation</th>
+                    <th>Status</th>
+                    <th>Audit Events</th>
+                    <th>Officer Decision</th>
+                  </tr>
+                </thead>
+                <tbody id="escalations-table-body">
+                  <tr><td colspan="8" style="text-align:center;padding:2rem;color:var(--text-muted);">Loading Governor escalation cases...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ====================================================================
+       INTERACTIVE DOSSIER MODAL
+       ==================================================================== -->
+  <div id="dossier-modal" class="modal-overlay">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title" id="modal-dossier-title">Intelligence Dossier</div>
+        <button id="btn-close-modal" class="btn-close-modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-dossier-body">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Scripts -->
+  <script src="js/api-client.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+scheme_id,scheme_name,applications,unique_applicants,repeat_applications,average_benefit,median_benefit,verification_issue_rate,duplicate_rate,eligibility_mismatch_rate,transaction_anomaly_rate
+SCH001,PM-KISAN,1390,1282,108,6614.54,6056.5,19.71%,12.09%,1.58%,1.8%
+SCH002,MGNREGA Wage Support,1439,1286,153,16428.32,15129.0,21.54%,16.47%,1.11%,1.6%
+SCH003,PMAY-Gramin,1414,1262,152,129815.21,120786.0,19.59%,16.34%,1.13%,1.49%
+SCH004,Ujjwala Yojana,1473,1323,150,1766.2,1612.0,19.14%,15.41%,1.56%,2.1%
+SCH005,PM-JAY (Ayushman Bharat),1526,1354,172,555845.24,504835.0,21.04%,16.58%,1.31%,2.03%
+SCH006,National Old Age Pension,1453,1324,129,13207.16,12032.0,19.55%,13.56%,1.38%,1.72%
+SCH007,Sukanya Samriddhi,1428,1273,155,27983.27,25043.0,19.96%,16.74%,1.47%,2.17%
+SCH008,PM Awas Urban,1379,1266,113,164017.27,151102.0,18.27%,12.55%,1.45%,1.67%
+SCH009,Kisan Credit Card,1495,1323,172,54155.42,50614.0,20.8%,17.39%,0.8%,1.61%
+SCH010,National Scholarship,1435,1307,128,21989.18,20120.0,18.47%,13.8%,1.74%,1.81%

@@ -1,0 +1,202 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "monitoring_attributes": [
+    "gender",
+    "age_group",
+    "state"
+  ],
+  "model_feature_policy": "EXCLUDED: Protected attributes are strictly excluded from predictive model tensors and scoring algorithms.",
+  "purpose": "Post-hoc monitoring for unintended administrative disparities; never used for automated eligibility decisions.",
+  "demographic_monitoring": [
+    {
+      "demographic_dimension": "Gender",
+      "cohort": "Female",
+      "sample_size": 6864,
+      "mean_anomaly_score": 0.3331,
+      "normal_pct": 89.71,
+      "watch_pct": 5.1,
+      "high_anomaly_pct": 5.19,
+      "parity_ratio_vs_female": 2.103
+    },
+    {
+      "demographic_dimension": "Gender",
+      "cohort": "Male",
+      "sample_size": 7287,
+      "mean_anomaly_score": 0.3329,
+      "normal_pct": 90.13,
+      "watch_pct": 4.93,
+      "high_anomaly_pct": 4.94,
+      "parity_ratio_vs_female": 2.003
+    },
+    {
+      "demographic_dimension": "Gender",
+      "cohort": "Other",
+      "sample_size": 281,
+      "mean_anomaly_score": 0.3066,
+      "normal_pct": 93.24,
+      "watch_pct": 4.27,
+      "high_anomaly_pct": 2.49,
+      "parity_ratio_vs_female": 1.01
+    },
+    {
+      "demographic_dimension": "Age Group",
+      "cohort": "18-25",
+      "sample_size": 1992,
+      "mean_anomaly_score": 0.3311,
+      "normal_pct": 93.27,
+      "watch_pct": 3.31,
+      "high_anomaly_pct": 3.41,
+      "parity_ratio_vs_female": 0.683
+    },
+    {
+      "demographic_dimension": "Age Group",
+      "cohort": "26-35",
+      "sample_size": 2488,
+      "mean_anomaly_score": 0.2797,
+      "normal_pct": 95.26,
+      "watch_pct": 2.61,
+      "high_anomaly_pct": 2.13,
+      "parity_ratio_vs_female": 0.426
+    },
+    {
+      "demographic_dimension": "Age Group",
+      "cohort": "36-45",
+      "sample_size": 2426,
+      "mean_anomaly_score": 0.2795,
+      "normal_pct": 95.38,
+      "watch_pct": 2.64,
+      "high_anomaly_pct": 1.98,
+      "parity_ratio_vs_female": 0.396
+    },
+    {
+      "demographic_dimension": "Age Group",
+      "cohort": "46-55",
+      "sample_size": 2492,
+      "mean_anomaly_score": 0.2738,
+      "normal_pct": 96.31,
+      "watch_pct": 1.97,
+      "high_anomaly_pct": 1.73,
+      "parity_ratio_vs_female": 0.345
+    },
+    {
+      "demographic_dimension": "Age Group",
+      "cohort": "56-65",
+      "sample_size": 2467,
+      "mean_anomaly_score": 0.3781,
+      "normal_pct": 85.0,
+      "watch_pct": 7.34,
+      "high_anomaly_pct": 7.66,
+      "parity_ratio_vs_female": 1.532
+    },
+    {
+      "demographic_dimension": "Age Group",
+      "cohort": "66+",
+      "sample_size": 2567,
+      "mean_anomaly_score": 0.4478,
+      "normal_pct": 75.93,
+      "watch_pct": 11.53,
+      "high_anomaly_pct": 12.54,
+      "parity_ratio_vs_female": 2.509
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Andhra Pradesh",
+      "sample_size": 1416,
+      "mean_anomaly_score": 0.3379,
+      "normal_pct": 90.68,
+      "watch_pct": 5.01,
+      "high_anomaly_pct": 4.31,
+      "parity_ratio_vs_female": 0.862
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Bihar",
+      "sample_size": 1388,
+      "mean_anomaly_score": 0.442,
+      "normal_pct": 73.34,
+      "watch_pct": 11.96,
+      "high_anomaly_pct": 14.7,
+      "parity_ratio_vs_female": 2.939
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Karnataka",
+      "sample_size": 1407,
+      "mean_anomaly_score": 0.3413,
+      "normal_pct": 89.55,
+      "watch_pct": 5.33,
+      "high_anomaly_pct": 5.12,
+      "parity_ratio_vs_female": 1.023
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Madhya Pradesh",
+      "sample_size": 1402,
+      "mean_anomaly_score": 0.2853,
+      "normal_pct": 94.94,
+      "watch_pct": 2.71,
+      "high_anomaly_pct": 2.35,
+      "parity_ratio_vs_female": 0.471
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Maharashtra",
+      "sample_size": 1503,
+      "mean_anomaly_score": 0.3183,
+      "normal_pct": 91.82,
+      "watch_pct": 3.73,
+      "high_anomaly_pct": 4.46,
+      "parity_ratio_vs_female": 0.892
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Odisha",
+      "sample_size": 1476,
+      "mean_anomaly_score": 0.3437,
+      "normal_pct": 87.33,
+      "watch_pct": 6.03,
+      "high_anomaly_pct": 6.64,
+      "parity_ratio_vs_female": 1.328
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Rajasthan",
+      "sample_size": 1485,
+      "mean_anomaly_score": 0.3268,
+      "normal_pct": 91.45,
+      "watch_pct": 4.31,
+      "high_anomaly_pct": 4.24,
+      "parity_ratio_vs_female": 0.848
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Tamil Nadu",
+      "sample_size": 1428,
+      "mean_anomaly_score": 0.3074,
+      "normal_pct": 92.65,
+      "watch_pct": 4.41,
+      "high_anomaly_pct": 2.94,
+      "parity_ratio_vs_female": 0.588
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "Uttar Pradesh",
+      "sample_size": 1445,
+      "mean_anomaly_score": 0.3054,
+      "normal_pct": 94.95,
+      "watch_pct": 2.56,
+      "high_anomaly_pct": 2.49,
+      "parity_ratio_vs_female": 0.498
+    },
+    {
+      "demographic_dimension": "State",
+      "cohort": "West Bengal",
+      "sample_size": 1482,
+      "mean_anomaly_score": 0.3205,
+      "normal_pct": 92.65,
+      "watch_pct": 4.18,
+      "high_anomaly_pct": 3.17,
+      "parity_ratio_vs_female": 0.634
+    }
+  ]
+}

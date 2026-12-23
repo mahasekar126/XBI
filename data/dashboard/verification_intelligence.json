@@ -1,0 +1,412 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "verification_rates": {
+    "identity_verification_rate": 0.9525,
+    "income_verification_rate": 0.9435,
+    "bank_verification_rate": 0.8986,
+    "document_verification_rate": 0.8877,
+    "all_verifications_passed_rate": 0.8018,
+    "verification_issue_rate": 0.1982
+  },
+  "verification_funnel": [
+    {
+      "stage": "SUBMITTED",
+      "count": 14432,
+      "percentage": 100.0
+    },
+    {
+      "stage": "IDENTITY_VERIFIED",
+      "count": 13746,
+      "percentage": 95.25
+    },
+    {
+      "stage": "INCOME_VERIFIED",
+      "count": 13616,
+      "percentage": 94.35
+    },
+    {
+      "stage": "BANK_VERIFIED",
+      "count": 12968,
+      "percentage": 89.86
+    },
+    {
+      "stage": "DOCUMENT_VERIFIED",
+      "count": 12812,
+      "percentage": 88.77
+    },
+    {
+      "stage": "ALL_VERIFICATIONS_PASSED",
+      "count": 11571,
+      "percentage": 80.18
+    },
+    {
+      "stage": "REVIEW_QUEUE",
+      "count": 2861,
+      "percentage": 19.82
+    }
+  ],
+  "verification_by_district": [
+    {
+      "state": "Andhra Pradesh",
+      "district": "Guntur",
+      "application_count": 281,
+      "verification_issue_rate": 27.76
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Nellore",
+      "application_count": 277,
+      "verification_issue_rate": 23.83
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "application_count": 302,
+      "verification_issue_rate": 32.12
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Vijayawada",
+      "application_count": 284,
+      "verification_issue_rate": 30.99
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "application_count": 272,
+      "verification_issue_rate": 27.21
+    },
+    {
+      "state": "Bihar",
+      "district": "Bhagalpur",
+      "application_count": 293,
+      "verification_issue_rate": 26.96
+    },
+    {
+      "state": "Bihar",
+      "district": "Darbhanga",
+      "application_count": 260,
+      "verification_issue_rate": 29.62
+    },
+    {
+      "state": "Bihar",
+      "district": "Gaya",
+      "application_count": 289,
+      "verification_issue_rate": 31.83
+    },
+    {
+      "state": "Bihar",
+      "district": "Muzaffarpur",
+      "application_count": 277,
+      "verification_issue_rate": 24.19
+    },
+    {
+      "state": "Bihar",
+      "district": "Patna",
+      "application_count": 269,
+      "verification_issue_rate": 33.46
+    },
+    {
+      "state": "Karnataka",
+      "district": "Belagavi",
+      "application_count": 279,
+      "verification_issue_rate": 25.45
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru",
+      "application_count": 272,
+      "verification_issue_rate": 27.21
+    },
+    {
+      "state": "Karnataka",
+      "district": "Hubli",
+      "application_count": 264,
+      "verification_issue_rate": 29.55
+    },
+    {
+      "state": "Karnataka",
+      "district": "Mangaluru",
+      "application_count": 295,
+      "verification_issue_rate": 31.19
+    },
+    {
+      "state": "Karnataka",
+      "district": "Mysuru",
+      "application_count": 297,
+      "verification_issue_rate": 28.96
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Bhopal",
+      "application_count": 285,
+      "verification_issue_rate": 27.72
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Gwalior",
+      "application_count": 280,
+      "verification_issue_rate": 37.5
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Indore",
+      "application_count": 274,
+      "verification_issue_rate": 28.83
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Jabalpur",
+      "application_count": 287,
+      "verification_issue_rate": 26.13
+    },
+    {
+      "state": "Madhya Pradesh",
+      "district": "Ujjain",
+      "application_count": 276,
+      "verification_issue_rate": 29.35
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Aurangabad",
+      "application_count": 283,
+      "verification_issue_rate": 31.45
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai",
+      "application_count": 325,
+      "verification_issue_rate": 24.62
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nagpur",
+      "application_count": 326,
+      "verification_issue_rate": 30.06
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nashik",
+      "application_count": 294,
+      "verification_issue_rate": 31.29
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "application_count": 275,
+      "verification_issue_rate": 24.0
+    },
+    {
+      "state": "Odisha",
+      "district": "Bhubaneswar",
+      "application_count": 254,
+      "verification_issue_rate": 29.13
+    },
+    {
+      "state": "Odisha",
+      "district": "Cuttack",
+      "application_count": 319,
+      "verification_issue_rate": 35.74
+    },
+    {
+      "state": "Odisha",
+      "district": "Puri",
+      "application_count": 328,
+      "verification_issue_rate": 32.93
+    },
+    {
+      "state": "Odisha",
+      "district": "Rourkela",
+      "application_count": 288,
+      "verification_issue_rate": 36.81
+    },
+    {
+      "state": "Odisha",
+      "district": "Sambalpur",
+      "application_count": 287,
+      "verification_issue_rate": 30.31
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Ajmer",
+      "application_count": 274,
+      "verification_issue_rate": 27.01
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jaipur",
+      "application_count": 306,
+      "verification_issue_rate": 31.37
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jodhpur",
+      "application_count": 308,
+      "verification_issue_rate": 33.77
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Kota",
+      "application_count": 306,
+      "verification_issue_rate": 31.05
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Udaipur",
+      "application_count": 291,
+      "verification_issue_rate": 30.93
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "application_count": 253,
+      "verification_issue_rate": 26.48
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Coimbatore",
+      "application_count": 285,
+      "verification_issue_rate": 31.23
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Madurai",
+      "application_count": 304,
+      "verification_issue_rate": 34.21
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Salem",
+      "application_count": 291,
+      "verification_issue_rate": 36.77
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Trichy",
+      "application_count": 295,
+      "verification_issue_rate": 35.59
+    },
+    {
+      "state": "Uttar Pradesh",
+      "district": "Agra",
+      "application_count": 323,
+      "verification_issue_rate": 29.72
+    },
+    {
+      "state": "Uttar Pradesh",
+      "district": "Kanpur",
+      "application_count": 282,
+      "verification_issue_rate": 26.24
+    },
+    {
+      "state": "Uttar Pradesh",
+      "district": "Lucknow",
+      "application_count": 284,
+      "verification_issue_rate": 25.7
+    },
+    {
+      "state": "Uttar Pradesh",
+      "district": "Meerut",
+      "application_count": 266,
+      "verification_issue_rate": 26.32
+    },
+    {
+      "state": "Uttar Pradesh",
+      "district": "Varanasi",
+      "application_count": 290,
+      "verification_issue_rate": 29.31
+    },
+    {
+      "state": "West Bengal",
+      "district": "Asansol",
+      "application_count": 288,
+      "verification_issue_rate": 31.6
+    },
+    {
+      "state": "West Bengal",
+      "district": "Durgapur",
+      "application_count": 279,
+      "verification_issue_rate": 23.66
+    },
+    {
+      "state": "West Bengal",
+      "district": "Howrah",
+      "application_count": 326,
+      "verification_issue_rate": 27.91
+    },
+    {
+      "state": "West Bengal",
+      "district": "Kolkata",
+      "application_count": 320,
+      "verification_issue_rate": 28.44
+    },
+    {
+      "state": "West Bengal",
+      "district": "Siliguri",
+      "application_count": 269,
+      "verification_issue_rate": 30.48
+    }
+  ],
+  "verification_by_scheme": [
+    {
+      "scheme_id": "SCH001",
+      "scheme_name": "PM-KISAN",
+      "applications": 1390,
+      "verification_issue_rate": 19.71
+    },
+    {
+      "scheme_id": "SCH002",
+      "scheme_name": "MGNREGA Wage Support",
+      "applications": 1439,
+      "verification_issue_rate": 21.54
+    },
+    {
+      "scheme_id": "SCH003",
+      "scheme_name": "PMAY-Gramin",
+      "applications": 1414,
+      "verification_issue_rate": 19.59
+    },
+    {
+      "scheme_id": "SCH004",
+      "scheme_name": "Ujjwala Yojana",
+      "applications": 1473,
+      "verification_issue_rate": 19.14
+    },
+    {
+      "scheme_id": "SCH005",
+      "scheme_name": "PM-JAY (Ayushman Bharat)",
+      "applications": 1526,
+      "verification_issue_rate": 21.04
+    },
+    {
+      "scheme_id": "SCH006",
+      "scheme_name": "National Old Age Pension",
+      "applications": 1453,
+      "verification_issue_rate": 19.55
+    },
+    {
+      "scheme_id": "SCH007",
+      "scheme_name": "Sukanya Samriddhi",
+      "applications": 1428,
+      "verification_issue_rate": 19.96
+    },
+    {
+      "scheme_id": "SCH008",
+      "scheme_name": "PM Awas Urban",
+      "applications": 1379,
+      "verification_issue_rate": 18.27
+    },
+    {
+      "scheme_id": "SCH009",
+      "scheme_name": "Kisan Credit Card",
+      "applications": 1495,
+      "verification_issue_rate": 20.8
+    },
+    {
+      "scheme_id": "SCH010",
+      "scheme_name": "National Scholarship",
+      "applications": 1435,
+      "verification_issue_rate": 18.47
+    }
+  ]
+}

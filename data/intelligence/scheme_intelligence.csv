@@ -1,0 +1,11 @@
+scheme_id,scheme_name,applications,unique_applicants,repeat_applications,average_benefit,median_benefit,high_review_rate,medium_review_rate,low_review_rate,duplicate_rate,female_share,male_share,income_rule_present,age_rule_present
+SCH001,PM-KISAN,1390,1282,108,6614.54,6056.5,6.26,26.83,66.91,12.09,48.49,49.42,False,False
+SCH002,MGNREGA Wage Support,1439,1286,153,16428.32,15129.0,7.23,29.4,63.38,16.47,48.37,49.9,False,True
+SCH003,PMAY-Gramin,1414,1262,152,129815.21,120786.0,4.46,29.56,65.98,16.34,46.32,51.63,True,False
+SCH004,Ujjwala Yojana,1473,1323,150,1766.2,1612.0,4.21,29.53,66.26,15.41,49.83,48.34,False,False
+SCH005,PM-JAY (Ayushman Bharat),1526,1354,172,555845.24,504835.0,5.5,31.59,62.91,16.58,45.48,52.75,False,False
+SCH006,National Old Age Pension,1453,1324,129,13207.16,12032.0,6.68,26.98,66.35,13.56,49.97,47.76,False,False
+SCH007,Sukanya Samriddhi,1428,1273,155,27983.27,25043.0,5.32,29.97,64.71,16.74,48.04,50.28,False,False
+SCH008,PM Awas Urban,1379,1266,113,164017.27,151102.0,5.66,25.82,68.53,12.55,47.5,50.25,True,False
+SCH009,Kisan Credit Card,1495,1323,172,54155.42,50614.0,5.62,29.83,64.55,17.39,46.35,51.64,False,False
+SCH010,National Scholarship,1435,1307,128,21989.18,20120.0,5.64,26.76,67.6,13.8,45.37,52.82,False,False

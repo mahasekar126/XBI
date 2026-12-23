@@ -1,0 +1,84 @@
+feature_name,source_dataset,data_type,decision_point,model_status,exclusion_reason
+application_id,application_verification,string,Post-Verification / Target / Protected,EXCLUDED_IDENTIFIER,Primary key; risk of spurious memorization.
+applicant_id,application_verification,string,Post-Verification / Target / Protected,EXCLUDED_IDENTIFIER,Citizen key; tracking only.
+scheme_id,application_verification,string,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+scheme_name,application_verification,string,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+state,application_verification,string,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+district,application_verification,string,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+age,application_verification,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+gender,application_verification,string,Post-Verification / Target / Protected,EXCLUDED_PROTECTED_ATTRIBUTE,Protected attribute under Articles 14 & 15; fairness monitoring only.
+employment_status,application_verification,string,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+application_date,application_verification,date,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+income_difference,application_verification,float,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Calculated as Verified - Declared income.
+income_difference_abs,application_verification,float,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Absolute revenue verification gap.
+income_difference_pct,application_verification,float,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Normalized revenue verification gap.
+income_verification_gap_flag,application_verification,boolean,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Discrepancy flag exceeding threshold.
+income_understatement_flag,application_verification,boolean,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Means-test understatement flag (100% co-linear with review signal).
+age_group,application_verification,string,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+senior_citizen_flag,application_verification,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+working_age_flag,application_verification,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+has_previous_application,application_verification,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+has_previous_benefit,application_verification,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+previous_application_flag,application_verification,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+previous_benefit_flag,application_verification,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+repeat_application_flag,application_verification,boolean,Post-Verification / Target / Protected,EXCLUDED_CAUTION_VARIABLE,Post-ingestion database cross-match.
+multi_scheme_applicant_flag,application_verification,boolean,Post-Verification / Target / Protected,EXCLUDED_CAUTION_VARIABLE,Cross-registry multi-filing flag.
+same_scheme_reapplication_flag,application_verification,boolean,Post-Verification / Target / Protected,EXCLUDED_CAUTION_VARIABLE,Duplicate filing flag co-linear with target.
+verification_pass_count,application_verification,integer,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Sum of post-verification clearance gates.
+verification_fail_count,application_verification,integer,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Sum of post-verification defects.
+all_verifications_passed,application_verification,boolean,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Straight-through clearance outcome.
+any_verification_issue,application_verification,boolean,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Manual review routing flag.
+verification_issue_count,application_verification,integer,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Post-verification issue count.
+anomaly_indicator_count,application_verification,integer,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Compound defect score summing post-intake mismatches.
+fraud_risk_score,application_verification,float,Post-Verification / Target / Protected,EXCLUDED_TARGET_LEAKAGE,Synthetic composite derived from verification outcomes (R2=0.934).
+risk_score_band,application_verification,string,Post-Verification / Target / Protected,EXCLUDED_TARGET_LEAKAGE,Discretized synthetic score; circular target leakage.
+fraud_label,application_verification,integer,Post-Verification / Target / Protected,EXCLUDED_TARGET_LEAKAGE,Target outcome variable; administrative review label.
+benefit_amount,application_verification,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+benefit_amount_log,application_verification,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+benefit_band,application_verification,string,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+application_year,application_verification,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+application_month,application_verification,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+application_quarter,application_verification,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+application_month_name,application_verification,string,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+future_simulated_record_flag,application_verification,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+bank_account_id,application_verification,string,Post-Verification / Target / Protected,EXCLUDED_CAUTION_VARIABLE,Entity cluster identifier.
+address_id,application_verification,string,Post-Verification / Target / Protected,EXCLUDED_CAUTION_VARIABLE,Entity cluster identifier.
+female_application_share,scheme_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+male_application_share,scheme_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+average_applicant_age,scheme_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+average_declared_income,scheme_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+average_verified_income,scheme_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+income_gap_rate,scheme_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+high_risk_review_rate,scheme_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+income_criterion_present,scheme_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+age_criterion_present,scheme_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+state_residency_present,scheme_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+social_category_criterion_present,scheme_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+occupation_criterion_present,scheme_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+gender_criterion_present,scheme_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+landholding_criterion_present,scheme_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+application_count,regional_features,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+unique_applicants,regional_features,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+repeat_application_count,regional_features,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+duplicate_application_count,regional_features,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+verification_issue_count,regional_features,integer,Post-Verification / Target / Protected,EXCLUDED_POST_VERIFICATION,Post-verification issue count.
+verification_issue_rate,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+anomaly_indicator_rate,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+average_benefit,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+median_benefit,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+average_declared_income,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+average_verified_income,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+average_income_gap,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+population_2011,regional_features,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+applications_per_10000_population,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+literacy_rate,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+workforce_indicator,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+agriculture_workforce_indicator,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+potential_low_reach_flag,regional_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+mgnrega_data_available,regional_features,boolean,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+mgnrega_person_days,regional_features,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+mgnrega_expenditure,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+mgnrega_workers,regional_features,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+mgnrega_women_participation,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+mgnrega_completed_works,regional_features,integer,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."
+mgnrega_average_daily_wage,regional_features,float,Decision Point A (Pre-Verification Intake),USED_IN_MODEL_OR_CONTEXT,"Approved pre-intake citizen, program, or structural context feature."

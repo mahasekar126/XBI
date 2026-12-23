@@ -1,0 +1,139 @@
+{
+  "data_status": "VERIFIED_DATA_QUALITY_ASSETS",
+  "summary": {
+    "total_raw_datasets": 4,
+    "total_processed_datasets": 4,
+    "total_cleaning_actions": 18,
+    "total_outliers_logged": 1189,
+    "zero_missing_in_operational_data": true
+  },
+  "validation_scorecard": [
+    {
+      "dataset_name": "Indian Government Schemes",
+      "source_file": "updated_data.csv",
+      "clean_file": "government_schemes_clean.csv",
+      "raw_rows": 3400,
+      "clean_rows": 3397,
+      "raw_cols": 11,
+      "clean_cols": 10,
+      "missing_before": 3442,
+      "missing_after": 42,
+      "duplicates_before": 3,
+      "duplicates_after": 0,
+      "cleaning_actions": "Dropped 100% empty column 'Unnamed: 9' (3,400 nulls), removed 3 duplicate schemes, normalized Title Case, retained 42 legitimate structural nulls."
+    },
+    {
+      "dataset_name": "MGNREGA Rural Labor Baseline",
+      "source_file": "NREGA (1).csv",
+      "clean_file": "mgnrega_clean.csv",
+      "raw_rows": 740,
+      "clean_rows": 740,
+      "raw_cols": 30,
+      "clean_cols": 30,
+      "missing_before": 0,
+      "missing_after": 0,
+      "duplicates_before": 0,
+      "duplicates_after": 0,
+      "cleaning_actions": "Standardized all 30 uppercase column headers to snake_case, standardized state and district names to Title Case, validated 28 metric columns."
+    },
+    {
+      "dataset_name": "India District Census 2011",
+      "source_file": "india-districts-census-2011.csv",
+      "clean_file": "census_clean.csv",
+      "raw_rows": 640,
+      "clean_rows": 640,
+      "raw_cols": 118,
+      "clean_cols": 118,
+      "missing_before": 0,
+      "missing_after": 0,
+      "duplicates_before": 0,
+      "duplicates_after": 0,
+      "cleaning_actions": "Standardized 118 columns to snake_case, modernized constitutional spelling 'ORISSA' -> 'Odisha', validated 115 integer demographic denominators."
+    },
+    {
+      "dataset_name": "Welfare Applications & Verification",
+      "source_file": "XBI_Gov_Applications_Fraud.csv",
+      "clean_file": "application_verification_clean.csv",
+      "raw_rows": 14432,
+      "clean_rows": 14432,
+      "raw_cols": 30,
+      "clean_cols": 30,
+      "missing_before": 0,
+      "missing_after": 0,
+      "duplicates_before": 0,
+      "duplicates_after": 0,
+      "cleaning_actions": "Standardized 30 operational attributes, verified 0 missing cells, masked financial identifiers, verified sequential verification gate flags."
+    }
+  ],
+  "cleaning_log_sample": [
+    {
+      "dataset": "government_schemes",
+      "column": "Unnamed: 9",
+      "original_issue": "Completely empty artifact column (100% missing)",
+      "action_taken": "Dropped column",
+      "rows_affected": 3400,
+      "notes": "Column had no data across all rows"
+    },
+    {
+      "dataset": "government_schemes",
+      "column": "ALL",
+      "original_issue": "Found 3 exact duplicate rows",
+      "action_taken": "Removed redundant duplicate copies",
+      "rows_affected": 3,
+      "notes": "Kept first instance of each scheme"
+    },
+    {
+      "dataset": "government_schemes",
+      "column": "level",
+      "original_issue": "Varied casing/whitespace in level",
+      "action_taken": "Standardized to Title Case (State/Central)",
+      "rows_affected": 3397,
+      "notes": "Safe normalization"
+    },
+    {
+      "dataset": "mgnrega",
+      "column": "state_name",
+      "original_issue": "All-uppercase state names",
+      "action_taken": "Standardized to Title Case",
+      "rows_affected": 740,
+      "notes": "Normalized e.g. ANDAMAN AND NICOBAR -> Andaman And Nicobar"
+    },
+    {
+      "dataset": "mgnrega",
+      "column": "district_name",
+      "original_issue": "All-uppercase district names",
+      "action_taken": "Standardized to Title Case",
+      "rows_affected": 740,
+      "notes": "Normalized e.g. NICOBARS -> Nicobars"
+    },
+    {
+      "dataset": "census",
+      "column": "state_name",
+      "original_issue": "30 records with former official name 'Orissa'",
+      "action_taken": "Standardized to modern official name 'Odisha'",
+      "rows_affected": 30,
+      "notes": "Resolves join key with other datasets"
+    },
+    {
+      "dataset": "application_verification",
+      "column": "application_date",
+      "original_issue": "Date format standardization",
+      "action_taken": "Verified ISO YYYY-MM-DD format",
+      "rows_affected": 14432,
+      "notes": "All 14,432 dates parsed successfully"
+    },
+    {
+      "dataset": "application_verification",
+      "column": "document_verified",
+      "original_issue": "Binary representation check",
+      "action_taken": "Standardized to boolean True/False",
+      "rows_affected": 14432,
+      "notes": "Semantic meaning preserved"
+    }
+  ],
+  "outlier_summary_by_dataset": {
+    "mgnrega": 1003,
+    "application_verification": 150,
+    "census": 36
+  }
+}

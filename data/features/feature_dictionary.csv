@@ -1,0 +1,84 @@
+feature_name,source_dataset,data_type,level,definition,formula,business_meaning,allowed_use,limitations
+application_id,application_verification,string,application,Unique application identifier,Native ID,Primary key for welfare intake,Tracking & join key,None
+applicant_id,application_verification,string,applicant,Citizen unique identifier,Native ID,Foreign key to citizen profile,Tracking & duplicate identification,Masked identifier
+scheme_id,application_verification,string,scheme,Standardized scheme code,Native SCH00x,Foreign key to scheme dimension,Program routing & rules,Covers 10 operational schemes
+scheme_name,application_verification,string,scheme,Common program title,Native title,Descriptive program name,Display & grouping,Text string
+state,application_verification,string,geography,Citizen state of residence,Native state,Geographic hierarchy top tier,Regional analysis,State level
+district,application_verification,string,geography,Citizen district of residence,Native district,Geographic hierarchy district tier,Local analysis,District level
+age,application_verification,integer,applicant,Citizen age in years,Native age,Demographic age metric,Eligibility & cohort analysis,Range 18-75
+gender,application_verification,string,applicant,Citizen gender identity,Native gender,Demographic gender classification,Inclusion & parity analysis,Self-declared
+employment_status,application_verification,string,applicant,Livelihood sector,Native status,Economic categorization,Targeting & eligibility,Self-declared
+application_date,application_verification,date,application,Date application was filed,YYYY-MM-DD,Temporal timeline marker,Intake trend analysis,Daily granularity
+income_difference,application_verification,float,application,Net income verification gap,verified_income - declared_income,Measures financial deviation,Verification anomaly signal,Zero indicates exact match
+income_difference_abs,application_verification,float,application,Absolute income gap,abs(verified_income - declared_income),Magnitude of financial deviation,Verification anomaly signal,Always non-negative
+income_difference_pct,application_verification,float,application,Percentage income deviation,"(income_difference_abs / max(declared, 1)) * 100",Normalized scale of misreporting,Income verification review,Sensitive to very small declared incomes
+income_verification_gap_flag,application_verification,boolean,application,Non-trivial income discrepancy indicator,income_difference_abs > 1000,Flags cases needing revenue verification,Review queue filtering,Does not assess direction of gap
+income_understatement_flag,application_verification,boolean,application,Material under-reporting signal,(income_difference > 10000) & (pct > 10%),Identifies applicants declaring lower income to qualify,Triage review flag,Not proof of intent; verification signal only
+age_group,application_verification,string,applicant,Standardized demographic age cohort,"Binned age brackets (18-25, 26-35, etc.)",Demographic segmentation,Policy targeting & analytics,6 discrete cohorts
+senior_citizen_flag,application_verification,boolean,applicant,Senior citizen threshold indicator,age >= 60,Identifies elderly beneficiaries (Old Age Pension),Eligibility validation,Statutory threshold 60 years
+working_age_flag,application_verification,boolean,applicant,Active working age population indicator,18 <= age <= 59,Identifies labor force beneficiaries (MGNREGA),Livelihood scheme targeting,Excludes elderly and minors
+has_previous_application,application_verification,boolean,applicant,Historical welfare filing indicator,previous_applications > 0,Tracks prior citizen participation,Familiarity with welfare system,Historical count based
+has_previous_benefit,application_verification,boolean,applicant,Historical welfare beneficiary indicator,previous_benefits > 0,Tracks prior successful disbursal,Beneficiary history tracking,Historical count based
+previous_application_flag,application_verification,boolean,applicant,Standardized prior application flag,previous_applications > 0,Alias for has_previous_application,System integration,Binary flag
+previous_benefit_flag,application_verification,boolean,applicant,Standardized prior benefit flag,previous_benefits > 0,Alias for has_previous_benefit,System integration,Binary flag
+repeat_application_flag,application_verification,boolean,applicant,Citizen multi-application indicator,citizen_application_count > 1,Identifies active multi-filing applicants,Usage frequency tracking,Can represent multiple legitimate schemes
+multi_scheme_applicant_flag,application_verification,boolean,applicant,Cross-scheme beneficiary indicator,distinct_schemes_applied > 1,Identifies citizens leveraging multiple safety nets,Welfare bundling analytics,Legitimate multi-program support
+same_scheme_reapplication_flag,application_verification,boolean,application,Repeated application for same program,citizen_scheme_count > 1,Identifies duplicate claim attempts for same fund,Duplicate risk detection,Empirically matches duplicate_application flag
+verification_pass_count,application_verification,integer,application,Number of passed verification gates,"sum(doc, id, inc, bank verified)",Quantifies verification success level,Triage prioritization,Range 0 to 4
+verification_fail_count,application_verification,integer,application,Number of failed verification gates,4 - verification_pass_count,Quantifies verification friction/failure,Risk assessment,Range 0 to 4
+all_verifications_passed,application_verification,boolean,application,Full verification clearance flag,verification_pass_count == 4,Eligibility for straight-through processing,Automated approval routing,Binary flag
+any_verification_issue,application_verification,boolean,application,Any verification failure flag,verification_fail_count > 0,Routes application to manual review,Queue management,Binary flag
+verification_issue_count,application_verification,integer,application,Total verification issues,Alias for verification_fail_count,Defect density metric,Auditing,Range 0 to 4
+anomaly_indicator_count,application_verification,integer,application,Sum of triggered integrity anomalies,sum(7 anomaly flags),Compound risk indicator score,Audit queue ranking,Analytical review signal; not fraud proof
+fraud_risk_score,application_verification,float,application,Calculated integrity risk score,Native source score,Continuous severity index,Risk triage ranking,Range 0.0 to 100.0
+risk_score_band,application_verification,string,application,Categorical risk band,"Low (0-10), Med (10-30), High (>30)",Operational review tiering,Review workload dispatching,Binned by observed distribution
+fraud_label,application_verification,integer,application,Authority manual review label,Native label (0 or 1),Ground-truth review triage status,Supervised target benchmark,"0 = Standard Queue, 1 = Authority Review Required"
+benefit_amount,application_verification,float,application,Monetary benefit entitlement,Native INR amount,Fiscal value of requested welfare,Budget & liability tracking,"Range ₹1,000 to ₹4,000,000"
+benefit_amount_log,application_verification,float,application,Log-transformed benefit value,log1p(benefit_amount),Normalizes extreme monetary skew,Statistical modeling & clustering,Continuous float
+benefit_band,application_verification,string,application,Monetary scale categorization,"Micro, Small, Medium, Large",Fiscal tier grouping,Policy entitlement analysis,4 discrete tiers
+application_year,application_verification,integer,application,Calendar year of application,year(application_date),Annual trend analysis,Time series aggregation,2025 or 2026
+application_month,application_verification,integer,application,Calendar month number,month(application_date),Monthly seasonal profiling,Intake pacing,Range 1 to 12
+application_quarter,application_verification,integer,application,Financial/Calendar quarter,quarter(application_date),Quarterly performance reporting,Fiscal period analysis,Range 1 to 4
+application_month_name,application_verification,string,application,Calendar month name,month_name(application_date),Descriptive temporal reporting,Dashboard display,January through December
+future_simulated_record_flag,application_verification,boolean,application,Simulated intake identifier,application_date > 2026-09-06,Identifies future-dated test intake records,Audit filtering,54 records dated late 2026
+bank_account_id,application_verification,string,applicant,Masked bank account hash,ACCxxxxxx,Network entity linking bank accounts,Syndicate graph analysis,Masked identifier
+address_id,application_verification,string,applicant,Masked address hash,ADDRxxxxxx,Network entity linking physical locations,Syndicate graph analysis,Masked identifier
+female_application_share,scheme_features,float,scheme,Percentage of female applicants,count(female) / total_apps * 100,Gender inclusion metric per program,Gender equity benchmarking,Based on operational sample
+male_application_share,scheme_features,float,scheme,Percentage of male applicants,count(male) / total_apps * 100,Gender inclusion metric per program,Gender equity benchmarking,Based on operational sample
+average_applicant_age,scheme_features,float,scheme,Mean applicant age,mean(age),Target age cohort profile,Demographic profiling,Years
+average_declared_income,scheme_features,float,scheme,Mean self-reported income,mean(declared_income),Economic baseline of applicants,Income bracket analysis,INR
+average_verified_income,scheme_features,float,scheme,Mean officially verified income,mean(verified_income),Audited economic baseline,Fiscal targeting analysis,INR
+income_gap_rate,scheme_features,float,scheme,Rate of substantial income understatement,mean(income_difference > 10k) * 100,Prevalence of income under-reporting,Program risk profiling,Percentage
+high_risk_review_rate,scheme_features,float,scheme,Rate of applications requiring review,mean(fraud_label == 1) * 100,Operational review intensity,Queue management,Percentage
+income_criterion_present,scheme_features,boolean,scheme,Exploratory flag for income limit rule,Keyword pattern match,Policy means-testing indicator,Eligibility rule mapping,Derived from catalog narrative text
+age_criterion_present,scheme_features,boolean,scheme,Exploratory flag for age cohort rule,Keyword pattern match,Age targeting rule indicator,Eligibility rule mapping,Derived from catalog narrative text
+state_residency_present,scheme_features,boolean,scheme,Exploratory flag for residency rule,Keyword pattern match,Domicile rule indicator,Eligibility rule mapping,Derived from catalog narrative text
+social_category_criterion_present,scheme_features,boolean,scheme,Exploratory flag for caste/PwD rule,Keyword pattern match,Affirmative action indicator,Eligibility rule mapping,Derived from catalog narrative text
+occupation_criterion_present,scheme_features,boolean,scheme,Exploratory flag for livelihood rule,Keyword pattern match,Sector-specific grant indicator,Eligibility rule mapping,Derived from catalog narrative text
+gender_criterion_present,scheme_features,boolean,scheme,Exploratory flag for gender targeting,Keyword pattern match,Women-targeted welfare indicator,Eligibility rule mapping,Derived from catalog narrative text
+landholding_criterion_present,scheme_features,boolean,scheme,Exploratory flag for farm size rule,Keyword pattern match,Agricultural cap indicator,Eligibility rule mapping,Derived from catalog narrative text
+application_count,regional_features,integer,region,Total applications in district,count(application_id),Local welfare demand volume,Regional resource planning,50 districts
+unique_applicants,regional_features,integer,region,Unique citizens applying in district,nunique(applicant_id),Citizen reach metric,Beneficiary reach,50 districts
+repeat_application_count,regional_features,integer,region,Repeat application events in district,application_count - unique_applicants,Multi-filing intensity,Administrative workload,50 districts
+duplicate_application_count,regional_features,integer,region,Same-scheme duplicate filings,sum(duplicate_application),Duplicate claim concentration,Integrity monitoring,50 districts
+verification_issue_count,regional_features,integer,region,Applications requiring manual review,sum(fraud_label),Audit backlog volume,Staff allocation,50 districts
+verification_issue_rate,regional_features,float,region,Percentage requiring review,verification_issue_count / app_count * 100,Regional risk rate,Targeted audit inspection,Percentage
+anomaly_indicator_rate,regional_features,float,region,Mean anomalies per application,mean(anomaly_indicator_count),Defect density metric,Risk monitoring,Continuous score
+average_benefit,regional_features,float,region,Mean benefit per application,mean(benefit_amount),Financial intensity,Fiscal allocation,INR
+median_benefit,regional_features,float,region,Median benefit per application,median(benefit_amount),Financial central tendency,Fiscal allocation,INR
+average_declared_income,regional_features,float,region,Mean self-reported income,mean(declared_income),Declared economic level,Poverty targeting,INR
+average_verified_income,regional_features,float,region,Mean verified income,mean(verified_income),Audited economic level,Poverty targeting,INR
+average_income_gap,regional_features,float,region,Mean income verification gap,avg_verified - avg_declared,Average economic discrepancy,Integrity auditing,INR
+population_2011,regional_features,integer,region,Decennial census population baseline,Census 2011 population,Structural population denominator,Per-capita normalization,"Census 2011 baseline, not current 2026"
+applications_per_10000_population,regional_features,float,region,Normalized intake intensity,(application_count / population_2011) * 10000,Application penetration rate,Program coverage benchmarking,Based on Census 2011 population
+literacy_rate,regional_features,float,region,District literacy percentage,(literate / population_2011) * 100,Human capital baseline,Digital intake accessibility,Percentage
+workforce_indicator,regional_features,float,region,Workforce participation rate,(workers / population_2011) * 100,Economic activity baseline,Livelihood scheme demand,Percentage
+agriculture_workforce_indicator,regional_features,float,region,Share of farm laborers in workforce,(agricultural_workers / workers) * 100,Agrarian vulnerability share,Agricultural scheme targeting,Percentage
+potential_low_reach_flag,regional_features,boolean,region,Disproportionate low-intake indicator,(apps_per_10k < 0.50) & (pop >= 5M),Flags high-population districts with low intake density,Service expansion planning,"Exploratory signal, not definitive underservice"
+mgnrega_data_available,regional_features,boolean,region,Rural MGNREGA data coverage flag,notnull(mgnrega_expenditure),Distinguishes rural districts from urban exceptions,Validating join applicability,False for municipal corporations
+mgnrega_person_days,regional_features,integer,region,Central liability person-days,Native MGNREGA person-days,Rural work demand proxy,Labor distress analysis,NaN for urban corporations
+mgnrega_expenditure,regional_features,float,region,Total public works spending,Native MGNREGA spend in Lakhs,Fiscal scale of rural support,Regional investment,Rs. in Lakhs; NaN for urban
+mgnrega_workers,regional_features,integer,region,Active rural worker count,Native MGNREGA active workers,Rural beneficiary scale,Labor market baseline,NaN for urban
+mgnrega_women_participation,regional_features,float,region,Percentage women persondays,(women_persondays / total_persondays) * 100,Rural gender equity metric,Social inclusion benchmarking,Percentage; NaN for urban
+mgnrega_completed_works,regional_features,integer,region,Total finished public projects,Native MGNREGA completed works,Public infrastructure delivery,Administrative efficiency,NaN for urban
+mgnrega_average_daily_wage,regional_features,float,region,Statutory daily wage rate,Native MGNREGA daily wage rate,Rural wage floor proxy,Labor economics analysis,INR / day; NaN for urban

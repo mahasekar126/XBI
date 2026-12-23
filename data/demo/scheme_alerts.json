@@ -1,0 +1,248 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "total_schemes_monitored": 10,
+  "schemes": [
+    {
+      "scheme_id": "SCH001",
+      "scheme": "PM-KISAN",
+      "scheme_name": "PM-KISAN",
+      "application_count": 1390,
+      "application_share": 9.63,
+      "average_benefit": 6614.54,
+      "duplicate_rate": 12.09,
+      "review_signal_rate": 6.26,
+      "verification_issue_rate": 19.71,
+      "alerts_triggered": [],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH002",
+      "scheme": "MGNREGA Wage Support",
+      "scheme_name": "MGNREGA Wage Support",
+      "application_count": 1439,
+      "application_share": 9.97,
+      "average_benefit": 16428.32,
+      "duplicate_rate": 16.47,
+      "review_signal_rate": 7.23,
+      "verification_issue_rate": 21.54,
+      "alerts_triggered": [
+        "ELEVATED_RE_FILING_VELOCITY"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH003",
+      "scheme": "PMAY-Gramin",
+      "scheme_name": "PMAY-Gramin",
+      "application_count": 1414,
+      "application_share": 9.8,
+      "average_benefit": 129815.21,
+      "duplicate_rate": 16.34,
+      "review_signal_rate": 4.46,
+      "verification_issue_rate": 19.59,
+      "alerts_triggered": [
+        "ELEVATED_RE_FILING_VELOCITY",
+        "HIGH_FISCAL_ENTITLEMENT_CAP"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH004",
+      "scheme": "Ujjwala Yojana",
+      "scheme_name": "Ujjwala Yojana",
+      "application_count": 1473,
+      "application_share": 10.21,
+      "average_benefit": 1766.2,
+      "duplicate_rate": 15.41,
+      "review_signal_rate": 4.21,
+      "verification_issue_rate": 19.14,
+      "alerts_triggered": [],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH005",
+      "scheme": "PM-JAY (Ayushman Bharat)",
+      "scheme_name": "PM-JAY (Ayushman Bharat)",
+      "application_count": 1526,
+      "application_share": 10.57,
+      "average_benefit": 555845.24,
+      "duplicate_rate": 16.58,
+      "review_signal_rate": 5.5,
+      "verification_issue_rate": 21.04,
+      "alerts_triggered": [
+        "HIGH_INTAKE_VOLUME",
+        "ELEVATED_RE_FILING_VELOCITY",
+        "HIGH_FISCAL_ENTITLEMENT_CAP"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH006",
+      "scheme": "National Old Age Pension",
+      "scheme_name": "National Old Age Pension",
+      "application_count": 1453,
+      "application_share": 10.07,
+      "average_benefit": 13207.16,
+      "duplicate_rate": 13.56,
+      "review_signal_rate": 6.68,
+      "verification_issue_rate": 19.55,
+      "alerts_triggered": [],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH007",
+      "scheme": "Sukanya Samriddhi",
+      "scheme_name": "Sukanya Samriddhi",
+      "application_count": 1428,
+      "application_share": 9.89,
+      "average_benefit": 27983.27,
+      "duplicate_rate": 16.74,
+      "review_signal_rate": 5.32,
+      "verification_issue_rate": 19.96,
+      "alerts_triggered": [
+        "ELEVATED_RE_FILING_VELOCITY"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH008",
+      "scheme": "PM Awas Urban",
+      "scheme_name": "PM Awas Urban",
+      "application_count": 1379,
+      "application_share": 9.56,
+      "average_benefit": 164017.27,
+      "duplicate_rate": 12.55,
+      "review_signal_rate": 5.66,
+      "verification_issue_rate": 18.27,
+      "alerts_triggered": [
+        "HIGH_FISCAL_ENTITLEMENT_CAP"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH009",
+      "scheme": "Kisan Credit Card",
+      "scheme_name": "Kisan Credit Card",
+      "application_count": 1495,
+      "application_share": 10.36,
+      "average_benefit": 54155.42,
+      "duplicate_rate": 17.39,
+      "review_signal_rate": 5.62,
+      "verification_issue_rate": 20.8,
+      "alerts_triggered": [
+        "HIGH_INTAKE_VOLUME",
+        "ELEVATED_RE_FILING_VELOCITY"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH010",
+      "scheme": "National Scholarship",
+      "scheme_name": "National Scholarship",
+      "application_count": 1435,
+      "application_share": 9.94,
+      "average_benefit": 21989.18,
+      "duplicate_rate": 13.8,
+      "review_signal_rate": 5.64,
+      "verification_issue_rate": 18.47,
+      "alerts_triggered": [],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    }
+  ],
+  "alerts": [
+    {
+      "scheme_id": "SCH002",
+      "scheme": "MGNREGA Wage Support",
+      "scheme_name": "MGNREGA Wage Support",
+      "application_count": 1439,
+      "application_share": 9.97,
+      "average_benefit": 16428.32,
+      "duplicate_rate": 16.47,
+      "review_signal_rate": 7.23,
+      "verification_issue_rate": 21.54,
+      "alerts_triggered": [
+        "ELEVATED_RE_FILING_VELOCITY"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH003",
+      "scheme": "PMAY-Gramin",
+      "scheme_name": "PMAY-Gramin",
+      "application_count": 1414,
+      "application_share": 9.8,
+      "average_benefit": 129815.21,
+      "duplicate_rate": 16.34,
+      "review_signal_rate": 4.46,
+      "verification_issue_rate": 19.59,
+      "alerts_triggered": [
+        "ELEVATED_RE_FILING_VELOCITY",
+        "HIGH_FISCAL_ENTITLEMENT_CAP"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH005",
+      "scheme": "PM-JAY (Ayushman Bharat)",
+      "scheme_name": "PM-JAY (Ayushman Bharat)",
+      "application_count": 1526,
+      "application_share": 10.57,
+      "average_benefit": 555845.24,
+      "duplicate_rate": 16.58,
+      "review_signal_rate": 5.5,
+      "verification_issue_rate": 21.04,
+      "alerts_triggered": [
+        "HIGH_INTAKE_VOLUME",
+        "ELEVATED_RE_FILING_VELOCITY",
+        "HIGH_FISCAL_ENTITLEMENT_CAP"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH007",
+      "scheme": "Sukanya Samriddhi",
+      "scheme_name": "Sukanya Samriddhi",
+      "application_count": 1428,
+      "application_share": 9.89,
+      "average_benefit": 27983.27,
+      "duplicate_rate": 16.74,
+      "review_signal_rate": 5.32,
+      "verification_issue_rate": 19.96,
+      "alerts_triggered": [
+        "ELEVATED_RE_FILING_VELOCITY"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH008",
+      "scheme": "PM Awas Urban",
+      "scheme_name": "PM Awas Urban",
+      "application_count": 1379,
+      "application_share": 9.56,
+      "average_benefit": 164017.27,
+      "duplicate_rate": 12.55,
+      "review_signal_rate": 5.66,
+      "verification_issue_rate": 18.27,
+      "alerts_triggered": [
+        "HIGH_FISCAL_ENTITLEMENT_CAP"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    },
+    {
+      "scheme_id": "SCH009",
+      "scheme": "Kisan Credit Card",
+      "scheme_name": "Kisan Credit Card",
+      "application_count": 1495,
+      "application_share": 10.36,
+      "average_benefit": 54155.42,
+      "duplicate_rate": 17.39,
+      "review_signal_rate": 5.62,
+      "verification_issue_rate": 20.8,
+      "alerts_triggered": [
+        "HIGH_INTAKE_VOLUME",
+        "ELEVATED_RE_FILING_VELOCITY"
+      ],
+      "administrative_guidance": "Elevated duplicate filing velocity represents a duplicate/repeat application pattern requiring administrative review, not evidence of wrongdoing. Front-end portal submission warnings recommended."
+    }
+  ]
+}

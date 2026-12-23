@@ -1,0 +1,133 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "baseline_status": "historical_public_baseline (Census 2011)",
+  "total_alerts": 7,
+  "alerts": [
+    {
+      "state": "Bihar",
+      "district": "Patna",
+      "applications": 269,
+      "population_2011": 5838465,
+      "applications_per_10000_population": 0.46,
+      "rank": 46,
+      "signal": "POTENTIAL_LOW_REACH",
+      "alert_level": "ELEVATED_MONITORING",
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_action": "Conduct field outreach investigation and verify Common Service Centre (CSC) kiosk accessibility. This pattern warrants outreach and data-coverage investigation.",
+      "governance_note": "A potential low-reach signal indicates relatively low application intensity relative to the 2011 Census population baseline; it must not be interpreted as evidence that citizens are being denied benefits."
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru",
+      "applications": 272,
+      "population_2011": 9621551,
+      "applications_per_10000_population": 0.28,
+      "rank": 50,
+      "signal": "POTENTIAL_LOW_REACH",
+      "alert_level": "ELEVATED_MONITORING",
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_action": "Conduct field outreach investigation and verify Common Service Centre (CSC) kiosk accessibility. This pattern warrants outreach and data-coverage investigation.",
+      "governance_note": "A potential low-reach signal indicates relatively low application intensity relative to the 2011 Census population baseline; it must not be interpreted as evidence that citizens are being denied benefits."
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nashik",
+      "applications": 294,
+      "population_2011": 6107187,
+      "applications_per_10000_population": 0.48,
+      "rank": 44,
+      "signal": "POTENTIAL_LOW_REACH",
+      "alert_level": "ELEVATED_MONITORING",
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_action": "Conduct field outreach investigation and verify Common Service Centre (CSC) kiosk accessibility. This pattern warrants outreach and data-coverage investigation.",
+      "governance_note": "A potential low-reach signal indicates relatively low application intensity relative to the 2011 Census population baseline; it must not be interpreted as evidence that citizens are being denied benefits."
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "applications": 275,
+      "population_2011": 9429408,
+      "applications_per_10000_population": 0.29,
+      "rank": 49,
+      "signal": "POTENTIAL_LOW_REACH",
+      "alert_level": "ELEVATED_MONITORING",
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_action": "Conduct field outreach investigation and verify Common Service Centre (CSC) kiosk accessibility. This pattern warrants outreach and data-coverage investigation.",
+      "governance_note": "A potential low-reach signal indicates relatively low application intensity relative to the 2011 Census population baseline; it must not be interpreted as evidence that citizens are being denied benefits."
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jaipur",
+      "applications": 306,
+      "population_2011": 6626178,
+      "applications_per_10000_population": 0.46,
+      "rank": 45,
+      "signal": "POTENTIAL_LOW_REACH",
+      "alert_level": "ELEVATED_MONITORING",
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_action": "Conduct field outreach investigation and verify Common Service Centre (CSC) kiosk accessibility. This pattern warrants outreach and data-coverage investigation.",
+      "governance_note": "A potential low-reach signal indicates relatively low application intensity relative to the 2011 Census population baseline; it must not be interpreted as evidence that citizens are being denied benefits."
+    },
+    {
+      "state": "West Bengal",
+      "district": "Asansol",
+      "applications": 288,
+      "population_2011": 7717563,
+      "applications_per_10000_population": 0.37,
+      "rank": 47,
+      "signal": "POTENTIAL_LOW_REACH",
+      "alert_level": "ELEVATED_MONITORING",
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_action": "Conduct field outreach investigation and verify Common Service Centre (CSC) kiosk accessibility. This pattern warrants outreach and data-coverage investigation.",
+      "governance_note": "A potential low-reach signal indicates relatively low application intensity relative to the 2011 Census population baseline; it must not be interpreted as evidence that citizens are being denied benefits."
+    },
+    {
+      "state": "West Bengal",
+      "district": "Durgapur",
+      "applications": 279,
+      "population_2011": 7717563,
+      "applications_per_10000_population": 0.36,
+      "rank": 48,
+      "signal": "POTENTIAL_LOW_REACH",
+      "alert_level": "ELEVATED_MONITORING",
+      "possible_interpretations": [
+        "Differences in local application portal awareness or physical CSC kiosk footprint.",
+        "Higher proportion of urban formal sector employment reducing demand for rural/low-income schemes.",
+        "Potential reliance on parallel state-specific welfare delivery portals not captured in federal dataset.",
+        "Data sampling or collection boundaries within demonstration dataset."
+      ],
+      "recommended_action": "Conduct field outreach investigation and verify Common Service Centre (CSC) kiosk accessibility. This pattern warrants outreach and data-coverage investigation.",
+      "governance_note": "A potential low-reach signal indicates relatively low application intensity relative to the 2011 Census population baseline; it must not be interpreted as evidence that citizens are being denied benefits."
+    }
+  ]
+}

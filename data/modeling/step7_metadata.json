@@ -1,0 +1,52 @@
+{
+  "project": "XBI-Gov",
+  "phase": "Step 7 \u2014 Anomaly & Review Prioritization Modeling",
+  "version": "1.0.0",
+  "generated_at": "2026-09-06T22:56:40.138135",
+  "author_role": "Member 2 \u2014 Data Science / Government Intelligence / Explainable Analytics",
+  "decision_point": {
+    "name": "Decision Point A: Pre-Verification Intake",
+    "description": "Information available strictly at or before application intake. All post-verification fields, synthetic scores, and target labels are blocked."
+  },
+  "model_specifications": {
+    "algorithm": "IsolationForest",
+    "library": "scikit-learn 1.6+",
+    "hyperparameters": {
+      "n_estimators": 100,
+      "contamination": 0.05,
+      "max_samples": "auto",
+      "random_state": 42
+    },
+    "normalization": "1.0 - (score - min) / (max - min)",
+    "bands": {
+      "NORMAL": "< 90th percentile",
+      "WATCH": "90th to 95th percentile",
+      "HIGH_ANOMALY": ">= 95th percentile (Top 5%)"
+    }
+  },
+  "feature_accounting": {
+    "total_catalog_features": 83,
+    "features_used_in_model_tensor": 32,
+    "features_excluded_target_leakage": 3,
+    "features_excluded_post_verification": 12,
+    "features_excluded_protected_attributes": 1,
+    "features_excluded_caution_variables": 5,
+    "features_excluded_identifiers": 2
+  },
+  "execution_summary": {
+    "applications_evaluated": 14432,
+    "high_anomaly_count": 723,
+    "watch_anomaly_count": 721,
+    "normal_anomaly_count": 12988,
+    "dual_flagged_with_step6": 20,
+    "isolation_forest_unique_discoveries": 703,
+    "step6_review_unique_discoveries": 796
+  },
+  "governance_commitments": {
+    "fraud_classifier_trained": false,
+    "synthetic_fraud_label_used_as_target": false,
+    "protected_attributes_used_in_model": false,
+    "post_verification_data_leakage_blocked": true,
+    "disclaimer_attached": true
+  }
+}

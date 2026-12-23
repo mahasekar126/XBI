@@ -1,0 +1,426 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "total_schemes": 10,
+  "schemes": [
+    {
+      "scheme_id": "SCH001",
+      "scheme_name": "PM-KISAN",
+      "application_count": 1390,
+      "application_share": 9.63,
+      "unique_applicants": 1282,
+      "average_benefit_amount": 6614.54,
+      "median_benefit_amount": 6056.5,
+      "female_share": 48.49,
+      "male_share": 49.42,
+      "review_signal_rate": 6.26,
+      "duplicate_rate": 12.09,
+      "verification_issue_rate": 19.71,
+      "eligibility_income_flag": false,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": false,
+      "eligibility_social_category_flag": false,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": false,
+      "eligibility_landholding_flag": true
+    },
+    {
+      "scheme_id": "SCH002",
+      "scheme_name": "MGNREGA Wage Support",
+      "application_count": 1439,
+      "application_share": 9.97,
+      "unique_applicants": 1286,
+      "average_benefit_amount": 16428.32,
+      "median_benefit_amount": 15129.0,
+      "female_share": 48.37,
+      "male_share": 49.9,
+      "review_signal_rate": 7.23,
+      "duplicate_rate": 16.47,
+      "verification_issue_rate": 21.54,
+      "eligibility_income_flag": false,
+      "eligibility_age_flag": true,
+      "eligibility_state_flag": true,
+      "eligibility_social_category_flag": false,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": false,
+      "eligibility_landholding_flag": false
+    },
+    {
+      "scheme_id": "SCH003",
+      "scheme_name": "PMAY-Gramin",
+      "application_count": 1414,
+      "application_share": 9.8,
+      "unique_applicants": 1262,
+      "average_benefit_amount": 129815.21,
+      "median_benefit_amount": 120786.0,
+      "female_share": 46.32,
+      "male_share": 51.63,
+      "review_signal_rate": 4.46,
+      "duplicate_rate": 16.34,
+      "verification_issue_rate": 19.59,
+      "eligibility_income_flag": true,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": true,
+      "eligibility_social_category_flag": true,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": true,
+      "eligibility_landholding_flag": false
+    },
+    {
+      "scheme_id": "SCH004",
+      "scheme_name": "Ujjwala Yojana",
+      "application_count": 1473,
+      "application_share": 10.21,
+      "unique_applicants": 1323,
+      "average_benefit_amount": 1766.2,
+      "median_benefit_amount": 1612.0,
+      "female_share": 49.83,
+      "male_share": 48.34,
+      "review_signal_rate": 4.21,
+      "duplicate_rate": 15.41,
+      "verification_issue_rate": 19.14,
+      "eligibility_income_flag": false,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": false,
+      "eligibility_social_category_flag": true,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": true,
+      "eligibility_landholding_flag": false
+    },
+    {
+      "scheme_id": "SCH005",
+      "scheme_name": "PM-JAY (Ayushman Bharat)",
+      "application_count": 1526,
+      "application_share": 10.57,
+      "unique_applicants": 1354,
+      "average_benefit_amount": 555845.24,
+      "median_benefit_amount": 504835.0,
+      "female_share": 45.48,
+      "male_share": 52.75,
+      "review_signal_rate": 5.5,
+      "duplicate_rate": 16.58,
+      "verification_issue_rate": 21.04,
+      "eligibility_income_flag": false,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": false,
+      "eligibility_social_category_flag": false,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": false,
+      "eligibility_landholding_flag": false
+    },
+    {
+      "scheme_id": "SCH006",
+      "scheme_name": "National Old Age Pension",
+      "application_count": 1453,
+      "application_share": 10.07,
+      "unique_applicants": 1324,
+      "average_benefit_amount": 13207.16,
+      "median_benefit_amount": 12032.0,
+      "female_share": 49.97,
+      "male_share": 47.76,
+      "review_signal_rate": 6.68,
+      "duplicate_rate": 13.56,
+      "verification_issue_rate": 19.55,
+      "eligibility_income_flag": false,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": false,
+      "eligibility_social_category_flag": false,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": false,
+      "eligibility_landholding_flag": false
+    },
+    {
+      "scheme_id": "SCH007",
+      "scheme_name": "Sukanya Samriddhi",
+      "application_count": 1428,
+      "application_share": 9.89,
+      "unique_applicants": 1273,
+      "average_benefit_amount": 27983.27,
+      "median_benefit_amount": 25043.0,
+      "female_share": 48.04,
+      "male_share": 50.28,
+      "review_signal_rate": 5.32,
+      "duplicate_rate": 16.74,
+      "verification_issue_rate": 19.96,
+      "eligibility_income_flag": false,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": false,
+      "eligibility_social_category_flag": false,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": false,
+      "eligibility_landholding_flag": false
+    },
+    {
+      "scheme_id": "SCH008",
+      "scheme_name": "PM Awas Urban",
+      "application_count": 1379,
+      "application_share": 9.56,
+      "unique_applicants": 1266,
+      "average_benefit_amount": 164017.27,
+      "median_benefit_amount": 151102.0,
+      "female_share": 47.5,
+      "male_share": 50.25,
+      "review_signal_rate": 5.66,
+      "duplicate_rate": 12.55,
+      "verification_issue_rate": 18.27,
+      "eligibility_income_flag": true,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": false,
+      "eligibility_social_category_flag": false,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": false,
+      "eligibility_landholding_flag": false
+    },
+    {
+      "scheme_id": "SCH009",
+      "scheme_name": "Kisan Credit Card",
+      "application_count": 1495,
+      "application_share": 10.36,
+      "unique_applicants": 1323,
+      "average_benefit_amount": 54155.42,
+      "median_benefit_amount": 50614.0,
+      "female_share": 46.35,
+      "male_share": 51.64,
+      "review_signal_rate": 5.62,
+      "duplicate_rate": 17.39,
+      "verification_issue_rate": 20.8,
+      "eligibility_income_flag": false,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": false,
+      "eligibility_social_category_flag": false,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": false,
+      "eligibility_landholding_flag": false
+    },
+    {
+      "scheme_id": "SCH010",
+      "scheme_name": "National Scholarship",
+      "application_count": 1435,
+      "application_share": 9.94,
+      "unique_applicants": 1307,
+      "average_benefit_amount": 21989.18,
+      "median_benefit_amount": 20120.0,
+      "female_share": 45.37,
+      "male_share": 52.82,
+      "review_signal_rate": 5.64,
+      "duplicate_rate": 13.8,
+      "verification_issue_rate": 18.47,
+      "eligibility_income_flag": false,
+      "eligibility_age_flag": false,
+      "eligibility_state_flag": false,
+      "eligibility_social_category_flag": false,
+      "eligibility_occupation_flag": false,
+      "eligibility_gender_flag": false,
+      "eligibility_landholding_flag": false
+    }
+  ],
+  "scheme_rankings": {
+    "highest_demand": [
+      {
+        "scheme_id": "SCH005",
+        "scheme_name": "PM-JAY (Ayushman Bharat)",
+        "application_count": 1526
+      },
+      {
+        "scheme_id": "SCH009",
+        "scheme_name": "Kisan Credit Card",
+        "application_count": 1495
+      },
+      {
+        "scheme_id": "SCH004",
+        "scheme_name": "Ujjwala Yojana",
+        "application_count": 1473
+      },
+      {
+        "scheme_id": "SCH006",
+        "scheme_name": "National Old Age Pension",
+        "application_count": 1453
+      },
+      {
+        "scheme_id": "SCH002",
+        "scheme_name": "MGNREGA Wage Support",
+        "application_count": 1439
+      },
+      {
+        "scheme_id": "SCH010",
+        "scheme_name": "National Scholarship",
+        "application_count": 1435
+      },
+      {
+        "scheme_id": "SCH007",
+        "scheme_name": "Sukanya Samriddhi",
+        "application_count": 1428
+      },
+      {
+        "scheme_id": "SCH003",
+        "scheme_name": "PMAY-Gramin",
+        "application_count": 1414
+      },
+      {
+        "scheme_id": "SCH001",
+        "scheme_name": "PM-KISAN",
+        "application_count": 1390
+      },
+      {
+        "scheme_id": "SCH008",
+        "scheme_name": "PM Awas Urban",
+        "application_count": 1379
+      }
+    ],
+    "highest_duplicate_rate": [
+      {
+        "scheme_id": "SCH009",
+        "scheme_name": "Kisan Credit Card",
+        "duplicate_rate": 17.39
+      },
+      {
+        "scheme_id": "SCH007",
+        "scheme_name": "Sukanya Samriddhi",
+        "duplicate_rate": 16.74
+      },
+      {
+        "scheme_id": "SCH005",
+        "scheme_name": "PM-JAY (Ayushman Bharat)",
+        "duplicate_rate": 16.58
+      },
+      {
+        "scheme_id": "SCH002",
+        "scheme_name": "MGNREGA Wage Support",
+        "duplicate_rate": 16.47
+      },
+      {
+        "scheme_id": "SCH003",
+        "scheme_name": "PMAY-Gramin",
+        "duplicate_rate": 16.34
+      },
+      {
+        "scheme_id": "SCH004",
+        "scheme_name": "Ujjwala Yojana",
+        "duplicate_rate": 15.41
+      },
+      {
+        "scheme_id": "SCH010",
+        "scheme_name": "National Scholarship",
+        "duplicate_rate": 13.8
+      },
+      {
+        "scheme_id": "SCH006",
+        "scheme_name": "National Old Age Pension",
+        "duplicate_rate": 13.56
+      },
+      {
+        "scheme_id": "SCH008",
+        "scheme_name": "PM Awas Urban",
+        "duplicate_rate": 12.55
+      },
+      {
+        "scheme_id": "SCH001",
+        "scheme_name": "PM-KISAN",
+        "duplicate_rate": 12.09
+      }
+    ],
+    "highest_review_signal": [
+      {
+        "scheme_id": "SCH002",
+        "scheme_name": "MGNREGA Wage Support",
+        "review_signal_rate": 7.23
+      },
+      {
+        "scheme_id": "SCH006",
+        "scheme_name": "National Old Age Pension",
+        "review_signal_rate": 6.68
+      },
+      {
+        "scheme_id": "SCH001",
+        "scheme_name": "PM-KISAN",
+        "review_signal_rate": 6.26
+      },
+      {
+        "scheme_id": "SCH008",
+        "scheme_name": "PM Awas Urban",
+        "review_signal_rate": 5.66
+      },
+      {
+        "scheme_id": "SCH010",
+        "scheme_name": "National Scholarship",
+        "review_signal_rate": 5.64
+      },
+      {
+        "scheme_id": "SCH009",
+        "scheme_name": "Kisan Credit Card",
+        "review_signal_rate": 5.62
+      },
+      {
+        "scheme_id": "SCH005",
+        "scheme_name": "PM-JAY (Ayushman Bharat)",
+        "review_signal_rate": 5.5
+      },
+      {
+        "scheme_id": "SCH007",
+        "scheme_name": "Sukanya Samriddhi",
+        "review_signal_rate": 5.32
+      },
+      {
+        "scheme_id": "SCH003",
+        "scheme_name": "PMAY-Gramin",
+        "review_signal_rate": 4.46
+      },
+      {
+        "scheme_id": "SCH004",
+        "scheme_name": "Ujjwala Yojana",
+        "review_signal_rate": 4.21
+      }
+    ],
+    "highest_average_benefit": [
+      {
+        "scheme_id": "SCH005",
+        "scheme_name": "PM-JAY (Ayushman Bharat)",
+        "average_benefit_amount": 555845.24
+      },
+      {
+        "scheme_id": "SCH008",
+        "scheme_name": "PM Awas Urban",
+        "average_benefit_amount": 164017.27
+      },
+      {
+        "scheme_id": "SCH003",
+        "scheme_name": "PMAY-Gramin",
+        "average_benefit_amount": 129815.21
+      },
+      {
+        "scheme_id": "SCH009",
+        "scheme_name": "Kisan Credit Card",
+        "average_benefit_amount": 54155.42
+      },
+      {
+        "scheme_id": "SCH007",
+        "scheme_name": "Sukanya Samriddhi",
+        "average_benefit_amount": 27983.27
+      },
+      {
+        "scheme_id": "SCH010",
+        "scheme_name": "National Scholarship",
+        "average_benefit_amount": 21989.18
+      },
+      {
+        "scheme_id": "SCH002",
+        "scheme_name": "MGNREGA Wage Support",
+        "average_benefit_amount": 16428.32
+      },
+      {
+        "scheme_id": "SCH006",
+        "scheme_name": "National Old Age Pension",
+        "average_benefit_amount": 13207.16
+      },
+      {
+        "scheme_id": "SCH001",
+        "scheme_name": "PM-KISAN",
+        "average_benefit_amount": 6614.54
+      },
+      {
+        "scheme_id": "SCH004",
+        "scheme_name": "Ujjwala Yojana",
+        "average_benefit_amount": 1766.2
+      }
+    ]
+  }
+}

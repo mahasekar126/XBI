@@ -1,0 +1,414 @@
+{
+  "story_title": "XBI-Gov: Executive Government Intelligence Demonstration Tour",
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "historical_baseline_status": "historical_public_baseline (Census 2011 / MGNREGA)",
+  "screens": [
+    {
+      "screen_number": 1,
+      "screen_name": "Executive Overview",
+      "narrative": "Provides senior policymakers with an aggregated picture of citizen welfare intake, integrity clearance rates, and authorized financial commitments.",
+      "key_metrics_displayed": {
+        "total_applications": 14432,
+        "unique_applicants": 13000,
+        "flagship_schemes": 10,
+        "audited_districts": 50,
+        "straight_through_clearance_rate": "80.18%",
+        "high_priority_review_cases": 1519,
+        "potential_low_reach_regions": 7,
+        "total_authorized_entitlement": "Rs 146.51 Cr"
+      },
+      "governance_takeaway": "Straight-through clearance is achieved for 80.18% of applications, allowing public administrators to concentrate human review on the 10.5% high-priority triage queue."
+    },
+    {
+      "screen_number": 2,
+      "screen_name": "Regional Welfare Intelligence",
+      "narrative": "Audits geographic equity and welfare access density across all 50 districts, contextualized with Census 2011 baselines and rural MGNREGA metrics.",
+      "featured_districts": [
+        {
+          "district": "Sambalpur",
+          "state": "Odisha",
+          "status": "HIGH_REACH",
+          "intensity": "2.76 apps / 10k pop",
+          "takeaway": "Benchmark district for citizen onboarding density."
+        },
+        {
+          "district": "Bengaluru",
+          "state": "Karnataka",
+          "status": "POTENTIAL_LOW_REACH",
+          "intensity": "0.28 apps / 10k pop",
+          "takeaway": "High-population mega-district requiring physical kiosk access audit."
+        },
+        {
+          "district": "Pune",
+          "state": "Maharashtra",
+          "status": "POTENTIAL_LOW_REACH",
+          "intensity": "0.29 apps / 10k pop",
+          "takeaway": "Industrial center requiring peri-urban outreach assessment."
+        },
+        {
+          "district": "Durgapur & Asansol",
+          "state": "West Bengal",
+          "status": "POTENTIAL_LOW_REACH",
+          "intensity": "0.36 - 0.37 apps / 10k pop",
+          "takeaway": "Mining corridor warranting municipal welfare portal integration audit."
+        },
+        {
+          "district": "Patna & Jaipur & Nashik",
+          "state": "Multiple",
+          "status": "POTENTIAL_LOW_REACH",
+          "intensity": "0.46 - 0.48 apps / 10k pop",
+          "takeaway": "High-population urban hubs requiring mobile citizen service enrollment."
+        }
+      ],
+      "governance_takeaway": "A potential low-reach signal reflects application intake relative to population; it indicates a need for outreach investigation, not welfare denial."
+    },
+    {
+      "screen_number": 3,
+      "screen_name": "Scheme Demand & Entitlement Dynamics",
+      "narrative": "Profiles operational volume and fiscal entitlement across all 10 welfare schemes, identifying program demand drivers and duplicate filing rates.",
+      "top_demand_schemes": [
+        {
+          "scheme": "PM-JAY (Ayushman Bharat)",
+          "applications": 1526,
+          "average_benefit": "Rs 5,55,845",
+          "role": "Hospitalization insurance coverage."
+        },
+        {
+          "scheme": "Kisan Credit Card",
+          "applications": 1495,
+          "average_benefit": "Rs 54,155",
+          "role": "Seasonal agricultural working capital credit."
+        },
+        {
+          "scheme": "Ujjwala Yojana",
+          "applications": 1473,
+          "average_benefit": "Rs 1,766",
+          "role": "Clean cooking fuel connection subsidy."
+        }
+      ],
+      "governance_takeaway": "Observed elevated duplicate rates (16-17% in credit and farm schemes) warrant administrative review of application workflows; the dataset does not establish causation."
+    },
+    {
+      "screen_number": 4,
+      "screen_name": "Verification Funnel & Operational Bottlenecks",
+      "narrative": "Traces the 7-stage verification lifecycle of applications to identify exact technical and administrative attrition points.",
+      "funnel_stages": [
+        {
+          "stage": "Submitted",
+          "volume": 14432,
+          "share": "100.0%"
+        },
+        {
+          "stage": "Identity Verified",
+          "volume": 13746,
+          "share": "95.25%"
+        },
+        {
+          "stage": "Income Verified",
+          "volume": 13616,
+          "share": "94.35%"
+        },
+        {
+          "stage": "Bank Account Verified",
+          "volume": 12968,
+          "share": "89.86%"
+        },
+        {
+          "stage": "Document Verified",
+          "volume": 12812,
+          "share": "88.77%"
+        },
+        {
+          "stage": "All Verifications Passed",
+          "volume": 11571,
+          "share": "80.18%"
+        },
+        {
+          "stage": "Review Queue",
+          "volume": 2861,
+          "share": "19.82%"
+        }
+      ],
+      "governance_takeaway": "The verification funnel locates where documentation issues occur (primarily bank registry matching and image legibility), supporting targeted administrative improvements."
+    },
+    {
+      "screen_number": 5,
+      "screen_name": "Dual-Engine Review Prioritization",
+      "narrative": "Combines the transparent Step 6 Review Engine with the Step 7 Unsupervised Isolation Forest to prioritize caseworker review queues without target leakage.",
+      "priority_tiers": [
+        {
+          "tier": "CRITICAL_REVIEW",
+          "volume": 20,
+          "share": "0.14%",
+          "action": "Immediate field audit required; dual-flagged by both engines."
+        },
+        {
+          "tier": "HIGH_REVIEW",
+          "volume": 1499,
+          "share": "10.39%",
+          "action": "Priority verification queue; single-engine elevated signal."
+        },
+        {
+          "tier": "STANDARD_REVIEW",
+          "volume": 4375,
+          "share": "30.31%",
+          "action": "Routine secondary check queue."
+        },
+        {
+          "tier": "NORMAL",
+          "volume": 8538,
+          "share": "59.16%",
+          "action": "Straight-through clearance pipeline."
+        }
+      ],
+      "governance_takeaway": "Low overlap (2.77%) between the two engines confirms they capture complementary integrity dimensions: document/registry defects vs multivariate intake distribution outliers."
+    },
+    {
+      "screen_number": 6,
+      "screen_name": "Explainable Case Dossiers & Reason Codes",
+      "narrative": "Inspects individual flagged cases, providing full procedural explainability to public administrators through transparent reason codes and empirical trigger values.",
+      "case_study": {
+        "application_id": "REC014408",
+        "scheme": "PM-JAY (Ayushman Bharat)",
+        "district": "Udaipur, Rajasthan",
+        "priority": "CRITICAL_REVIEW",
+        "reason_codes": "INCOME_VERIFICATION_GAP | DOCUMENT_MISMATCH | IDENTITY_MISMATCH | SHARED_BANK_ACCOUNT_SIGNAL",
+        "governance_safeguard": "Authorized caseworker review required. No automated adverse decision or entitlement termination."
+      },
+      "governance_takeaway": "Every non-zero score is accompanied by human-readable justifications, preventing black-box decisions in government administration."
+    },
+    {
+      "screen_number": 7,
+      "screen_name": "Actionable Government Roadmap",
+      "narrative": "Synthesizes data science findings into policy and operational directives for senior governance authorities.",
+      "action_pillars": [
+        {
+          "pillar": "Outreach Expansion",
+          "focus": "Deploy mobile enrollment vans to 7 potential low-reach mega-districts."
+        },
+        {
+          "pillar": "Front-End Modernization",
+          "focus": "Implement instant duplicate warning prompts and SMS application tracking."
+        },
+        {
+          "pillar": "Targeted Triage",
+          "focus": "Assign caseworkers to the 20 Critical and 1,499 High review cases."
+        },
+        {
+          "pillar": "Inter-Agency Integration",
+          "focus": "Harmonize revenue and tax data in high-issue districts (Gwalior, Rourkela, Salem)."
+        },
+        {
+          "pillar": "Continuous Equity Audit",
+          "focus": "Maintain constitutional non-discrimination via post-hoc fairness monitoring."
+        }
+      ],
+      "governance_takeaway": "XBI-Gov establishes an evidence-based, transparent decision support system that preserves citizen welfare entitlements while protecting public fiscal integrity."
+    }
+  ],
+  "slides": [
+    {
+      "screen_number": 1,
+      "screen_name": "Executive Overview",
+      "narrative": "Provides senior policymakers with an aggregated picture of citizen welfare intake, integrity clearance rates, and authorized financial commitments.",
+      "key_metrics_displayed": {
+        "total_applications": 14432,
+        "unique_applicants": 13000,
+        "flagship_schemes": 10,
+        "audited_districts": 50,
+        "straight_through_clearance_rate": "80.18%",
+        "high_priority_review_cases": 1519,
+        "potential_low_reach_regions": 7,
+        "total_authorized_entitlement": "Rs 146.51 Cr"
+      },
+      "governance_takeaway": "Straight-through clearance is achieved for 80.18% of applications, allowing public administrators to concentrate human review on the 10.5% high-priority triage queue."
+    },
+    {
+      "screen_number": 2,
+      "screen_name": "Regional Welfare Intelligence",
+      "narrative": "Audits geographic equity and welfare access density across all 50 districts, contextualized with Census 2011 baselines and rural MGNREGA metrics.",
+      "featured_districts": [
+        {
+          "district": "Sambalpur",
+          "state": "Odisha",
+          "status": "HIGH_REACH",
+          "intensity": "2.76 apps / 10k pop",
+          "takeaway": "Benchmark district for citizen onboarding density."
+        },
+        {
+          "district": "Bengaluru",
+          "state": "Karnataka",
+          "status": "POTENTIAL_LOW_REACH",
+          "intensity": "0.28 apps / 10k pop",
+          "takeaway": "High-population mega-district requiring physical kiosk access audit."
+        },
+        {
+          "district": "Pune",
+          "state": "Maharashtra",
+          "status": "POTENTIAL_LOW_REACH",
+          "intensity": "0.29 apps / 10k pop",
+          "takeaway": "Industrial center requiring peri-urban outreach assessment."
+        },
+        {
+          "district": "Durgapur & Asansol",
+          "state": "West Bengal",
+          "status": "POTENTIAL_LOW_REACH",
+          "intensity": "0.36 - 0.37 apps / 10k pop",
+          "takeaway": "Mining corridor warranting municipal welfare portal integration audit."
+        },
+        {
+          "district": "Patna & Jaipur & Nashik",
+          "state": "Multiple",
+          "status": "POTENTIAL_LOW_REACH",
+          "intensity": "0.46 - 0.48 apps / 10k pop",
+          "takeaway": "High-population urban hubs requiring mobile citizen service enrollment."
+        }
+      ],
+      "governance_takeaway": "A potential low-reach signal reflects application intake relative to population; it indicates a need for outreach investigation, not welfare denial."
+    },
+    {
+      "screen_number": 3,
+      "screen_name": "Scheme Demand & Entitlement Dynamics",
+      "narrative": "Profiles operational volume and fiscal entitlement across all 10 welfare schemes, identifying program demand drivers and duplicate filing rates.",
+      "top_demand_schemes": [
+        {
+          "scheme": "PM-JAY (Ayushman Bharat)",
+          "applications": 1526,
+          "average_benefit": "Rs 5,55,845",
+          "role": "Hospitalization insurance coverage."
+        },
+        {
+          "scheme": "Kisan Credit Card",
+          "applications": 1495,
+          "average_benefit": "Rs 54,155",
+          "role": "Seasonal agricultural working capital credit."
+        },
+        {
+          "scheme": "Ujjwala Yojana",
+          "applications": 1473,
+          "average_benefit": "Rs 1,766",
+          "role": "Clean cooking fuel connection subsidy."
+        }
+      ],
+      "governance_takeaway": "Observed elevated duplicate rates (16-17% in credit and farm schemes) warrant administrative review of application workflows; the dataset does not establish causation."
+    },
+    {
+      "screen_number": 4,
+      "screen_name": "Verification Funnel & Operational Bottlenecks",
+      "narrative": "Traces the 7-stage verification lifecycle of applications to identify exact technical and administrative attrition points.",
+      "funnel_stages": [
+        {
+          "stage": "Submitted",
+          "volume": 14432,
+          "share": "100.0%"
+        },
+        {
+          "stage": "Identity Verified",
+          "volume": 13746,
+          "share": "95.25%"
+        },
+        {
+          "stage": "Income Verified",
+          "volume": 13616,
+          "share": "94.35%"
+        },
+        {
+          "stage": "Bank Account Verified",
+          "volume": 12968,
+          "share": "89.86%"
+        },
+        {
+          "stage": "Document Verified",
+          "volume": 12812,
+          "share": "88.77%"
+        },
+        {
+          "stage": "All Verifications Passed",
+          "volume": 11571,
+          "share": "80.18%"
+        },
+        {
+          "stage": "Review Queue",
+          "volume": 2861,
+          "share": "19.82%"
+        }
+      ],
+      "governance_takeaway": "The verification funnel locates where documentation issues occur (primarily bank registry matching and image legibility), supporting targeted administrative improvements."
+    },
+    {
+      "screen_number": 5,
+      "screen_name": "Dual-Engine Review Prioritization",
+      "narrative": "Combines the transparent Step 6 Review Engine with the Step 7 Unsupervised Isolation Forest to prioritize caseworker review queues without target leakage.",
+      "priority_tiers": [
+        {
+          "tier": "CRITICAL_REVIEW",
+          "volume": 20,
+          "share": "0.14%",
+          "action": "Immediate field audit required; dual-flagged by both engines."
+        },
+        {
+          "tier": "HIGH_REVIEW",
+          "volume": 1499,
+          "share": "10.39%",
+          "action": "Priority verification queue; single-engine elevated signal."
+        },
+        {
+          "tier": "STANDARD_REVIEW",
+          "volume": 4375,
+          "share": "30.31%",
+          "action": "Routine secondary check queue."
+        },
+        {
+          "tier": "NORMAL",
+          "volume": 8538,
+          "share": "59.16%",
+          "action": "Straight-through clearance pipeline."
+        }
+      ],
+      "governance_takeaway": "Low overlap (2.77%) between the two engines confirms they capture complementary integrity dimensions: document/registry defects vs multivariate intake distribution outliers."
+    },
+    {
+      "screen_number": 6,
+      "screen_name": "Explainable Case Dossiers & Reason Codes",
+      "narrative": "Inspects individual flagged cases, providing full procedural explainability to public administrators through transparent reason codes and empirical trigger values.",
+      "case_study": {
+        "application_id": "REC014408",
+        "scheme": "PM-JAY (Ayushman Bharat)",
+        "district": "Udaipur, Rajasthan",
+        "priority": "CRITICAL_REVIEW",
+        "reason_codes": "INCOME_VERIFICATION_GAP | DOCUMENT_MISMATCH | IDENTITY_MISMATCH | SHARED_BANK_ACCOUNT_SIGNAL",
+        "governance_safeguard": "Authorized caseworker review required. No automated adverse decision or entitlement termination."
+      },
+      "governance_takeaway": "Every non-zero score is accompanied by human-readable justifications, preventing black-box decisions in government administration."
+    },
+    {
+      "screen_number": 7,
+      "screen_name": "Actionable Government Roadmap",
+      "narrative": "Synthesizes data science findings into policy and operational directives for senior governance authorities.",
+      "action_pillars": [
+        {
+          "pillar": "Outreach Expansion",
+          "focus": "Deploy mobile enrollment vans to 7 potential low-reach mega-districts."
+        },
+        {
+          "pillar": "Front-End Modernization",
+          "focus": "Implement instant duplicate warning prompts and SMS application tracking."
+        },
+        {
+          "pillar": "Targeted Triage",
+          "focus": "Assign caseworkers to the 20 Critical and 1,499 High review cases."
+        },
+        {
+          "pillar": "Inter-Agency Integration",
+          "focus": "Harmonize revenue and tax data in high-issue districts (Gwalior, Rourkela, Salem)."
+        },
+        {
+          "pillar": "Continuous Equity Audit",
+          "focus": "Maintain constitutional non-discrimination via post-hoc fairness monitoring."
+        }
+      ],
+      "governance_takeaway": "XBI-Gov establishes an evidence-based, transparent decision support system that preserves citizen welfare entitlements while protecting public fiscal integrity."
+    }
+  ],
+  "total_slides": 7
+}

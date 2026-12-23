@@ -1,0 +1,9 @@
+stage,count,pct_of_total,notes
+1_Submitted_Applications,14432,100.0,Initial citizen applications filed
+2_Identity_Verified,13746,95.25,KYC / Aadhaar match successful
+3_Income_Verified,13616,94.35,Declared income aligns with verified records
+4_Bank_Verified,12968,89.86,Account valid and active
+5_Document_Verified,12812,88.77,Supporting proof documents verified
+6_All_4_Verifications_Passed,11571,80.18,Passed all multi-stage verification gates
+7_Approved_Clear_Disbursal,10140,70.26,Fraud_Label = 0 (Standard approval queue)
+8_Authority_Review_Required,4292,29.74,Fraud_Label = 1 (Verification anomaly queue)

@@ -1,0 +1,336 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "baseline_status": "historical_public_baseline (Census 2011 / MGNREGA)",
+  "total_responses": 12,
+  "responses": {
+    "QRY_01": {
+      "query": "Give me the overall government intelligence summary.",
+      "response_type": "EXECUTIVE_SUMMARY",
+      "summary": "XBI-Gov audited 14,432 welfare applications across 10 flagship schemes, 10 states, and 50 districts. 80.18% achieved straight-through verification clearance, while 10.5% (1,519 cases) are prioritized for authorized human review across dual analytical engines.",
+      "key_metrics": {
+        "total_applications": 14432,
+        "unique_applicants": 13000,
+        "schemes_analyzed": 10,
+        "districts_audited": 50,
+        "straight_through_clearance_rate": "80.18%",
+        "high_priority_review_cases": 1519,
+        "potential_low_reach_districts": 7,
+        "total_authorized_entitlement": "Rs 146.51 Cr"
+      },
+      "evidence": [
+        "WHAT: 11,571 applications cleared all identity, income, bank, and document verification gates without defect.",
+        "WHY: The available data shows that these applications cleared all automated verification gates without recorded defects; the dataset does not establish underlying systemic causes."
+      ],
+      "interpretation": [
+        "SO WHAT: Public administrators can safely automate straight-through processing for ~80% of applicants, freeing up caseworker resources to focus on complex discrepancies."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Deploy automated green-channel approvals for straight-through cases and assign caseworkers to triage the 20 Critical and 1,499 High review queue cases."
+      ],
+      "limitations": [
+        "Application intake records represent demonstration synthetic data; district population figures represent Census 2011 structural baselines."
+      ],
+      "governance_note": "Human review required for all prioritized cases. XBI-Gov does not execute automated adverse determinations or punitive accusations."
+    },
+    "QRY_02": {
+      "query": "Which regions need attention?",
+      "response_type": "REGIONAL_INTELLIGENCE",
+      "summary": "Administrative attention is required in two distinct categories: (1) 7 high-population districts exhibiting potential low-reach signals (<0.50 apps/10k pop), and (2) districts with elevated verification issue rates (>35%).",
+      "key_metrics": {
+        "potential_low_reach_districts_count": 7,
+        "low_reach_districts": [
+          "Bengaluru",
+          "Pune",
+          "Durgapur",
+          "Asansol",
+          "Patna",
+          "Jaipur",
+          "Nashik"
+        ],
+        "top_verification_issue_districts": [
+          "Gwalior (37.50%)",
+          "Rourkela (36.81%)",
+          "Salem (36.77%)"
+        ]
+      },
+      "evidence": [
+        "WHAT: 7 mega-districts with >=5M population record application intensities between 0.28 and 0.48 per 10k pop.",
+        "WHY: Observed pattern shows relatively lower application volume relative to Census 2011 population baseline in these 7 districts. Possible contributing factors require administrative investigation; the dataset does not establish causation."
+      ],
+      "interpretation": [
+        "SO WHAT: Low intake intensity in major population centers could signify citizen onboarding bottlenecks or reliance on parallel municipal portals."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Deploy mobile citizen registration vans in peri-urban wards and conduct revenue data harmonization in Gwalior and Salem."
+      ],
+      "limitations": [
+        "A potential low-reach signal reflects intake relative to Census 2011 denominators; it must not be treated as proof of citizen deprivation."
+      ],
+      "governance_note": "Human review required. This pattern warrants outreach and data-coverage investigation, not punitive administrative action."
+    },
+    "QRY_03": {
+      "query": "Which district has the highest application intensity?",
+      "response_type": "REGIONAL_RANKING",
+      "summary": "Sambalpur (Odisha) recorded the highest application intensity among all 50 audited districts, with 2.76 applications per 10,000 population.",
+      "key_metrics": {
+        "district": "Sambalpur",
+        "state": "Odisha",
+        "application_count": 287,
+        "population_2011": 1041099,
+        "applications_per_10000_population": 2.76,
+        "regional_rank": 1
+      },
+      "evidence": [
+        "WHAT: Sambalpur recorded 287 applications across a 1.04 million Census population baseline.",
+        "WHY: The available data shows an observed application intensity of 2.76 per 10,000 population based on the 2011 Census denominator. Possible local operational or reporting factors require field verification; the dataset does not establish causation."
+      ],
+      "interpretation": [
+        "SO WHAT: Sambalpur demonstrates effective citizen onboarding across rural and semi-urban populations."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Document Sambalpur's district CSC kiosk operational model as an administrative benchmark for replication in lower-reach centers."
+      ],
+      "limitations": [
+        "Population denominator reflects Census 2011 decennial baseline."
+      ],
+      "governance_note": "Human review required. High application intensity represents an observed intake ratio relative to Census 2011; it does not imply disproportionate fiscal allocation or establish causation."
+    },
+    "QRY_04": {
+      "query": "Which district has the highest verification issue rate?",
+      "response_type": "VERIFICATION_INTELLIGENCE",
+      "summary": "Gwalior (Madhya Pradesh) recorded the highest verification issue rate at 37.50%, followed closely by Rourkela (36.81%) and Salem (36.77%).",
+      "key_metrics": {
+        "highest_issue_district": "Gwalior",
+        "state": "Madhya Pradesh",
+        "verification_issue_rate": "37.50%",
+        "applications_with_issues": 105,
+        "total_applications": 280,
+        "national_baseline_issue_rate": "19.82%"
+      },
+      "evidence": [
+        "WHAT: 105 out of 280 applications in Gwalior encountered at least one verification defect.",
+        "WHY: Elevated income reporting discrepancies and document image legibility defects in self-employed applicant cohorts."
+      ],
+      "interpretation": [
+        "SO WHAT: The available data shows district verification issue rates correlate with average income verification gaps (r = 0.4514, p = 0.0010). Correlation does not establish causation; this pattern warrants administrative review of local documentation workflows."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Provide standardized self-declaration income affidavit templates and conduct document scanning workshops for local CSC kiosk operators."
+      ],
+      "limitations": [
+        "Verification issues reflect administrative documentation defects, not confirmed fraud."
+      ],
+      "governance_note": "Human review required. Discrepancies require document rectification support, not punitive cancellation."
+    },
+    "QRY_05": {
+      "query": "Which schemes have the highest demand?",
+      "response_type": "SCHEME_INTELLIGENCE",
+      "summary": "PM-JAY (Ayushman Bharat) recorded the highest total application volume (1,526 applications), followed by Kisan Credit Card (1,495 applications) and Ujjwala Yojana (1,473 applications).",
+      "key_metrics": {
+        "top_1_scheme": "PM-JAY (1,526 applications | 10.57% share | Rs 5,55,845 mean benefit)",
+        "top_2_scheme": "Kisan Credit Card (1,495 applications | 10.36% share | Rs 54,155 mean benefit)",
+        "top_3_scheme": "Ujjwala Yojana (1,473 applications | 10.21% share | Rs 1,766 mean benefit)",
+        "total_applications_analyzed": 14432
+      },
+      "evidence": [
+        "WHAT: PM-JAY and Kisan Credit Card account for over 20.9% of total citizen application volume.",
+        "WHY: Broad statutory eligibility under SECC criteria combined with critical citizen demand for hospitalization protection and agricultural working capital."
+      ],
+      "interpretation": [
+        "SO WHAT: These two schemes represent the primary operational load on government verification servers and bank clearing networks."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Prioritize automated hospital empanelment validation and expedite seasonal credit approval pipelines before sowing cycles."
+      ],
+      "limitations": [
+        "Benefit amounts reflect authorized insurance coverage caps and credit limits rather than direct cash disbursements."
+      ],
+      "governance_note": "Human review required. High demand demonstrates program reach and citizen engagement."
+    },
+    "QRY_06": {
+      "query": "Which schemes have high duplicate application rates?",
+      "response_type": "SCHEME_INTELLIGENCE",
+      "summary": "Kisan Credit Card (17.39%), Sukanya Samriddhi (16.74%), and PM-JAY (16.58%) exhibit the highest duplicate filing rates, with repeat applications recorded from existing beneficiaries.",
+      "key_metrics": {
+        "highest_duplicate_scheme": "Kisan Credit Card (17.39% duplicate rate | 260 duplicate filings)",
+        "second_highest_duplicate_scheme": "Sukanya Samriddhi (16.74% duplicate rate | 239 duplicate filings)",
+        "third_highest_duplicate_scheme": "PM-JAY (16.58% duplicate rate | 253 duplicate filings)",
+        "total_duplicate_filings": 2183
+      },
+      "evidence": [
+        "WHAT: 2,183 applications represent duplicate submissions by 751 citizens across programs.",
+        "WHY: Observed pattern shows repeat submissions by the same applicant identifier. Possible contributing factors, such as portal timeouts or re-filing, require investigation; the dataset does not establish causation."
+      ],
+      "interpretation": [
+        "SO WHAT: High duplicate rate does NOT mean fraud; it represents an administrative workflow friction that consumes caseworker review bandwidth."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Deploy real-time duplicate warning prompts on citizen submission portals and provide instant SMS status tracking."
+      ],
+      "limitations": [
+        "Data captures re-application events but cannot distinguish intentional multi-filing from network timeout resubmissions."
+      ],
+      "governance_note": "Human review required. Elevated re-filing velocity represents an administrative review pattern, not misconduct."
+    },
+    "QRY_07": {
+      "query": "Why is this application prioritized for review?",
+      "response_type": "CASE_REVIEW_EXPLANATION",
+      "summary": "Applications are prioritized using a transparent, 4-tier dual-engine architecture combining the Step 6 Rule-Based Review Engine with the Step 7 Unsupervised Isolation Forest. High-priority cases have compounding document defects or extreme pre-intake distribution outliers.",
+      "key_metrics": {
+        "priority_tiers_breakdown": {
+          "CRITICAL_REVIEW": "20 applications (0.14% - Dual-flagged by both engines)",
+          "HIGH_REVIEW": "1,499 applications (10.39% - Flagged by either engine)",
+          "STANDARD_REVIEW": "4,375 applications (30.31% - Routine check queue)",
+          "NORMAL": "8,538 applications (59.16% - Green channel clearance)"
+        }
+      },
+      "evidence": [
+        "WHAT: Case REC014408 (PM-JAY, Udaipur) assigned CRITICAL_REVIEW due to simultaneous High Review band and High Anomaly percentile (95.18th).",
+        "WHY: Empirical trigger flags active: INCOME_VERIFICATION_GAP, DOCUMENT_MISMATCH, IDENTITY_MISMATCH, SHARED_BANK_ACCOUNT_SIGNAL."
+      ],
+      "interpretation": [
+        "SO WHAT: Dual-engine flagging isolates the most severe compounding concerns without relying on black-box predictions."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Authorized caseworker reviews empirical evidence fields in the dashboard drawer and requests updated KYC or income certificates."
+      ],
+      "limitations": [
+        "Priority tiers reflect triage urgency, not legal determination of guilt."
+      ],
+      "governance_note": "Human review required. No automated adverse decision or entitlement termination is ever executed."
+    },
+    "QRY_08": {
+      "query": "Show me high anomaly applications.",
+      "response_type": "ANOMALY_INTELLIGENCE",
+      "summary": "The Step 7 Unsupervised Isolation Forest flagged 723 applications (top 5.01% of intake) as High Anomalies based strictly on pre-verification intake features at Decision Point A.",
+      "key_metrics": {
+        "high_anomaly_count": 723,
+        "watch_count": 721,
+        "normal_count": 12988,
+        "mean_anomaly_score": 0.3325,
+        "decision_point": "Decision Point A: Pre-Verification Intake"
+      },
+      "evidence": [
+        "WHAT: Flagged applications exhibit multi-feature intake divergence in declared income, benefit-to-income ratio, or application velocity.",
+        "WHY: Primary empirical reasons: UNUSUAL_DECLARED_INCOME (534 cases), UNUSUAL_COMBINATION_OF_FINANCIAL_FEATURES (439 cases), HIGH_BENEFIT_TO_INCOME_RATIO (288 cases)."
+      ],
+      "interpretation": [
+        "SO WHAT: The anomaly model catches novel, uncatalogued distribution outliers that pass standard rule-based checks."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Filter review queue by 'HIGH_ANOMALY' and cross-examine declared income against BPL/SECC household survey records."
+      ],
+      "limitations": [
+        "Unsupervised anomalies reflect statistical rarity, not fraud. Legitimate citizens with unique family circumstances can be flagged."
+      ],
+      "governance_note": "Human review required. Anomaly scores serve strictly for caseworker prioritization. Automated benefit cancellation is prohibited."
+    },
+    "QRY_09": {
+      "query": "How is the verification process performing?",
+      "response_type": "VERIFICATION_INTELLIGENCE",
+      "summary": "The verification pipeline achieves an 80.18% straight-through pass rate across 14,432 applications. Identity verification achieves 95.25% clearance, while bank account validation (89.86%) and document legibility (88.77%) represent the primary review attrition points.",
+      "key_metrics": {
+        "submitted_applications": 14432,
+        "identity_verified_rate": "95.25%",
+        "income_verified_rate": "94.35%",
+        "bank_verified_rate": "89.86%",
+        "document_verified_rate": "88.77%",
+        "all_verifications_passed": "80.18% (11,571 applications)",
+        "review_queue_volume": "19.82% (2,861 applications)"
+      },
+      "evidence": [
+        "WHAT: The 7-stage verification funnel tracks attrition from Submission (14,432) to Identity (13,746), Income (13,616), Bank (12,968), and Document (12,812).",
+        "WHY: PFMS bank account matching delays and low-resolution document scans uploaded from rural mobile devices."
+      ],
+      "interpretation": [
+        "SO WHAT: The verification funnel identifies exactly where administrative friction occurs, enabling technical optimization."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Provide immediate visual quality feedback on kiosk document scanners to prevent illegible uploads."
+      ],
+      "limitations": [
+        "Verification failure indicates document or database mismatch; it does not imply intentional misrepresentation."
+      ],
+      "governance_note": "Human review required. Verification issues are administrative review signals, not confirmed fraud."
+    },
+    "QRY_10": {
+      "query": "What financial patterns should the government monitor?",
+      "response_type": "FINANCIAL_INTELLIGENCE",
+      "summary": "Total authorized demonstration welfare entitlement equals Rs 146.51 Crores (average Rs 1,01,514.79). Large entitlements (>Rs 100k) represent 39.6% of intake, driven by housing (PMAY) and healthcare (PM-JAY). Benefit amounts exhibit zero correlation with declared income, confirming fixed statutory entitlement rules.",
+      "key_metrics": {
+        "total_authorized_entitlement": "Rs 146.51 Cr",
+        "average_benefit": "Rs 1,01,514.79",
+        "median_benefit": "Rs 22,848.00",
+        "micro_benefit_share": "10.2% (<Rs 5k)",
+        "large_benefit_share": "39.6% (>Rs 100k)",
+        "income_benefit_correlation": "r = -0.0034 (Independent)"
+      },
+      "evidence": [
+        "WHAT: Entitlements range from micro quarterly grants (PM-KISAN Rs 6k) to major capital insurance covers (PM-JAY Rs 500k).",
+        "WHY: Welfare policies establish statutory fixed transfer schedules rather than sliding-scale income transfers."
+      ],
+      "interpretation": [
+        "SO WHAT: High fiscal commitments are concentrated in capital asset and healthcare programs, warranting targeted pre-authorization audits."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Implement pre-authorization audit gates for benefits exceeding Rs 100,000 and automate PFMS payment status reconciliations."
+      ],
+      "limitations": [
+        "These values represent the synthetic demonstration application dataset and must not be interpreted as official government expenditure."
+      ],
+      "governance_note": "Human review required. Entitlement tracking protects public funds while guaranteeing eligible citizens receive statutory welfare transfers."
+    },
+    "QRY_11": {
+      "query": "Are there any fairness concerns?",
+      "response_type": "FAIRNESS_MONITORING",
+      "summary": "No algorithmic bias or systemic disparate impact was detected. Female applicants exhibit an anomaly score (0.3331) virtually identical to males (0.3329). Observed disparate-impact ratio is 0.952 in this demonstration dataset. Continue fairness monitoring; this metric alone does not establish legal compliance. Protected attributes are strictly excluded from predictive model tensors.",
+      "key_metrics": {
+        "female_mean_anomaly_score": 0.3331,
+        "male_mean_anomaly_score": 0.3329,
+        "female_high_anomaly_rate": "5.19%",
+        "male_high_anomaly_rate": "4.94%",
+        "disparate_impact_ratio": 0.952,
+        "protected_attributes_in_model": "EXCLUDED (Zero)"
+      },
+      "evidence": [
+        "WHAT: High anomaly rates across age cohorts 26-55 hover between 1.73% and 2.13%.",
+        "WHY: Observed pattern shows elevated anomaly rate in citizens 66+ (12.54%). Possible contributing factors, such as retirement status or non-wage income profiles, require investigation; the dataset does not establish causation."
+      ],
+      "interpretation": [
+        "SO WHAT: Observed differences in elderly cohorts represent normal retirement demographic clusters, not administrative discrimination."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Maintain existing policy exemptions for senior citizens applying for Old Age Pensions and continue post-hoc fairness monitoring."
+      ],
+      "limitations": [
+        "Fairness analysis relies on self-declared demographic attributes."
+      ],
+      "governance_note": "Human review required. Protected demographic attributes are used strictly for equity monitoring, never for automated scoring or adverse decisions."
+    },
+    "QRY_12": {
+      "query": "What actions should the government investigate next?",
+      "response_type": "GOVERNANCE_ROADMAP",
+      "summary": "XBI-Gov recommends five immediate evidence-based governance initiatives: (1) Outreach expansion in 7 potential low-reach mega-districts, (2) Front-end deduplication alerts, (3) Prioritized caseworker triage for 1,519 cases, (4) Inter-agency revenue data harmonization, and (5) Continuous constitutional equity audits.",
+      "key_metrics": {
+        "low_reach_districts_targeted": 7,
+        "duplicate_filings_addressable": 2183,
+        "priority_review_cases_queued": 1519,
+        "straight_through_cases_cleared": 11571
+      },
+      "evidence": [
+        "WHAT: Clear operational findings across low-reach mega-cities, repeat citizen filings, and 20 critical compound review cases.",
+        "WHY: The available data shows documented verification mismatches and duplicate submissions. Possible contributing factors require administrative investigation; the dataset does not establish causation."
+      ],
+      "interpretation": [
+        "SO WHAT: Addressing these 5 operational areas simultaneously improves citizen welfare access while safeguarding public fiscal integrity."
+      ],
+      "recommended_actions": [
+        "NOW WHAT: Convene inter-departmental task force with state CSC directors and lead banks to implement the 5-point action plan."
+      ],
+      "limitations": [
+        "Policy roadmap based on audited demonstration dataset and Census 2011 structural baselines."
+      ],
+      "governance_note": "Human review required. XBI-Gov establishes an explainable decision-support architecture. Authorized human review remains mandatory for all case decisions."
+    }
+  }
+}

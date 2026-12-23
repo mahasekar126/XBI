@@ -1,0 +1,19 @@
+dataset,column,original_issue,action_taken,rows_affected,notes
+government_schemes,Unnamed: 9,Completely empty artifact column (100% missing),Dropped column,3400,Column had no data across all rows
+government_schemes,ALL,Found 3 exact duplicate rows,Removed redundant duplicate copies,3,Kept first instance of each scheme
+government_schemes,level,Varied casing/whitespace in level,Standardized to Title Case (State/Central),3397,Safe normalization
+mgnrega,state_name,All-uppercase state names,Standardized to Title Case,740,Normalized e.g. ANDAMAN AND NICOBAR -> Andaman And Nicobar
+mgnrega,district_name,All-uppercase district names,Standardized to Title Case,740,Normalized e.g. NICOBARS -> Nicobars
+census,state_name,30 records with former official name 'Orissa',Standardized to modern official name 'Odisha',30,Resolves join key with other datasets
+application_verification,application_date,Date format standardization,Verified ISO YYYY-MM-DD format,14432,"All 14,432 dates parsed successfully"
+application_verification,document_verified,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,identity_verified,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,income_verified,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,bank_verified,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,duplicate_application,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,document_mismatch,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,identity_mismatch,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,bank_account_shared,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,address_shared,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,transaction_anomaly,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved
+application_verification,eligibility_mismatch,Binary representation check,Standardized to boolean True/False,14432,Semantic meaning preserved

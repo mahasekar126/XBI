@@ -1,0 +1,67 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "baseline_status": "historical_public_baseline (Census 2011 / MGNREGA)",
+  "total_queries": 12,
+  "queries": [
+    {
+      "query_id": "QRY_01",
+      "text": "Give me the overall government intelligence summary.",
+      "category": "EXECUTIVE_SUMMARY"
+    },
+    {
+      "query_id": "QRY_02",
+      "text": "Which regions need attention?",
+      "category": "REGIONAL_INTELLIGENCE"
+    },
+    {
+      "query_id": "QRY_03",
+      "text": "Which district has the highest application intensity?",
+      "category": "REGIONAL_RANKING"
+    },
+    {
+      "query_id": "QRY_04",
+      "text": "Which district has the highest verification issue rate?",
+      "category": "VERIFICATION_INTELLIGENCE"
+    },
+    {
+      "query_id": "QRY_05",
+      "text": "Which schemes have the highest demand?",
+      "category": "SCHEME_INTELLIGENCE"
+    },
+    {
+      "query_id": "QRY_06",
+      "text": "Which schemes have high duplicate application rates?",
+      "category": "SCHEME_INTELLIGENCE"
+    },
+    {
+      "query_id": "QRY_07",
+      "text": "Why is this application prioritized for review?",
+      "category": "CASE_REVIEW_EXPLANATION"
+    },
+    {
+      "query_id": "QRY_08",
+      "text": "Show me high anomaly applications.",
+      "category": "ANOMALY_INTELLIGENCE"
+    },
+    {
+      "query_id": "QRY_09",
+      "text": "How is the verification process performing?",
+      "category": "VERIFICATION_INTELLIGENCE"
+    },
+    {
+      "query_id": "QRY_10",
+      "text": "What financial patterns should the government monitor?",
+      "category": "FINANCIAL_INTELLIGENCE"
+    },
+    {
+      "query_id": "QRY_11",
+      "text": "Are there any fairness concerns?",
+      "category": "FAIRNESS_MONITORING"
+    },
+    {
+      "query_id": "QRY_12",
+      "text": "What actions should the government investigate next?",
+      "category": "GOVERNANCE_ROADMAP"
+    }
+  ]
+}

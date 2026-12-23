@@ -1,0 +1,26 @@
+{
+  "data_type": "synthetic_demo_plus_public_baseline_data",
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "historical_baseline_status": "historical_public_baseline (Census 2011 / MGNREGA)",
+  "fraud_classifier": false,
+  "unsupervised_anomaly_model": true,
+  "human_review_required": true,
+  "automatic_benefit_denial": false,
+  "protected_attributes_used_for_scoring": false,
+  "post_verification_leakage_blocked": true,
+  "census_baseline_year": 2011,
+  "mgnrega_missingness_policy": "Urban statutory exemption: Mumbai, Kolkata, Chennai are 100% municipal corporations not covered by rural employment act. Missing values preserved as null.",
+  "urban_mgnrega_exceptions": [
+    "Mumbai",
+    "Kolkata",
+    "Chennai"
+  ],
+  "important_limitations": [
+    "Census 2011 population data represents historical decennial baseline; does not reflect 2026 urban growth.",
+    "Application dataset represents synthetic project demonstration data; do not cite as official government figures.",
+    "Statistical correlations describe empirical co-occurrence and do not prove administrative causation.",
+    "Potential Low-Reach Signal indicates low application intensity relative to population; it does not prove citizen deprivation or welfare denial.",
+    "Anomaly and review scores prioritize cases for authorized human caseworkers; they never constitute legal determinations of fraud."
+  ],
+  "governance_statement": "XBI-Gov does not automatically determine fraud or deny welfare benefits. It combines transparent review signals, unsupervised anomaly detection, regional welfare intelligence, and explainable evidence to prioritize cases for authorized human review."
+}

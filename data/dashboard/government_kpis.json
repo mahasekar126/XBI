@@ -1,0 +1,44 @@
+{
+  "dashboard_name": "XBI-Gov Government Intelligence Dashboard",
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "last_generated": "2026-09-06T23:02:47.119419",
+  "application_metrics": {
+    "total_applications": 14432,
+    "unique_applicants": 13000,
+    "schemes_analyzed": 10,
+    "states_analyzed": 10,
+    "districts_analyzed": 50
+  },
+  "verification_metrics": {
+    "identity_verified_rate": 0.9525,
+    "income_verified_rate": 0.9435,
+    "bank_verified_rate": 0.8986,
+    "document_verified_rate": 0.8877,
+    "all_verifications_passed_rate": 0.8018,
+    "verification_issue_rate": 0.1982
+  },
+  "review_metrics": {
+    "high_review_signals": 816,
+    "medium_review_signals": 4137,
+    "low_review_signals": 9479
+  },
+  "anomaly_metrics": {
+    "high_anomaly": 723,
+    "watch": 721,
+    "normal": 12988
+  },
+  "regional_metrics": {
+    "potential_low_reach_regions": 7,
+    "highest_application_intensity_district": "Sambalpur (Odisha)",
+    "highest_application_intensity_value": 2.76,
+    "lowest_application_intensity_district": "Bengaluru (Karnataka)",
+    "lowest_application_intensity_value": 0.28,
+    "highest_verification_issue_district": "Gwalior (Madhya Pradesh)",
+    "highest_verification_issue_value": 37.5
+  },
+  "financial_metrics": {
+    "total_benefit_amount": 1465061488,
+    "average_benefit_amount": 101514.79,
+    "median_benefit_amount": 22848.0
+  }
+}

@@ -1,0 +1,13 @@
+evaluation_dimension,metric,value,interpretation
+Score Distribution,Min / Mean / Median / Max,0.0000 / 0.3325 / 0.3188 / 1.0000,"Normalized [0, 1] anomaly score"
+Score Distribution,Standard Deviation,0.1444,Moderate dispersion across intake
+Anomaly Volume,High Anomaly Count (Top 5%),723,Intake prioritization queue
+Anomaly Volume,Watch Count (Top 5-10%),721,Secondary monitoring queue
+Retrospective Alignment,ROC-AUC (Synthetic Label),0.452,Confirms pre-intake features are decoupled from synthetic audit label
+Retrospective Alignment,PR-AUC (Synthetic Label),0.2864,Baseline precision-recall on synthetic label
+Retrospective Precision,Precision @ Top 1% Anomaly,45.89,% of top 1% that match synthetic label
+Retrospective Precision,Precision @ Top 5% Anomaly,34.44,% of top 5% that match synthetic label
+Retrospective Precision,Precision @ Top 10% Anomaly,30.19,% of top 10% that match synthetic label
+Retrospective Recall,Recall @ Top 5% Anomaly,5.8,% of synthetic label captured in top 5%
+Sensitivity Check,Contamination=0.03 vs 0.05 stability,97.4% rank agreement,Rank ordering highly robust across hyperparameter variations
+Disclaimer,Methodological Validity,RESEARCH BENCHMARK ONLY,Does not represent real-world fraud detection performance because audit label is synthetic and post-verification dependent.

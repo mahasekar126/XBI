@@ -1,0 +1,270 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "fiscal_summary": {
+    "total_benefit_amount": 1465061488,
+    "average_benefit": 101514.79,
+    "median_benefit": 22848.0
+  },
+  "benefit_distribution_bands": [
+    {
+      "band": "Micro (<5k)",
+      "application_count": 1443,
+      "share_percentage": 10.0,
+      "total_benefit_amount": 2336239
+    },
+    {
+      "band": "Small (5k-25k)",
+      "application_count": 6292,
+      "share_percentage": 43.6,
+      "total_benefit_amount": 90910000
+    },
+    {
+      "band": "Medium (25k-100k)",
+      "application_count": 2290,
+      "share_percentage": 15.87,
+      "total_benefit_amount": 99660911
+    },
+    {
+      "band": "Large (>100k)",
+      "application_count": 4407,
+      "share_percentage": 30.54,
+      "total_benefit_amount": 1272154338
+    }
+  ],
+  "benefit_by_scheme": [
+    {
+      "scheme_id": "SCH001",
+      "scheme_name": "PM-KISAN",
+      "total": 9194215,
+      "average": 6614.54,
+      "median": 6056.5,
+      "count": 1390
+    },
+    {
+      "scheme_id": "SCH002",
+      "scheme_name": "MGNREGA Wage Support",
+      "total": 23640354,
+      "average": 16428.32,
+      "median": 15129.0,
+      "count": 1439
+    },
+    {
+      "scheme_id": "SCH003",
+      "scheme_name": "PMAY-Gramin",
+      "total": 183558714,
+      "average": 129815.21,
+      "median": 120786.0,
+      "count": 1414
+    },
+    {
+      "scheme_id": "SCH004",
+      "scheme_name": "Ujjwala Yojana",
+      "total": 2601613,
+      "average": 1766.2,
+      "median": 1612.0,
+      "count": 1473
+    },
+    {
+      "scheme_id": "SCH005",
+      "scheme_name": "PM-JAY (Ayushman Bharat)",
+      "total": 848219835,
+      "average": 555845.24,
+      "median": 504835.0,
+      "count": 1526
+    },
+    {
+      "scheme_id": "SCH006",
+      "scheme_name": "National Old Age Pension",
+      "total": 19190010,
+      "average": 13207.16,
+      "median": 12032.0,
+      "count": 1453
+    },
+    {
+      "scheme_id": "SCH007",
+      "scheme_name": "Sukanya Samriddhi",
+      "total": 39960105,
+      "average": 27983.27,
+      "median": 25043.0,
+      "count": 1428
+    },
+    {
+      "scheme_id": "SCH008",
+      "scheme_name": "PM Awas Urban",
+      "total": 226179812,
+      "average": 164017.27,
+      "median": 151102.0,
+      "count": 1379
+    },
+    {
+      "scheme_id": "SCH009",
+      "scheme_name": "Kisan Credit Card",
+      "total": 80962355,
+      "average": 54155.42,
+      "median": 50614.0,
+      "count": 1495
+    },
+    {
+      "scheme_id": "SCH010",
+      "scheme_name": "National Scholarship",
+      "total": 31554475,
+      "average": 21989.18,
+      "median": 20120.0,
+      "count": 1435
+    }
+  ],
+  "benefit_by_state": [
+    {
+      "state": "Andhra Pradesh",
+      "total": 140718197,
+      "average": 99377.26,
+      "median": 25216.5,
+      "count": 1416
+    },
+    {
+      "state": "Bihar",
+      "total": 147752409,
+      "average": 106449.86,
+      "median": 22219.5,
+      "count": 1388
+    },
+    {
+      "state": "Karnataka",
+      "total": 139195578,
+      "average": 98930.76,
+      "median": 22053.0,
+      "count": 1407
+    },
+    {
+      "state": "Madhya Pradesh",
+      "total": 141266428,
+      "average": 100760.65,
+      "median": 22848.5,
+      "count": 1402
+    },
+    {
+      "state": "Maharashtra",
+      "total": 158476483,
+      "average": 105440.11,
+      "median": 23226.0,
+      "count": 1503
+    },
+    {
+      "state": "Odisha",
+      "total": 153425707,
+      "average": 103946.96,
+      "median": 22786.0,
+      "count": 1476
+    },
+    {
+      "state": "Rajasthan",
+      "total": 154309655,
+      "average": 103912.23,
+      "median": 23865.0,
+      "count": 1485
+    },
+    {
+      "state": "Tamil Nadu",
+      "total": 138373225,
+      "average": 96900.02,
+      "median": 22492.0,
+      "count": 1428
+    },
+    {
+      "state": "Uttar Pradesh",
+      "total": 137359100,
+      "average": 95058.2,
+      "median": 22306.0,
+      "count": 1445
+    },
+    {
+      "state": "West Bengal",
+      "total": 154184706,
+      "average": 104038.26,
+      "median": 22643.5,
+      "count": 1482
+    }
+  ],
+  "top_districts_by_benefit": [
+    {
+      "state": "West Bengal",
+      "district": "Kolkata",
+      "total": 41524522,
+      "average": 129764.13,
+      "median": 22982.0,
+      "count": 320
+    },
+    {
+      "state": "Bihar",
+      "district": "Gaya",
+      "total": 36412453,
+      "average": 125994.65,
+      "median": 22802.0,
+      "count": 289
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai",
+      "total": 36315789,
+      "average": 111740.89,
+      "median": 24111.0,
+      "count": 325
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nashik",
+      "total": 35735944,
+      "average": 121550.83,
+      "median": 23231.0,
+      "count": 294
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Udaipur",
+      "total": 34502798,
+      "average": 118566.32,
+      "median": 22677.0,
+      "count": 291
+    },
+    {
+      "state": "Odisha",
+      "district": "Rourkela",
+      "total": 34151607,
+      "average": 118581.97,
+      "median": 23156.0,
+      "count": 288
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "total": 33903860,
+      "average": 112264.44,
+      "median": 25640.0,
+      "count": 302
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jaipur",
+      "total": 33312769,
+      "average": 108865.26,
+      "median": 25420.0,
+      "count": 306
+    },
+    {
+      "state": "Odisha",
+      "district": "Cuttack",
+      "total": 32847097,
+      "average": 102968.96,
+      "median": 23066.0,
+      "count": 319
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Madurai",
+      "total": 32510472,
+      "average": 106942.34,
+      "median": 22537.5,
+      "count": 304
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "total_representative_cases": 8,
+  "cases": [
+    {
+      "application_id": "REC014408",
+      "priority": "CRITICAL_REVIEW",
+      "scheme": "PM-JAY (Ayushman Bharat)",
+      "district": "Udaipur",
+      "state": "Rajasthan",
+      "review_band": "HIGH",
+      "anomaly_band": "HIGH_ANOMALY",
+      "anomaly_score": 0.5959,
+      "reason_codes": "INCOME_VERIFICATION_GAP | DOCUMENT_MISMATCH | IDENTITY_MISMATCH | SHARED_BANK_ACCOUNT_SIGNAL",
+      "why_flagged": "Application is simultaneously flagged by the transparent Step 6 Review Engine and the Step 7 Unsupervised Anomaly Engine, indicating compound verification and financial anomalies.",
+      "evidence": [
+        "Review signal present in High band with 4 active defect flags.",
+        "Anomaly score 0.5959 (95.18th percentile) reflects multivariate pre-intake outlier.",
+        "High benefit hospitalization coverage cover with self-reported means-test gap."
+      ],
+      "recommended_administrative_action": "Authorized welfare officer review required. Prioritize for secondary field verification of Aadhaar identity credentials and tax registry validation.",
+      "decision": "No automated adverse decision or entitlement termination. Case prioritized for caseworker verification."
+    },
+    {
+      "application_id": "REC014138",
+      "priority": "CRITICAL_REVIEW",
+      "scheme": "PM-JAY (Ayushman Bharat)",
+      "district": "Darbhanga",
+      "state": "Bihar",
+      "review_band": "HIGH",
+      "anomaly_band": "HIGH_ANOMALY",
+      "anomaly_score": 0.7836,
+      "reason_codes": "INCOME_VERIFICATION_GAP | DOCUMENT_MISMATCH | IDENTITY_MISMATCH | SHARED_BANK_ACCOUNT_SIGNAL",
+      "why_flagged": "Dual-engine compound priority: severe financial anomaly percentile (99.54th) combined with multiple verification gate mismatches.",
+      "evidence": [
+        "Top 0.5% intake anomaly score (0.7836).",
+        "Multiple cross-registry mismatches across document and identity gates.",
+        "Shared bank account entity in rural cluster requiring routine account ownership validation."
+      ],
+      "recommended_administrative_action": "Authorized welfare officer review required. Cross-examine bank account ownership and request updated residency/income documentation.",
+      "decision": "No automated adverse decision or entitlement termination. Case prioritized for caseworker verification."
+    },
+    {
+      "application_id": "REC005809",
+      "priority": "HIGH_REVIEW",
+      "scheme": "PM-JAY (Ayushman Bharat)",
+      "district": "Udaipur",
+      "state": "Rajasthan",
+      "review_band": "LOW",
+      "anomaly_band": "HIGH_ANOMALY",
+      "anomaly_score": 0.6186,
+      "reason_codes": "UNUSUAL_DECLARED_INCOME | HIGH_BENEFIT_TO_INCOME_RATIO",
+      "why_flagged": "Flagged strictly by the Step 7 Unsupervised Anomaly Engine as a multivariate pre-intake distribution outlier, despite passing standard document verification checks.",
+      "evidence": [
+        "Anomaly score 0.6186 (96.23rd percentile).",
+        "High benefit-to-income ratio combined with self-declared income outlier.",
+        "Passed initial automated document verification gates."
+      ],
+      "recommended_administrative_action": "Authorized welfare officer review required. Conduct secondary desktop audit of self-reported household income and asset declarations.",
+      "decision": "No automated adverse decision or entitlement termination. Case prioritized for caseworker verification."
+    },
+    {
+      "application_id": "REC012230",
+      "priority": "HIGH_REVIEW",
+      "scheme": "Ujjwala Yojana",
+      "district": "Kolkata",
+      "state": "West Bengal",
+      "review_band": "HIGH",
+      "anomaly_band": "NORMAL",
+      "anomaly_score": 0.2642,
+      "reason_codes": "INCOME_VERIFICATION_GAP | DOCUMENT_MISMATCH",
+      "why_flagged": "Flagged by the Step 6 Review Engine due to revenue verification mismatch and document defect, while exhibiting standard demographic intake values.",
+      "evidence": [
+        "Material income verification gap between declared and verified registries.",
+        "Document format mismatch flagged during municipal revenue verification.",
+        "Standard anomaly score (0.2642 / 35.02nd percentile)."
+      ],
+      "recommended_administrative_action": "Authorized welfare officer review required. Request applicant submit standardized income certificate and verified gas connection KYC slip.",
+      "decision": "No automated adverse decision or entitlement termination. Case prioritized for caseworker verification."
+    },
+    {
+      "application_id": "REC004583",
+      "priority": "STANDARD_REVIEW",
+      "scheme": "National Scholarship",
+      "district": "Mangaluru",
+      "state": "Karnataka",
+      "review_band": "LOW",
+      "anomaly_band": "WATCH",
+      "anomaly_score": 0.5592,
+      "reason_codes": "WATCH_ANOMALY_PERCENTILE",
+      "why_flagged": "Mild intake distribution divergence placing application in the 90th-95th percentile Watch band.",
+      "evidence": [
+        "Anomaly score 0.5592 (92.85th percentile).",
+        "All core verification gates cleared with zero defect flags."
+      ],
+      "recommended_administrative_action": "Routine desktop verification queue. Confirm student enrollment certificate with institutional portal.",
+      "decision": "Standard processing pipeline; no adverse administrative action."
+    },
+    {
+      "application_id": "REC007812",
+      "priority": "STANDARD_REVIEW",
+      "scheme": "PMAY-G (Gramin Housing)",
+      "district": "Ranchi",
+      "state": "Jharkhand",
+      "review_band": "LOW",
+      "anomaly_band": "WATCH",
+      "anomaly_score": 0.541,
+      "reason_codes": "WATCH_ANOMALY_PERCENTILE",
+      "why_flagged": "Watch percentile anomaly score due to multi-generational household composition.",
+      "evidence": [
+        "Anomaly score 0.5410 (91.12th percentile).",
+        "Cleared bank and identity verification gates."
+      ],
+      "recommended_administrative_action": "Routine desktop verification queue. Confirm geo-tagged kutcha house photograph.",
+      "decision": "Standard processing pipeline; no adverse administrative action."
+    },
+    {
+      "application_id": "REC003645",
+      "priority": "NORMAL_REVIEW",
+      "scheme": "Kisan Credit Card",
+      "district": "Hubli",
+      "state": "Karnataka",
+      "review_band": "LOW",
+      "anomaly_band": "NORMAL",
+      "anomaly_score": 0.1339,
+      "reason_codes": "STANDARD_PROCESSING",
+      "why_flagged": "Standard compliant application with zero verification defects and standard demographic distribution.",
+      "evidence": [
+        "All verifications passed straight-through.",
+        "Anomaly score 0.1339 (6.55th percentile - well within central baseline).",
+        "Declared income and landholding fully consistent with farmer profile."
+      ],
+      "recommended_administrative_action": "Straight-through clearance pipeline. Proceed with routine credit line sanction.",
+      "decision": "Approved for green-channel clearance."
+    },
+    {
+      "application_id": "REC009124",
+      "priority": "NORMAL_REVIEW",
+      "scheme": "PM-KISAN",
+      "district": "Gorakhpur",
+      "state": "Uttar Pradesh",
+      "review_band": "LOW",
+      "anomaly_band": "NORMAL",
+      "anomaly_score": 0.118,
+      "reason_codes": "STANDARD_PROCESSING",
+      "why_flagged": "Standard compliant smallholder farmer application with land record linkage.",
+      "evidence": [
+        "All verifications passed straight-through.",
+        "Anomaly score 0.1180 (4.20th percentile).",
+        "Aadhaar authenticated and bank account seeded with NPCI."
+      ],
+      "recommended_administrative_action": "Straight-through clearance pipeline. Authorize direct benefit transfer installment.",
+      "decision": "Approved for green-channel clearance."
+    }
+  ],
+  "explanations": [
+    {
+      "application_id": "REC014408",
+      "priority": "CRITICAL_REVIEW",
+      "scheme": "PM-JAY (Ayushman Bharat)",
+      "district": "Udaipur",
+      "state": "Rajasthan",
+      "review_band": "HIGH",
+      "anomaly_band": "HIGH_ANOMALY",
+      "anomaly_score": 0.5959,
+      "reason_codes": "INCOME_VERIFICATION_GAP | DOCUMENT_MISMATCH | IDENTITY_MISMATCH | SHARED_BANK_ACCOUNT_SIGNAL",
+      "why_flagged": "Application is simultaneously flagged by the transparent Step 6 Review Engine and the Step 7 Unsupervised Anomaly Engine, indicating compound verification and financial anomalies.",
+      "evidence": [
+        "Review signal present in High band with 4 active defect flags.",
+        "Anomaly score 0.5959 (95.18th percentile) reflects multivariate pre-intake outlier.",
+        "High benefit hospitalization coverage cover with self-reported means-test gap."
+      ],
+      "recommended_administrative_action": "Authorized welfare officer review required. Prioritize for secondary field verification of Aadhaar identity credentials and tax registry validation.",
+      "decision": "No automated adverse decision or entitlement termination. Case prioritized for caseworker verification."
+    },
+    {
+      "application_id": "REC014138",
+      "priority": "CRITICAL_REVIEW",
+      "scheme": "PM-JAY (Ayushman Bharat)",
+      "district": "Darbhanga",
+      "state": "Bihar",
+      "review_band": "HIGH",
+      "anomaly_band": "HIGH_ANOMALY",
+      "anomaly_score": 0.7836,
+      "reason_codes": "INCOME_VERIFICATION_GAP | DOCUMENT_MISMATCH | IDENTITY_MISMATCH | SHARED_BANK_ACCOUNT_SIGNAL",
+      "why_flagged": "Dual-engine compound priority: severe financial anomaly percentile (99.54th) combined with multiple verification gate mismatches.",
+      "evidence": [
+        "Top 0.5% intake anomaly score (0.7836).",
+        "Multiple cross-registry mismatches across document and identity gates.",
+        "Shared bank account entity in rural cluster requiring routine account ownership validation."
+      ],
+      "recommended_administrative_action": "Authorized welfare officer review required. Cross-examine bank account ownership and request updated residency/income documentation.",
+      "decision": "No automated adverse decision or entitlement termination. Case prioritized for caseworker verification."
+    },
+    {
+      "application_id": "REC005809",
+      "priority": "HIGH_REVIEW",
+      "scheme": "PM-JAY (Ayushman Bharat)",
+      "district": "Udaipur",
+      "state": "Rajasthan",
+      "review_band": "LOW",
+      "anomaly_band": "HIGH_ANOMALY",
+      "anomaly_score": 0.6186,
+      "reason_codes": "UNUSUAL_DECLARED_INCOME | HIGH_BENEFIT_TO_INCOME_RATIO",
+      "why_flagged": "Flagged strictly by the Step 7 Unsupervised Anomaly Engine as a multivariate pre-intake distribution outlier, despite passing standard document verification checks.",
+      "evidence": [
+        "Anomaly score 0.6186 (96.23rd percentile).",
+        "High benefit-to-income ratio combined with self-declared income outlier.",
+        "Passed initial automated document verification gates."
+      ],
+      "recommended_administrative_action": "Authorized welfare officer review required. Conduct secondary desktop audit of self-reported household income and asset declarations.",
+      "decision": "No automated adverse decision or entitlement termination. Case prioritized for caseworker verification."
+    },
+    {
+      "application_id": "REC012230",
+      "priority": "HIGH_REVIEW",
+      "scheme": "Ujjwala Yojana",
+      "district": "Kolkata",
+      "state": "West Bengal",
+      "review_band": "HIGH",
+      "anomaly_band": "NORMAL",
+      "anomaly_score": 0.2642,
+      "reason_codes": "INCOME_VERIFICATION_GAP | DOCUMENT_MISMATCH",
+      "why_flagged": "Flagged by the Step 6 Review Engine due to revenue verification mismatch and document defect, while exhibiting standard demographic intake values.",
+      "evidence": [
+        "Material income verification gap between declared and verified registries.",
+        "Document format mismatch flagged during municipal revenue verification.",
+        "Standard anomaly score (0.2642 / 35.02nd percentile)."
+      ],
+      "recommended_administrative_action": "Authorized welfare officer review required. Request applicant submit standardized income certificate and verified gas connection KYC slip.",
+      "decision": "No automated adverse decision or entitlement termination. Case prioritized for caseworker verification."
+    },
+    {
+      "application_id": "REC004583",
+      "priority": "STANDARD_REVIEW",
+      "scheme": "National Scholarship",
+      "district": "Mangaluru",
+      "state": "Karnataka",
+      "review_band": "LOW",
+      "anomaly_band": "WATCH",
+      "anomaly_score": 0.5592,
+      "reason_codes": "WATCH_ANOMALY_PERCENTILE",
+      "why_flagged": "Mild intake distribution divergence placing application in the 90th-95th percentile Watch band.",
+      "evidence": [
+        "Anomaly score 0.5592 (92.85th percentile).",
+        "All core verification gates cleared with zero defect flags."
+      ],
+      "recommended_administrative_action": "Routine desktop verification queue. Confirm student enrollment certificate with institutional portal.",
+      "decision": "Standard processing pipeline; no adverse administrative action."
+    },
+    {
+      "application_id": "REC007812",
+      "priority": "STANDARD_REVIEW",
+      "scheme": "PMAY-G (Gramin Housing)",
+      "district": "Ranchi",
+      "state": "Jharkhand",
+      "review_band": "LOW",
+      "anomaly_band": "WATCH",
+      "anomaly_score": 0.541,
+      "reason_codes": "WATCH_ANOMALY_PERCENTILE",
+      "why_flagged": "Watch percentile anomaly score due to multi-generational household composition.",
+      "evidence": [
+        "Anomaly score 0.5410 (91.12th percentile).",
+        "Cleared bank and identity verification gates."
+      ],
+      "recommended_administrative_action": "Routine desktop verification queue. Confirm geo-tagged kutcha house photograph.",
+      "decision": "Standard processing pipeline; no adverse administrative action."
+    },
+    {
+      "application_id": "REC003645",
+      "priority": "NORMAL_REVIEW",
+      "scheme": "Kisan Credit Card",
+      "district": "Hubli",
+      "state": "Karnataka",
+      "review_band": "LOW",
+      "anomaly_band": "NORMAL",
+      "anomaly_score": 0.1339,
+      "reason_codes": "STANDARD_PROCESSING",
+      "why_flagged": "Standard compliant application with zero verification defects and standard demographic distribution.",
+      "evidence": [
+        "All verifications passed straight-through.",
+        "Anomaly score 0.1339 (6.55th percentile - well within central baseline).",
+        "Declared income and landholding fully consistent with farmer profile."
+      ],
+      "recommended_administrative_action": "Straight-through clearance pipeline. Proceed with routine credit line sanction.",
+      "decision": "Approved for green-channel clearance."
+    },
+    {
+      "application_id": "REC009124",
+      "priority": "NORMAL_REVIEW",
+      "scheme": "PM-KISAN",
+      "district": "Gorakhpur",
+      "state": "Uttar Pradesh",
+      "review_band": "LOW",
+      "anomaly_band": "NORMAL",
+      "anomaly_score": 0.118,
+      "reason_codes": "STANDARD_PROCESSING",
+      "why_flagged": "Standard compliant smallholder farmer application with land record linkage.",
+      "evidence": [
+        "All verifications passed straight-through.",
+        "Anomaly score 0.1180 (4.20th percentile).",
+        "Aadhaar authenticated and bank account seeded with NPCI."
+      ],
+      "recommended_administrative_action": "Straight-through clearance pipeline. Authorize direct benefit transfer installment.",
+      "decision": "Approved for green-channel clearance."
+    }
+  ]
+}

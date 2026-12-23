@@ -1,0 +1,31 @@
+ranking_category,rank,district,state,metric_name,metric_value,sample_size
+Highest Application Intensity,1,Sambalpur,Odisha,Applications per 10k Pop,2.76,287
+Highest Application Intensity,2,Puri,Odisha,Applications per 10k Pop,1.93,328
+Highest Application Intensity,3,Kota,Rajasthan,Applications per 10k Pop,1.57,306
+Highest Application Intensity,4,Siliguri,West Bengal,Applications per 10k Pop,1.46,269
+Highest Application Intensity,5,Hubli,Karnataka,Applications per 10k Pop,1.43,264
+Lowest Application Intensity,1,Bengaluru,Karnataka,Applications per 10k Pop,0.28,272
+Lowest Application Intensity,2,Pune,Maharashtra,Applications per 10k Pop,0.29,275
+Lowest Application Intensity,3,Durgapur,West Bengal,Applications per 10k Pop,0.36,279
+Lowest Application Intensity,4,Asansol,West Bengal,Applications per 10k Pop,0.37,288
+Lowest Application Intensity,5,Jaipur,Rajasthan,Applications per 10k Pop,0.46,306
+Highest Verification Issue Rate,1,Gwalior,Madhya Pradesh,Verification Issue Rate (%),37.5,280
+Highest Verification Issue Rate,2,Rourkela,Odisha,Verification Issue Rate (%),36.81,288
+Highest Verification Issue Rate,3,Salem,Tamil Nadu,Verification Issue Rate (%),36.77,291
+Highest Verification Issue Rate,4,Cuttack,Odisha,Verification Issue Rate (%),35.74,319
+Highest Verification Issue Rate,5,Trichy,Tamil Nadu,Verification Issue Rate (%),35.59,295
+Highest Duplicate Rate,1,Gwalior,Madhya Pradesh,Duplicate Application Rate (%),24.64,280
+Highest Duplicate Rate,2,Salem,Tamil Nadu,Duplicate Application Rate (%),21.65,291
+Highest Duplicate Rate,3,Rourkela,Odisha,Duplicate Application Rate (%),21.53,288
+Highest Duplicate Rate,4,Nagpur,Maharashtra,Duplicate Application Rate (%),20.86,326
+Highest Duplicate Rate,5,Cuttack,Odisha,Duplicate Application Rate (%),19.75,319
+Highest Average Benefit,1,Kolkata,West Bengal,Average Benefit (INR),129764.13,320
+Highest Average Benefit,2,Gaya,Bihar,Average Benefit (INR),125994.65,289
+Highest Average Benefit,3,Nashik,Maharashtra,Average Benefit (INR),121550.83,294
+Highest Average Benefit,4,Patna,Bihar,Average Benefit (INR),118831.81,269
+Highest Average Benefit,5,Rourkela,Odisha,Average Benefit (INR),118581.97,288
+Largest Income Verification Gap,1,Salem,Tamil Nadu,Average Income Verification Gap (INR),70633.84,291
+Largest Income Verification Gap,2,Rourkela,Odisha,Average Income Verification Gap (INR),45872.78,288
+Largest Income Verification Gap,3,Cuttack,Odisha,Average Income Verification Gap (INR),44435.3,319
+Largest Income Verification Gap,4,Tirupati,Andhra Pradesh,Average Income Verification Gap (INR),43311.74,302
+Largest Income Verification Gap,5,Gaya,Bihar,Average Income Verification Gap (INR),41367.63,289

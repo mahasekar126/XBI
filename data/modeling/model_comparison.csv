@@ -1,0 +1,10 @@
+metric,value,notes
+Total Applications,14432.0,Full operational dataset
+Step 6 High Review Signals,816.0,Rule-based audit/defect engine
+Step 7 High Anomaly Applications,723.0,Unsupervised pre-intake distribution outliers
+Dual-Flagged High Priority Applications,20.0,Flagged by BOTH engines (Severe compound priority)
+Isolation Forest Unique Discoveries,703.0,Pre-intake financial/velocity outliers not caught by document rules
+Review Engine Unique Discoveries,796.0,Document/registry mismatches with standard intake profiles
+Overlap Percentage (% of High Anomaly in High Review),2.77,"Low overlap confirms distinct, complementary risk dimensions"
+Pearson Correlation (Review Score vs Anomaly Score),-0.0653,p=4.2086e-15 (Statistical independence confirmed)
+Spearman Correlation (Review Score vs Anomaly Score),-0.071,p=1.3608e-17

@@ -1,0 +1,136 @@
+{
+  "data_status": "DEMO_SYNTHETIC_DATA",
+  "total_insights": 10,
+  "insights": [
+    {
+      "insight_id": "OFC_INS_01",
+      "priority": "HIGH",
+      "category": "REGIONAL_OUTREACH",
+      "title": "Outreach Audit Required in 7 High-Population Districts",
+      "observation": "Bengaluru, Pune, Durgapur, Asansol, Patna, Jaipur, and Nashik exhibit application intensity below 0.50 per 10,000 population despite population baselines exceeding 5 million.",
+      "evidence": [
+        "7 districts identified using population >= 5M and intensity < 0.50 per 10k pop threshold.",
+        "Bengaluru recorded lowest intensity (0.28 apps/10k pop)."
+      ],
+      "recommended_action": "Deploy mobile citizen service vans (Viksit Bharat Sankalp Yatra) and evaluate physical CSC kiosk accessibility in urban municipal wards.",
+      "governance_note": "A potential low-reach signal reflects application intake relative to Census 2011 denominators; it must not be treated as proof of welfare deprivation."
+    },
+    {
+      "insight_id": "OFC_INS_02",
+      "priority": "HIGH",
+      "category": "DUPLICATE_PATTERN",
+      "title": "Front-End Deduplication Alert Needed for Flagship Credit & Wage Schemes",
+      "observation": "2,183 applications represent repeat submissions for the same scheme by 751 citizens, with duplicate rates exceeding 16% in Kisan Credit Card and MGNREGA Wage Support.",
+      "evidence": [
+        "Repeat applicant volume correlates near-perfectly with duplicate filings (r = 0.9937, p = 2.68e-47).",
+        "Citizen multi-filing accounts for 15.1% of total intake."
+      ],
+      "recommended_action": "Implement real-time duplicate warning prompts on citizen submission portals and provide instant SMS application tracking.",
+      "governance_note": "High duplicate filing velocity indicates submission friction or portal timeout re-filing, not evidence of wrongdoing."
+    },
+    {
+      "insight_id": "OFC_INS_03",
+      "priority": "HIGH",
+      "category": "ANOMALY_REVIEW",
+      "title": "Expedite Caseworker Triage for 20 Dual-Flagged Critical Cases",
+      "observation": "Exactly 20 applications are simultaneously flagged by the Step 6 Review Engine (High defect) and Step 7 Anomaly Engine (High outlier percentile).",
+      "evidence": [
+        "0.14% of total intake exhibits compounding financial, velocity, and document defects.",
+        "Dual-flagged cases have average anomaly score of 0.72 vs 0.33 baseline."
+      ],
+      "recommended_action": "Route these 20 cases immediately to senior district welfare officers for primary field review before benefit disbursement.",
+      "governance_note": "Human review required. The system does not execute automated adverse benefit determinations or declare applicants deceptive."
+    },
+    {
+      "insight_id": "OFC_INS_04",
+      "priority": "MEDIUM",
+      "category": "VERIFICATION",
+      "title": "State Revenue Registry Harmonization in High-Issue Districts",
+      "observation": "Gwalior (37.50%), Rourkela (36.81%), and Salem (36.77%) record significantly elevated verification issue rates, with document and income verification discrepancies frequently observed.",
+      "evidence": [
+        "District verification issue rates correlate with average income discrepancies (r = 0.4514, p = 0.0010). Correlation does not establish causation.",
+        "State of Tamil Nadu recorded highest state issue rate (23.81%)."
+      ],
+      "recommended_action": "Conduct inter-departmental workshops between state land revenue portals, tax registries, and the central Direct Benefit Transfer (DBT) verification APIs.",
+      "governance_note": "Verification issue flags reflect documentation and registry discrepancies; they do not represent confirmed fraud."
+    },
+    {
+      "insight_id": "OFC_INS_05",
+      "priority": "MEDIUM",
+      "category": "SCHEME_DEMAND",
+      "title": "Hospitalization Benefit Outlay Leads Cross-Scheme Fiscal Volume",
+      "observation": "PM-JAY accounts for the highest application volume (1,526) and highest fiscal coverage entitlement (mean benefit Rs 5,55,845; total Rs 84.82 Crores).",
+      "evidence": [
+        "PM-JAY constitutes 57.9% of total authorized demo entitlement value across all 10 programs.",
+        "10.57% of application intake."
+      ],
+      "recommended_action": "Strengthen automated empanelled hospital claim pre-authorization and biometric discharge verification pipelines.",
+      "governance_note": "Benefit amounts reflect authorized insurance coverage limits rather than direct cash transfers."
+    },
+    {
+      "insight_id": "OFC_INS_06",
+      "priority": "MEDIUM",
+      "category": "FINANCIAL_MONITORING",
+      "title": "Means-Test Income Verification Discrepancies Clustered in Review Cohort",
+      "observation": "Material income under-reporting (> Rs 10,000 and > 10%) is confined exclusively to the review queue cohort (mean discrepancy Rs 1,01,588 vs Rs 73 in standard queue).",
+      "evidence": [
+        "816 applications exhibit material income understatements.",
+        "100% of material understatement cases routed to manual verification."
+      ],
+      "recommended_action": "Standardize self-declaration income affidavit templates and review documentation verification workflows for self-employed applicants.",
+      "governance_note": "Discrepancies between self-declarations and verified registries represent an observed pattern; the dataset does not establish underlying occupational causes."
+    },
+    {
+      "insight_id": "OFC_INS_07",
+      "priority": "LOW",
+      "category": "FAIRNESS",
+      "title": "Robust Gender Parity Maintained Across Intake and Triage",
+      "observation": "Female applicants represent 47.56% of total intake (6,864 applications), with a mean anomaly score (0.3331) virtually identical to male applicants (0.3329).",
+      "evidence": [
+        "Observed disparate-impact ratio is 0.952 in this demonstration dataset. Continue fairness monitoring; this metric alone does not establish legal compliance.",
+        "Female application share observed between 45.4% and 50.0% across all 10 schemes."
+      ],
+      "recommended_action": "Maintain existing gender-neutral digital access channels and preserve female banking correspondent representation in rural clusters.",
+      "governance_note": "Protected demographic attributes are strictly excluded from predictive models and monitored solely for equity."
+    },
+    {
+      "insight_id": "OFC_INS_08",
+      "priority": "LOW",
+      "category": "EMPLOYMENT",
+      "title": "High Occupational Alignment in Agricultural Support Programs",
+      "observation": "Farmers and self-employed rural workers account for over 70% of PM-KISAN and Kisan Credit Card applications, indicating accurate policy targeting.",
+      "evidence": [
+        "PM-KISAN records 1,390 applications with high rural worker participation.",
+        "KCC records 1,495 applications."
+      ],
+      "recommended_action": "Integrate digitized state land records (RoR) to enable instant one-click landholding verification during sowing seasons.",
+      "governance_note": "Self-reported occupational classification requires validation against land revenue databases."
+    },
+    {
+      "insight_id": "OFC_INS_09",
+      "priority": "LOW",
+      "category": "DATA_QUALITY",
+      "title": "Straight-Through Processing Achieved for 80.18% of Intake",
+      "observation": "11,571 out of 14,432 applications passed all identity, income, bank account, and document verification gates without a single defect.",
+      "evidence": [
+        "80.18% straight-through clearance rate.",
+        "Identity verified in 95.25% of cases; income verified in 94.35% of cases."
+      ],
+      "recommended_action": "Establish an expedited green-channel approval queue for straight-through cases, freeing administrative capacity for complex reviews.",
+      "governance_note": "Green-channel clearance validates formal document compliance; periodic randomized quality spot audits remain necessary."
+    },
+    {
+      "insight_id": "OFC_INS_10",
+      "priority": "LOW",
+      "category": "REGIONAL_OUTREACH",
+      "title": "Sambalpur Operational Intake Benchmark for Replication",
+      "observation": "Sambalpur (Odisha) recorded the highest application intensity (2.76 applications per 10,000 population) across all 50 audited districts.",
+      "evidence": [
+        "287 applications across 1.04 million 2011 Census population baseline.",
+        "Consistently high participation across agricultural and scholarship schemes."
+      ],
+      "recommended_action": "Document Sambalpur's CSC kiosk operational practices and village-level awareness campaigns for replication in lower-reach districts.",
+      "governance_note": "Historical 2011 population denominators serve as structural baselines."
+    }
+  ]
+}

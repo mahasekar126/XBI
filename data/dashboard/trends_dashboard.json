@@ -1,0 +1,983 @@
+{
+  "data_status": "EMPIRICAL_HISTORICAL_AND_SIMULATED",
+  "description": "Empirical application intake, fiscal trends, and verification integrity patterns across 2025-2026",
+  "total_historical_applications": 14378,
+  "total_simulated_applications": 54,
+  "time_range": {
+    "start": "2025-01-01",
+    "end": "2026-12-07",
+    "empirical_end": "2026-09-06"
+  },
+  "monthly_intake_trends": [
+    {
+      "period": "Jan 2025",
+      "year": 2025,
+      "month": 1,
+      "month_name": "Jan",
+      "application_count": 724,
+      "total_benefit_amount": 68259274.0,
+      "average_benefit_amount": 94280.77,
+      "passed_verifications": 616,
+      "verification_issues": 108,
+      "straight_through_rate": 85.08,
+      "verification_issue_rate": 14.92,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 724.0
+    },
+    {
+      "period": "Feb 2025",
+      "year": 2025,
+      "month": 2,
+      "month_name": "Feb",
+      "application_count": 644,
+      "total_benefit_amount": 70124755.0,
+      "average_benefit_amount": 108889.37,
+      "passed_verifications": 537,
+      "verification_issues": 107,
+      "straight_through_rate": 83.39,
+      "verification_issue_rate": 16.61,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 684.0
+    },
+    {
+      "period": "Mar 2025",
+      "year": 2025,
+      "month": 3,
+      "month_name": "Mar",
+      "application_count": 693,
+      "total_benefit_amount": 72677867.0,
+      "average_benefit_amount": 104874.27,
+      "passed_verifications": 576,
+      "verification_issues": 117,
+      "straight_through_rate": 83.12,
+      "verification_issue_rate": 16.88,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 687.0
+    },
+    {
+      "period": "Apr 2025",
+      "year": 2025,
+      "month": 4,
+      "month_name": "Apr",
+      "application_count": 692,
+      "total_benefit_amount": 73366178.0,
+      "average_benefit_amount": 106020.49,
+      "passed_verifications": 565,
+      "verification_issues": 127,
+      "straight_through_rate": 81.65,
+      "verification_issue_rate": 18.35,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 676.3
+    },
+    {
+      "period": "May 2025",
+      "year": 2025,
+      "month": 5,
+      "month_name": "May",
+      "application_count": 754,
+      "total_benefit_amount": 70760013.0,
+      "average_benefit_amount": 93846.17,
+      "passed_verifications": 597,
+      "verification_issues": 157,
+      "straight_through_rate": 79.18,
+      "verification_issue_rate": 20.82,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 713.0
+    },
+    {
+      "period": "Jun 2025",
+      "year": 2025,
+      "month": 6,
+      "month_name": "Jun",
+      "application_count": 679,
+      "total_benefit_amount": 72466389.0,
+      "average_benefit_amount": 106725.17,
+      "passed_verifications": 543,
+      "verification_issues": 136,
+      "straight_through_rate": 79.97,
+      "verification_issue_rate": 20.03,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 708.3
+    },
+    {
+      "period": "Jul 2025",
+      "year": 2025,
+      "month": 7,
+      "month_name": "Jul",
+      "application_count": 747,
+      "total_benefit_amount": 77084615.0,
+      "average_benefit_amount": 103192.26,
+      "passed_verifications": 612,
+      "verification_issues": 135,
+      "straight_through_rate": 81.93,
+      "verification_issue_rate": 18.07,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 726.7
+    },
+    {
+      "period": "Aug 2025",
+      "year": 2025,
+      "month": 8,
+      "month_name": "Aug",
+      "application_count": 768,
+      "total_benefit_amount": 72583162.0,
+      "average_benefit_amount": 94509.33,
+      "passed_verifications": 603,
+      "verification_issues": 165,
+      "straight_through_rate": 78.52,
+      "verification_issue_rate": 21.48,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 731.3
+    },
+    {
+      "period": "Sep 2025",
+      "year": 2025,
+      "month": 9,
+      "month_name": "Sep",
+      "application_count": 710,
+      "total_benefit_amount": 74135296.0,
+      "average_benefit_amount": 104415.91,
+      "passed_verifications": 572,
+      "verification_issues": 138,
+      "straight_through_rate": 80.56,
+      "verification_issue_rate": 19.44,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 741.7
+    },
+    {
+      "period": "Oct 2025",
+      "year": 2025,
+      "month": 10,
+      "month_name": "Oct",
+      "application_count": 765,
+      "total_benefit_amount": 74484984.0,
+      "average_benefit_amount": 97365.99,
+      "passed_verifications": 624,
+      "verification_issues": 141,
+      "straight_through_rate": 81.57,
+      "verification_issue_rate": 18.43,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 747.7
+    },
+    {
+      "period": "Nov 2025",
+      "year": 2025,
+      "month": 11,
+      "month_name": "Nov",
+      "application_count": 686,
+      "total_benefit_amount": 68873603.0,
+      "average_benefit_amount": 100398.84,
+      "passed_verifications": 544,
+      "verification_issues": 142,
+      "straight_through_rate": 79.3,
+      "verification_issue_rate": 20.7,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 720.3
+    },
+    {
+      "period": "Dec 2025",
+      "year": 2025,
+      "month": 12,
+      "month_name": "Dec",
+      "application_count": 755,
+      "total_benefit_amount": 69275683.0,
+      "average_benefit_amount": 91755.87,
+      "passed_verifications": 600,
+      "verification_issues": 155,
+      "straight_through_rate": 79.47,
+      "verification_issue_rate": 20.53,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 735.3
+    },
+    {
+      "period": "Jan 2026",
+      "year": 2026,
+      "month": 1,
+      "month_name": "Jan",
+      "application_count": 783,
+      "total_benefit_amount": 85750237.0,
+      "average_benefit_amount": 109514.99,
+      "passed_verifications": 613,
+      "verification_issues": 170,
+      "straight_through_rate": 78.29,
+      "verification_issue_rate": 21.71,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 741.3
+    },
+    {
+      "period": "Feb 2026",
+      "year": 2026,
+      "month": 2,
+      "month_name": "Feb",
+      "application_count": 653,
+      "total_benefit_amount": 63217228.0,
+      "average_benefit_amount": 96810.46,
+      "passed_verifications": 501,
+      "verification_issues": 152,
+      "straight_through_rate": 76.72,
+      "verification_issue_rate": 23.28,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 730.3
+    },
+    {
+      "period": "Mar 2026",
+      "year": 2026,
+      "month": 3,
+      "month_name": "Mar",
+      "application_count": 717,
+      "total_benefit_amount": 73398451.0,
+      "average_benefit_amount": 102368.83,
+      "passed_verifications": 573,
+      "verification_issues": 144,
+      "straight_through_rate": 79.92,
+      "verification_issue_rate": 20.08,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 717.7
+    },
+    {
+      "period": "Apr 2026",
+      "year": 2026,
+      "month": 4,
+      "month_name": "Apr",
+      "application_count": 744,
+      "total_benefit_amount": 87423782.0,
+      "average_benefit_amount": 117505.08,
+      "passed_verifications": 575,
+      "verification_issues": 169,
+      "straight_through_rate": 77.28,
+      "verification_issue_rate": 22.72,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 704.7
+    },
+    {
+      "period": "May 2026",
+      "year": 2026,
+      "month": 5,
+      "month_name": "May",
+      "application_count": 762,
+      "total_benefit_amount": 75442787.0,
+      "average_benefit_amount": 99006.28,
+      "passed_verifications": 594,
+      "verification_issues": 168,
+      "straight_through_rate": 77.95,
+      "verification_issue_rate": 22.05,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 741.0
+    },
+    {
+      "period": "Jun 2026",
+      "year": 2026,
+      "month": 6,
+      "month_name": "Jun",
+      "application_count": 698,
+      "total_benefit_amount": 71265573.0,
+      "average_benefit_amount": 102099.67,
+      "passed_verifications": 553,
+      "verification_issues": 145,
+      "straight_through_rate": 79.23,
+      "verification_issue_rate": 20.77,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 734.7
+    },
+    {
+      "period": "Jul 2026",
+      "year": 2026,
+      "month": 7,
+      "month_name": "Jul",
+      "application_count": 708,
+      "total_benefit_amount": 71473751.0,
+      "average_benefit_amount": 100951.63,
+      "passed_verifications": 591,
+      "verification_issues": 117,
+      "straight_through_rate": 83.47,
+      "verification_issue_rate": 16.53,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 722.7
+    },
+    {
+      "period": "Aug 2026",
+      "year": 2026,
+      "month": 8,
+      "month_name": "Aug",
+      "application_count": 687,
+      "total_benefit_amount": 66430225.0,
+      "average_benefit_amount": 96696.11,
+      "passed_verifications": 563,
+      "verification_issues": 124,
+      "straight_through_rate": 81.95,
+      "verification_issue_rate": 18.05,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 697.7
+    },
+    {
+      "period": "Sep 2026",
+      "year": 2026,
+      "month": 9,
+      "month_name": "Sep",
+      "application_count": 38,
+      "total_benefit_amount": 4585727.0,
+      "average_benefit_amount": 120677.03,
+      "passed_verifications": 12,
+      "verification_issues": 26,
+      "straight_through_rate": 31.58,
+      "verification_issue_rate": 68.42,
+      "is_simulation": false,
+      "moving_avg_3m_applications": 477.7
+    },
+    {
+      "period": "Oct 2026",
+      "year": 2026,
+      "month": 10,
+      "month_name": "Oct",
+      "application_count": 18,
+      "total_benefit_amount": 1254541.0,
+      "average_benefit_amount": 69696.72,
+      "passed_verifications": 5,
+      "verification_issues": 13,
+      "straight_through_rate": 27.78,
+      "verification_issue_rate": 72.22,
+      "is_simulation": true
+    },
+    {
+      "period": "Nov 2026",
+      "year": 2026,
+      "month": 11,
+      "month_name": "Nov",
+      "application_count": 5,
+      "total_benefit_amount": 685116.0,
+      "average_benefit_amount": 137023.2,
+      "passed_verifications": 1,
+      "verification_issues": 4,
+      "straight_through_rate": 20.0,
+      "verification_issue_rate": 80.0,
+      "is_simulation": true
+    },
+    {
+      "period": "Dec 2026",
+      "year": 2026,
+      "month": 12,
+      "month_name": "Dec",
+      "application_count": 2,
+      "total_benefit_amount": 42251.0,
+      "average_benefit_amount": 21125.5,
+      "passed_verifications": 1,
+      "verification_issues": 1,
+      "straight_through_rate": 50.0,
+      "verification_issue_rate": 50.0,
+      "is_simulation": true
+    }
+  ],
+  "scheme_quarterly_trends": {
+    "Kisan Credit Card": [
+      {
+        "quarter": "2025 1",
+        "applications": 202
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 198
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 216
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 226
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 262
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 237
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 148
+      }
+    ],
+    "MGNREGA Wage Support": [
+      {
+        "quarter": "2025 1",
+        "applications": 229
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 238
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 210
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 240
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 199
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 184
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 135
+      }
+    ],
+    "National Old Age Pension": [
+      {
+        "quarter": "2025 1",
+        "applications": 200
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 208
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 244
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 219
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 210
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 216
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 148
+      }
+    ],
+    "National Scholarship": [
+      {
+        "quarter": "2025 1",
+        "applications": 217
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 203
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 208
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 206
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 219
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 212
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 163
+      }
+    ],
+    "PM Awas Urban": [
+      {
+        "quarter": "2025 1",
+        "applications": 220
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 178
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 208
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 238
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 210
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 197
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 126
+      }
+    ],
+    "PM-JAY (Ayushman Bharat)": [
+      {
+        "quarter": "2025 1",
+        "applications": 217
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 231
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 242
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 208
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 230
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 248
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 145
+      }
+    ],
+    "PM-KISAN": [
+      {
+        "quarter": "2025 1",
+        "applications": 197
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 215
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 221
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 202
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 214
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 202
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 139
+      }
+    ],
+    "PMAY-Gramin": [
+      {
+        "quarter": "2025 1",
+        "applications": 174
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 222
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 221
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 218
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 208
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 228
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 135
+      }
+    ],
+    "Sukanya Samriddhi": [
+      {
+        "quarter": "2025 1",
+        "applications": 209
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 210
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 222
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 218
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 204
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 229
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 132
+      }
+    ],
+    "Ujjwala Yojana": [
+      {
+        "quarter": "2025 1",
+        "applications": 196
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 222
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 233
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 231
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 197
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 251
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 133
+      }
+    ]
+  },
+  "state_quarterly_trends": {
+    "Andhra Pradesh": [
+      {
+        "quarter": "2025 1",
+        "applications": 194
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 226
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 214
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 212
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 212
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 232
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 121
+      }
+    ],
+    "Bihar": [
+      {
+        "quarter": "2025 1",
+        "applications": 217
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 214
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 194
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 253
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 183
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 197
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 125
+      }
+    ],
+    "Karnataka": [
+      {
+        "quarter": "2025 1",
+        "applications": 213
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 223
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 228
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 200
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 199
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 192
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 152
+      }
+    ],
+    "Madhya Pradesh": [
+      {
+        "quarter": "2025 1",
+        "applications": 189
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 189
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 233
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 229
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 204
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 215
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 137
+      }
+    ],
+    "Maharashtra": [
+      {
+        "quarter": "2025 1",
+        "applications": 226
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 208
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 228
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 210
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 227
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 245
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 153
+      }
+    ],
+    "Odisha": [
+      {
+        "quarter": "2025 1",
+        "applications": 211
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 203
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 225
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 223
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 237
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 234
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 135
+      }
+    ],
+    "Rajasthan": [
+      {
+        "quarter": "2025 1",
+        "applications": 220
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 200
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 209
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 230
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 220
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 245
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 155
+      }
+    ],
+    "Tamil Nadu": [
+      {
+        "quarter": "2025 1",
+        "applications": 196
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 213
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 227
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 227
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 211
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 204
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 143
+      }
+    ],
+    "Uttar Pradesh": [
+      {
+        "quarter": "2025 1",
+        "applications": 194
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 214
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 230
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 218
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 218
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 222
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 145
+      }
+    ],
+    "West Bengal": [
+      {
+        "quarter": "2025 1",
+        "applications": 201
+      },
+      {
+        "quarter": "2025 2",
+        "applications": 235
+      },
+      {
+        "quarter": "2025 3",
+        "applications": 237
+      },
+      {
+        "quarter": "2025 4",
+        "applications": 204
+      },
+      {
+        "quarter": "2026 1",
+        "applications": 242
+      },
+      {
+        "quarter": "2026 2",
+        "applications": 218
+      },
+      {
+        "quarter": "2026 3",
+        "applications": 138
+      }
+    ]
+  },
+  "quarters": [
+    "2025 1",
+    "2025 2",
+    "2025 3",
+    "2025 4",
+    "2026 1",
+    "2026 2",
+    "2026 3"
+  ]
+}
